@@ -8,7 +8,7 @@
 # Pensado para correr DENTRO del contenedor (usa sed de GNU). Desde el host:
 #
 #   docker run --rm -e CCACHE_DISABLE=1 \
-#     -v ~/contiki-ng:/home/user/contiki-ng \
+#     -v "$PWD"/contiki-ng:/home/user/contiki-ng \
 #     -v ~/.gradle-contiker:/home/user/.gradle \
 #     -v "$PWD":/work \
 #     contiker/contiki-ng /work/tarea4/a1-coap/correr.sh

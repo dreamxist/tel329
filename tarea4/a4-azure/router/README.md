@@ -8,7 +8,7 @@ que usamos para que el middleware corra en el Mac.
 
 Es la topología que pide el enunciado: sensor y border router como motes en Cooja, y `tunslip6` sacando el
 tráfico al mundo exterior por `tun0`. Resumen del tutorial oficial
-(`~/contiki-ng/doc/tutorials/Cooja-simulating-a-border-router.md`):
+(`contiki-ng/doc/tutorials/Cooja-simulating-a-border-router.md`):
 
 1. Abrir Cooja dentro del contenedor (`contiker` con X11) y crear una simulación.
 2. Agregar un tipo de mote con `examples/rpl-border-router/border-router.c` (p. ej. plataforma Cooja o Zoul) y otro con
@@ -36,7 +36,7 @@ contenedor por el tun, y no hay salto 6LoWPAN/RPL (RPL Lite se compila igual, pe
 ```bash
 # desde la raíz del worktree
 docker run -d --name a4sensor --privileged -p 127.0.0.1:8080:8080 -e CCACHE_DISABLE=1 \
-  -v ~/contiki-ng:/home/user/contiki-ng -v "$PWD":/work -w /work/tarea4/a4-azure/sensor \
+  -v "$PWD"/contiki-ng:/home/user/contiki-ng -v "$PWD":/work -w /work/tarea4/a4-azure/sensor \
   contiker/contiki-ng sleep infinity
 docker exec a4sensor make CONTIKI=/home/user/contiki-ng TARGET=native
 docker exec -d a4sensor sh -c './build/native/sensor-azure.native > /work/tarea4/evidencia/a4-sensor.log 2>&1'

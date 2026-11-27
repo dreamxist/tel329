@@ -18,7 +18,7 @@ Estado al 15-nov-2026 (entrega jueves 19-nov-2026).
 Las corridas fueron headless, así que no hay capturas del Visualizer, Timeline, Log Listener ni Radio Logger. No cambian ningún número, pero el enunciado dice "visualice sus resultados en el simulador Cooja o Terminal" y una imagen cierra la duda. Se necesita Cooja con GUI (Linux con Java o el contenedor `contiker` con X11; en el Mac no hay):
 
 - Actividad 1: abrir `tarea4/a1-coap/a1-coap.csc`. Trae *Visualizer*, *Log Listener* filtrado por `A1`, *Timeline* y un *Radio Logger* configurado con "6LoWPAN Analyzer with PCAP" que escribe `../evidencia/a1-coap-gui.pcap`. Semilla 123456, `speedlimit` 20. Capturar el DODAG en el Visualizer y una ronda `TX`/`REG`/`RX` en el Log Listener → `evidencia/a1-cooja-*.png`.
-- Actividad 2: abrir `tarea4/a2-mqtt/a2-mqtt.csc`; el *Serial Socket (SERVER)* del mote 1 arranca solo en el puerto 60001. En otra terminal: `mosquitto -c tarea4/a2-mqtt/mosquitto.conf -v`, `sudo ~/contiki-ng/tools/serial-io/tunslip6 -a 127.0.0.1 -p 60001 fd00::1/64` y `mosquitto_sub -h ::1 -t 'usm/tel329/temp' -v`. Capturar el Log Listener (filtro `A2,`) con `CONNECTED`/`PUB`/`PUBACK` y la terminal de `mosquitto_sub` → `evidencia/a2-cooja-*.png`.
+- Actividad 2: abrir `tarea4/a2-mqtt/a2-mqtt.csc`; el *Serial Socket (SERVER)* del mote 1 arranca solo en el puerto 60001. En otra terminal: `mosquitto -c tarea4/a2-mqtt/mosquitto.conf -v`, `sudo ./contiki-ng/tools/serial-io/tunslip6 -a 127.0.0.1 -p 60001 fd00::1/64` y `mosquitto_sub -h ::1 -t 'usm/tel329/temp' -v`. Capturar el Log Listener (filtro `A2,`) con `CONNECTED`/`PUB`/`PUBACK` y la terminal de `mosquitto_sub` → `evidencia/a2-cooja-*.png`.
 
 ### 2. Separar protocolo de camino (opcional)
 

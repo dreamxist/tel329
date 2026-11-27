@@ -48,7 +48,7 @@ En el contenedor, pasando `CONTIKI` y desactivando ccache:
 
 ```bash
 docker run --rm -e CCACHE_DISABLE=1 \
-  -v ~/contiki-ng:/home/user/contiki-ng \
+  -v "$PWD"/contiki-ng:/home/user/contiki-ng \
   -v "$PWD":/work -w /work/tarea4/a2-mqtt \
   contiker/contiki-ng make TARGET=cooja CONTIKI=/home/user/contiki-ng
 ```
@@ -59,7 +59,7 @@ Desde la **raíz del worktree**:
 
 ```bash
 docker run --rm --privileged -e CCACHE_DISABLE=1 \
-  -v ~/contiki-ng:/home/user/contiki-ng \
+  -v "$PWD"/contiki-ng:/home/user/contiki-ng \
   -v tel329-gradle:/home/user/.gradle \
   -v "$PWD":/work -w /work/tarea4/a2-mqtt \
   contiker/contiki-ng ./correr.sh 300
@@ -126,7 +126,7 @@ viene en el puerto 60001 y arranca solo; después, en otra terminal:
 
 ```bash
 mosquitto -c mosquitto.conf -v
-sudo ~/contiki-ng/tools/serial-io/tunslip6 -a 127.0.0.1 -p 60001 fd00::1/64
+sudo ./contiki-ng/tools/serial-io/tunslip6 -a 127.0.0.1 -p 60001 fd00::1/64
 mosquitto_sub -h ::1 -t 'usm/tel329/temp' -v
 ```
 

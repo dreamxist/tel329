@@ -26,8 +26,7 @@ correrla a mano o en la GUI: [a1-coap](a1-coap/README.md),
 
 ## Preparación
 
-Igual que en las tareas anteriores: el symlink `contiki-ng` en la raíz del repo
-(`ln -s ~/contiki-ng contiki-ng`) y la imagen oficial `contiker/contiki-ng`
+Igual que en las tareas anteriores: el clon de Contiki-NG en `contiki-ng/`, en la raíz del repo, y la imagen oficial `contiker/contiki-ng`
 para compilar y correr Cooja headless. Ver el README de la raíz. La A2 y la A4
 necesitan `--privileged` porque crean una interfaz `tun`.
 
@@ -37,10 +36,10 @@ Desde la **raíz del worktree**, una línea por actividad:
 
 ```bash
 # A1 · CoAP: compila, corre Cooja headless y deja evidencia/a1-coap.{log,pcap}, a1-tiempos-coap.csv, a1-resumen-coap.md
-docker run --rm -e CCACHE_DISABLE=1 -e PCAP_PARA_RESUMEN=1 -v ~/contiki-ng:/home/user/contiki-ng -v ~/.gradle-contiker:/home/user/.gradle -v "$PWD":/work contiker/contiki-ng /work/tarea4/a1-coap/correr.sh
+docker run --rm -e CCACHE_DISABLE=1 -e PCAP_PARA_RESUMEN=1 -v "$PWD"/contiki-ng:/home/user/contiki-ng -v ~/.gradle-contiker:/home/user/.gradle -v "$PWD":/work contiker/contiki-ng /work/tarea4/a1-coap/correr.sh
 
 # A2 · MQTT: Mosquitto + Cooja headless + tunslip6 + tcpdump; deja evidencia/a2-mqtt.{log,pcap}, a2-mosquitto.log, a2-tunslip6.log, a2-tiempos-mqtt.csv, a2-resumen-mqtt.md
-docker run --rm --privileged -e CCACHE_DISABLE=1 -v ~/contiki-ng:/home/user/contiki-ng -v tel329-gradle:/home/user/.gradle -v "$PWD":/work -w /work/tarea4/a2-mqtt contiker/contiki-ng ./correr.sh 300
+docker run --rm --privileged -e CCACHE_DISABLE=1 -v "$PWD"/contiki-ng:/home/user/contiki-ng -v tel329-gradle:/home/user/.gradle -v "$PWD":/work -w /work/tarea4/a2-mqtt contiker/contiki-ng ./correr.sh 300
 
 # A3 · no corre nada: las tablas salen de los dos resúmenes de arriba (ver respuestas.md)
 

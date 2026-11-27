@@ -79,7 +79,7 @@ Desde esta carpeta, con la imagen oficial (en el Mac no hay toolchain):
 ```bash
 cd <raíz del repo>
 docker run --rm -e CCACHE_DISABLE=1 \
-  -v ~/contiki-ng:/home/user/contiki-ng \
+  -v "$PWD"/contiki-ng:/home/user/contiki-ng \
   -v "$PWD":/work -w /work/tarea4/a1-coap \
   contiker/contiki-ng make TARGET=cooja CONTIKI=/home/user/contiki-ng
 ```
@@ -95,7 +95,7 @@ por el symlink `contiki-ng` de la raíz del repo, ver README de la raíz).
 ```bash
 cd <raíz del repo>
 docker run --rm -e CCACHE_DISABLE=1 -e PCAP_PARA_RESUMEN=1 \
-  -v ~/contiki-ng:/home/user/contiki-ng \
+  -v "$PWD"/contiki-ng:/home/user/contiki-ng \
   -v ~/.gradle-contiker:/home/user/.gradle \
   -v "$PWD":/work \
   contiker/contiki-ng /work/tarea4/a1-coap/correr.sh

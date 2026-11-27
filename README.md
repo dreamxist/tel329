@@ -12,12 +12,12 @@ La Tarea 2 no está acá: su enunciado existe (`TEL329-Tarea2-2026-v1.0.ipynb`, 
 22-sep) pero no se trabajó en este repo. Revisar en Aula si quedó entregada — las
 4 tareas prácticas son **requisito para rendir el certamen** del 26-nov.
 
-## Preparación: el symlink a Contiki-NG
+## Preparación: Contiki-NG en la raíz del repo
 
-**Un solo paso, y hay que hacerlo.** Desde la raíz del repo:
+Contiki-NG va clonado en `contiki-ng/`, en la raíz del repo. Si no está, desde la raíz:
 
 ```bash
-ln -s ~/contiki-ng contiki-ng     # o donde lo tengas clonado
+git clone https://github.com/contiki-ng/contiki-ng.git
 ```
 
 Está en `.gitignore`, así que no se versiona.

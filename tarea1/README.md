@@ -40,12 +40,12 @@ Cada carpeta es un proyecto Contiki-NG independiente: el `.c`, su `Makefile`, el
 
 ---
 
-## Preparación: el symlink
+## Preparación: Contiki-NG en la raíz del repo
 
-**Un solo paso, y hay que hacerlo.** Desde la raíz del repo:
+Contiki-NG va clonado en `contiki-ng/`, en la raíz del repo. Si no está, desde la raíz:
 
 ```bash
-ln -s ~/contiki-ng contiki-ng     # o ~/Downloads/contiki-ng, donde lo tengas
+git clone https://github.com/contiki-ng/contiki-ng.git
 ```
 
 Está en `.gitignore`, así que no se versiona.
@@ -183,7 +183,7 @@ y *Timeline* abiertos. Las rutas usan `[CONFIG_DIR]`, así que **funcionan sin
 editar nada** aunque muevas el repo de lugar.
 
 ```bash
-cd ~/contiki-ng/tools/cooja && ./gradlew run
+cd contiki-ng/tools/cooja && ./gradlew run
 # File → Open Simulation → elegir el .csc de la actividad
 ```
 

@@ -71,7 +71,7 @@ Es lo mismo que, a mano:
 ```bash
 # 1. sensor + puente + broker en el contenedor
 docker run -d --name a4local --privileged -p 127.0.0.1:8080:8080 -p 127.0.0.1:1883:1883 -e CCACHE_DISABLE=1 \
-  -v ~/contiki-ng:/home/user/contiki-ng -v "$PWD":/work -w /work/tarea4/a4-azure/sensor \
+  -v "$PWD"/contiki-ng:/home/user/contiki-ng -v "$PWD":/work -w /work/tarea4/a4-azure/sensor \
   contiker/contiki-ng sleep infinity
 docker exec a4local make CONTIKI=/home/user/contiki-ng TARGET=native
 docker exec -d a4local sh -c './build/native/sensor-azure.native > /work/tarea4/evidencia/a4-sensor-local.log 2>&1'

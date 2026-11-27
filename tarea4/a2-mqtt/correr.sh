@@ -12,7 +12,7 @@
 # /dev/net/tun. Desde el host, en la raiz del worktree:
 #
 #   docker run --rm --privileged -e CCACHE_DISABLE=1 \
-#     -v ~/contiki-ng:/home/user/contiki-ng \
+#     -v "$PWD"/contiki-ng:/home/user/contiki-ng \
 #     -v tel329-gradle:/home/user/.gradle \
 #     -v "$PWD":/work -w /work/tarea4/a2-mqtt \
 #     contiker/contiki-ng ./correr.sh [segundos_simulados]
