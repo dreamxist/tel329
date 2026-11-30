@@ -1,0 +1,285 @@
+{
+  "generado": "2026-11-30T20:35:10+00:00",
+  "duracion_sim_s": 1800,
+  "semillas": [
+    1,
+    2,
+    3
+  ],
+  "modelo_energia": "CC2420 + MSP430 a 3 V: TX 17,4 mA, RX/escucha 18,8 mA, CPU 1,8 mA, LPM 0,0545 mA, sobre los contadores Energest de la ventana de 30 min. En Cooja motes el CPU nunca pasa a LPM (Energest cuenta CPU todo el tiempo), asi que el CPU es un piso constante de 9,72 J por nodo igual en todos los escenarios; reduccion_pct se calcula sobre la energia de radio.",
+  "nodos": [
+    {
+      "id": 1,
+      "rol": "sink",
+      "x": 0.0,
+      "y": 20.0,
+      "saltos": 0
+    },
+    {
+      "id": 2,
+      "rol": "camara",
+      "x": 25.0,
+      "y": 10.0,
+      "saltos": 1
+    },
+    {
+      "id": 3,
+      "rol": "camara",
+      "x": 25.0,
+      "y": 30.0,
+      "saltos": 1
+    },
+    {
+      "id": 4,
+      "rol": "camara",
+      "x": 50.0,
+      "y": 10.0,
+      "saltos": 2
+    },
+    {
+      "id": 5,
+      "rol": "camara",
+      "x": 50.0,
+      "y": 30.0,
+      "saltos": 2
+    },
+    {
+      "id": 6,
+      "rol": "puerta",
+      "x": 45.0,
+      "y": 20.0,
+      "saltos": 2
+    },
+    {
+      "id": 7,
+      "rol": "camara",
+      "x": 75.0,
+      "y": 10.0,
+      "saltos": 3
+    },
+    {
+      "id": 8,
+      "rol": "camara",
+      "x": 75.0,
+      "y": 30.0,
+      "saltos": 3
+    },
+    {
+      "id": 9,
+      "rol": "puerta",
+      "x": 70.0,
+      "y": 20.0,
+      "saltos": 3
+    },
+    {
+      "id": 10,
+      "rol": "camara",
+      "x": 100.0,
+      "y": 10.0,
+      "saltos": 4
+    },
+    {
+      "id": 11,
+      "rol": "camara",
+      "x": 100.0,
+      "y": 30.0,
+      "saltos": 4
+    },
+    {
+      "id": 12,
+      "rol": "puerta",
+      "x": 95.0,
+      "y": 20.0,
+      "saltos": 4
+    },
+    {
+      "id": 13,
+      "rol": "anden",
+      "x": 40.0,
+      "y": 50.0,
+      "saltos": 2
+    },
+    {
+      "id": 14,
+      "rol": "anden",
+      "x": 85.0,
+      "y": 50.0,
+      "saltos": 4
+    }
+  ],
+  "escenarios": [
+    {
+      "mac": "csma",
+      "modo": "periodico",
+      "energia_total_mj_prom": 111233.2,
+      "energia_radio_mj_prom": 101513.2,
+      "duty_cycle_radio_pct": 100.0,
+      "paquetes_enviados": 2287,
+      "paquetes_recibidos": 2287,
+      "pdr_pct": 100.0,
+      "latencia_alerta_ms": {
+        "mediana": 18580.2,
+        "p95": 27971.5,
+        "max": 28104.7,
+        "n": 42
+      }
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "energia_total_mj_prom": 111238.5,
+      "energia_radio_mj_prom": 101518.5,
+      "duty_cycle_radio_pct": 100.0,
+      "paquetes_enviados": 318,
+      "paquetes_recibidos": 318,
+      "pdr_pct": 100.0,
+      "latencia_alerta_ms": {
+        "mediana": 79.7,
+        "p95": 124.6,
+        "max": 132.7,
+        "n": 42
+      }
+    },
+    {
+      "mac": "tsch",
+      "modo": "periodico",
+      "energia_total_mj_prom": 12575.0,
+      "energia_radio_mj_prom": 2855.0,
+      "duty_cycle_radio_pct": 2.82,
+      "paquetes_enviados": 2287,
+      "paquetes_recibidos": 2287,
+      "pdr_pct": 100.0,
+      "latencia_alerta_ms": {
+        "mediana": 18976.9,
+        "p95": 28123.5,
+        "max": 28847.4,
+        "n": 42
+      }
+    },
+    {
+      "mac": "tsch",
+      "modo": "evento",
+      "energia_total_mj_prom": 12521.3,
+      "energia_radio_mj_prom": 2801.3,
+      "duty_cycle_radio_pct": 2.76,
+      "paquetes_enviados": 318,
+      "paquetes_recibidos": 318,
+      "pdr_pct": 100.0,
+      "latencia_alerta_ms": {
+        "mediana": 433.4,
+        "p95": 602.1,
+        "max": 692.3,
+        "n": 42
+      }
+    }
+  ],
+  "reduccion_pct": {
+    "csma": 0.0,
+    "tsch": 1.9
+  },
+  "latencia_por_saltos": [
+    {
+      "mac": "csma",
+      "modo": "periodico",
+      "saltos": 1,
+      "mediana_ms": 14530.9
+    },
+    {
+      "mac": "csma",
+      "modo": "periodico",
+      "saltos": 2,
+      "mediana_ms": 25053.7
+    },
+    {
+      "mac": "csma",
+      "modo": "periodico",
+      "saltos": 3,
+      "mediana_ms": 11568.2
+    },
+    {
+      "mac": "csma",
+      "modo": "periodico",
+      "saltos": 4,
+      "mediana_ms": 18089.8
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "saltos": 1,
+      "mediana_ms": 27.9
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "saltos": 2,
+      "mediana_ms": 39.6
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "saltos": 3,
+      "mediana_ms": 84.2
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "saltos": 4,
+      "mediana_ms": 102.7
+    },
+    {
+      "mac": "tsch",
+      "modo": "periodico",
+      "saltos": 1,
+      "mediana_ms": 14904.6
+    },
+    {
+      "mac": "tsch",
+      "modo": "periodico",
+      "saltos": 2,
+      "mediana_ms": 21240.3
+    },
+    {
+      "mac": "tsch",
+      "modo": "periodico",
+      "saltos": 3,
+      "mediana_ms": 17399.4
+    },
+    {
+      "mac": "tsch",
+      "modo": "periodico",
+      "saltos": 4,
+      "mediana_ms": 18452.4
+    },
+    {
+      "mac": "tsch",
+      "modo": "evento",
+      "saltos": 1,
+      "mediana_ms": 117.6
+    },
+    {
+      "mac": "tsch",
+      "modo": "evento",
+      "saltos": 2,
+      "mediana_ms": 292.3
+    },
+    {
+      "mac": "tsch",
+      "modo": "evento",
+      "saltos": 3,
+      "mediana_ms": 433.4
+    },
+    {
+      "mac": "tsch",
+      "modo": "evento",
+      "saltos": 4,
+      "mediana_ms": 549.9
+    },
+    {
+      "mac": "tsch",
+      "modo": "evento",
+      "saltos": 5,
+      "mediana_ms": 576.9
+    }
+  ],
+  "conclusion_hipotesis": "se refuta: reportar por evento ahorra 0,0 % con CSMA y 1,9 % con TSCH de energia de radio, lejos del 80 %, porque la escucha del MAC (radio siempre encendida en CSMA, celdas de Orchestra en TSCH) domina sobre el trafico de datos; la alerta si llega antes (mediana 0,08 s frente a 18,6 s con CSMA; 0,43 s frente a 19,0 s con TSCH) y la PDR no empeora (100 %)"
+}

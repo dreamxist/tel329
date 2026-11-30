@@ -1,0 +1,1214 @@
+Random seed: 2
+22000 n2 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+22000 n2 [INFO: Main      ] - Routing: RPL Lite
+22000 n2 [INFO: Main      ] - Net: sicslowpan
+22000 n2 [INFO: Main      ] - MAC: TSCH
+22000 n2 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+22000 n2 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+22000 n2 [INFO: Main      ] Node ID: 2
+22000 n2 [INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+22000 n2 [INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+22000 n2 [INFO: BC        ] ROL id=2 rol=camara camara=1 modo=evento base=35 fase=6
+127000 n1 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+127000 n1 [INFO: Main      ] - Routing: RPL Lite
+127000 n1 [INFO: Main      ] - Net: sicslowpan
+127000 n1 [INFO: Main      ] - MAC: TSCH
+127000 n1 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+127000 n1 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+127000 n1 [INFO: Main      ] Node ID: 1
+127000 n1 [INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+127000 n1 [INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+127000 n1 [INFO: BC        ] ROL id=1 rol=sink camara=0
+155000 n7 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+155000 n7 [INFO: Main      ] - Routing: RPL Lite
+155000 n7 [INFO: Main      ] - Net: sicslowpan
+155000 n7 [INFO: Main      ] - MAC: TSCH
+155000 n7 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+155000 n7 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+155000 n7 [INFO: Main      ] Node ID: 7
+155000 n7 [INFO: Main      ] Link-layer address: 0007.0007.0007.0007
+155000 n7 [INFO: Main      ] Tentative link-local IPv6 address: fe80::207:7:7:7
+155000 n7 [INFO: BC        ] ROL id=7 rol=camara camara=3 modo=evento base=30 fase=9
+396000 n10 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+396000 n10 [INFO: Main      ] - Routing: RPL Lite
+396000 n10 [INFO: Main      ] - Net: sicslowpan
+396000 n10 [INFO: Main      ] - MAC: TSCH
+396000 n10 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+396000 n10 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+396000 n10 [INFO: Main      ] Node ID: 10
+396000 n10 [INFO: Main      ] Link-layer address: 000a.000a.000a.000a
+396000 n10 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20a:a:a:a
+396000 n10 [INFO: BC        ] ROL id=10 rol=camara camara=4 modo=evento base=30 fase=1
+414000 n6 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+414000 n6 [INFO: Main      ] - Routing: RPL Lite
+414000 n6 [INFO: Main      ] - Net: sicslowpan
+414000 n6 [INFO: Main      ] - MAC: TSCH
+414000 n6 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+414000 n6 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+414000 n6 [INFO: Main      ] Node ID: 6
+414000 n6 [INFO: Main      ] Link-layer address: 0006.0006.0006.0006
+414000 n6 [INFO: Main      ] Tentative link-local IPv6 address: fe80::206:6:6:6
+414000 n6 [INFO: BC        ] ROL id=6 rol=puerta camara=2 modo=evento base=38 fase=25
+471000 n11 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+471000 n11 [INFO: Main      ] - Routing: RPL Lite
+471000 n11 [INFO: Main      ] - Net: sicslowpan
+471000 n11 [INFO: Main      ] - MAC: TSCH
+471000 n11 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+471000 n11 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+471000 n11 [INFO: Main      ] Node ID: 11
+471000 n11 [INFO: Main      ] Link-layer address: 000b.000b.000b.000b
+471000 n11 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20b:b:b:b
+471000 n11 [INFO: BC        ] ROL id=11 rol=camara camara=4 modo=evento base=39 fase=13
+480000 n8 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+480000 n8 [INFO: Main      ] - Routing: RPL Lite
+480000 n8 [INFO: Main      ] - Net: sicslowpan
+480000 n8 [INFO: Main      ] - MAC: TSCH
+480000 n8 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+480000 n8 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+480000 n8 [INFO: Main      ] Node ID: 8
+480000 n8 [INFO: Main      ] Link-layer address: 0008.0008.0008.0008
+480000 n8 [INFO: Main      ] Tentative link-local IPv6 address: fe80::208:8:8:8
+480000 n8 [INFO: BC        ] ROL id=8 rol=camara camara=3 modo=evento base=40 fase=23
+502000 n12 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+502000 n12 [INFO: Main      ] - Routing: RPL Lite
+502000 n12 [INFO: Main      ] - Net: sicslowpan
+502000 n12 [INFO: Main      ] - MAC: TSCH
+502000 n12 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+502000 n12 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+502000 n12 [INFO: Main      ] Node ID: 12
+502000 n12 [INFO: Main      ] Link-layer address: 000c.000c.000c.000c
+502000 n12 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20c:c:c:c
+502000 n12 [INFO: BC        ] ROL id=12 rol=puerta camara=4 modo=evento base=30 fase=19
+587000 n14 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+587000 n14 [INFO: Main      ] - Routing: RPL Lite
+587000 n14 [INFO: Main      ] - Net: sicslowpan
+587000 n14 [INFO: Main      ] - MAC: TSCH
+587000 n14 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+587000 n14 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+587000 n14 [INFO: Main      ] Node ID: 14
+587000 n14 [INFO: Main      ] Link-layer address: 000e.000e.000e.000e
+587000 n14 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20e:e:e:e
+587000 n14 [INFO: BC        ] ROL id=14 rol=anden camara=0 modo=evento base=36 fase=21
+660000 n9 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+660000 n9 [INFO: Main      ] - Routing: RPL Lite
+660000 n9 [INFO: Main      ] - Net: sicslowpan
+660000 n9 [INFO: Main      ] - MAC: TSCH
+660000 n9 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+660000 n9 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+660000 n9 [INFO: Main      ] Node ID: 9
+660000 n9 [INFO: Main      ] Link-layer address: 0009.0009.0009.0009
+660000 n9 [INFO: Main      ] Tentative link-local IPv6 address: fe80::209:9:9:9
+660000 n9 [INFO: BC        ] ROL id=9 rol=puerta camara=3 modo=evento base=22 fase=7
+845000 n3 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+845000 n3 [INFO: Main      ] - Routing: RPL Lite
+845000 n3 [INFO: Main      ] - Net: sicslowpan
+845000 n3 [INFO: Main      ] - MAC: TSCH
+845000 n3 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+845000 n3 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+845000 n3 [INFO: Main      ] Node ID: 3
+845000 n3 [INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+845000 n3 [INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+845000 n3 [INFO: BC        ] ROL id=3 rol=camara camara=1 modo=evento base=37 fase=16
+919000 n5 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+919000 n5 [INFO: Main      ] - Routing: RPL Lite
+919000 n5 [INFO: Main      ] - Net: sicslowpan
+919000 n5 [INFO: Main      ] - MAC: TSCH
+919000 n5 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+919000 n5 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+919000 n5 [INFO: Main      ] Node ID: 5
+919000 n5 [INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+919000 n5 [INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+919000 n5 [INFO: BC        ] ROL id=5 rol=camara camara=2 modo=evento base=21 fase=28
+926000 n4 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+926000 n4 [INFO: Main      ] - Routing: RPL Lite
+926000 n4 [INFO: Main      ] - Net: sicslowpan
+926000 n4 [INFO: Main      ] - MAC: TSCH
+926000 n4 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+926000 n4 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+926000 n4 [INFO: Main      ] Node ID: 4
+926000 n4 [INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+926000 n4 [INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+926000 n4 [INFO: BC        ] ROL id=4 rol=camara camara=2 modo=evento base=27 fase=25
+966000 n13 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+966000 n13 [INFO: Main      ] - Routing: RPL Lite
+966000 n13 [INFO: Main      ] - Net: sicslowpan
+966000 n13 [INFO: Main      ] - MAC: TSCH
+966000 n13 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+966000 n13 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+966000 n13 [INFO: Main      ] Node ID: 13
+966000 n13 [INFO: Main      ] Link-layer address: 000d.000d.000d.000d
+966000 n13 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20d:d:d:d
+966000 n13 [INFO: BC        ] ROL id=13 rol=anden camara=0 modo=evento base=40 fase=28
+8812128 n2 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+8812128 n3 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+15443960 n2 [WARN: RPL       ] found parent: fe80::201:1:1:1, staying in DAG
+16064000 n5 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+17993960 n3 [WARN: RPL       ] found parent: fe80::201:1:1:1, staying in DAG
+19705000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+19942000 n4 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+20013000 n7 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+20022000 n2 [INFO: BC        ] UNION id=2 t=20
+20588000 n6 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+23845000 n3 [INFO: BC        ] UNION id=3 t=23
+26792128 n5 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+26792128 n13 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+32108000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+36033960 n5 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+36543960 n13 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+37019888 n4 [WARN: RPL       ] dis_input: not in an instance yet, discard
+37639888 n6 [WARN: RPL       ] dis_input: not in an instance yet, discard
+39071000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+39502128 n6 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+39581432 n1 [WARN: 6LoWPAN   ] input: empty packet
+39966000 n13 [INFO: BC        ] UNION id=13 t=39
+40919000 n5 [INFO: BC        ] UNION id=5 t=40
+41349000 n7 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+41381000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+43185000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+43532128 n4 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+47083960 n6 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+47411432 n2 [WARN: 6LoWPAN   ] input: empty packet
+51592128 n9 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+52055000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+52414000 n6 [INFO: BC        ] UNION id=6 t=52
+56593960 n4 [WARN: RPL       ] found parent: fe80::202:2:2:2, staying in DAG
+60022000 n2 [INFO: BC        ] EN id=2 t=60 cpu=60000000 lpm=0 tx=35360 rx=9481788 tot=60000000
+60127000 n1 [INFO: BC        ] EN id=1 t=60 cpu=60000000 lpm=0 tx=33696 rx=1619136 tot=60000000
+60155000 n7 [INFO: BC        ] EN id=7 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60396000 n10 [INFO: BC        ] EN id=10 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60414000 n6 [INFO: BC        ] EN id=6 t=60 cpu=60000000 lpm=0 tx=21152 rx=36145500 tot=60000000
+60471000 n11 [INFO: BC        ] EN id=11 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60480000 n8 [INFO: BC        ] EN id=8 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60502000 n12 [INFO: BC        ] EN id=12 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60587000 n14 [INFO: BC        ] EN id=14 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60660000 n9 [INFO: BC        ] EN id=9 t=60 cpu=60000000 lpm=0 tx=10368 rx=43651668 tot=60000000
+60845000 n3 [INFO: BC        ] EN id=3 t=60 cpu=60000000 lpm=0 tx=57824 rx=8703124 tot=60000000
+60919000 n5 [INFO: BC        ] EN id=5 t=60 cpu=60000000 lpm=0 tx=27776 rx=24094824 tot=60000000
+60926000 n4 [INFO: BC        ] EN id=4 t=60 cpu=60000000 lpm=0 tx=20640 rx=31793036 tot=60000000
+60966000 n13 [INFO: BC        ] EN id=13 t=60 cpu=60000000 lpm=0 tx=29760 rx=24033700 tot=60000000
+61043960 n9 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+61926000 n4 [INFO: BC        ] UNION id=4 t=61
+63363000 n7 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+65078000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+65085000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+65753000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+66591000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+67660000 n9 [INFO: BC        ] UNION id=9 t=67
+70541432 n3 [WARN: 6LoWPAN   ] input: empty packet
+70881432 n3 [WARN: 6LoWPAN   ] input: empty packet
+78252128 n8 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+80272000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+81039888 n12 [WARN: RPL       ] dis_input: not in an instance yet, discard
+82591432 n1 [WARN: 6LoWPAN   ] input: empty packet
+82611432 n3 [WARN: 6LoWPAN   ] input: empty packet
+82971432 n5 [WARN: 6LoWPAN   ] input: empty packet
+83291432 n3 [WARN: 6LoWPAN   ] input: empty packet
+83451432 n2 [WARN: 6LoWPAN   ] input: empty packet
+83461432 n3 [WARN: 6LoWPAN   ] input: empty packet
+84010000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+86413960 n8 [WARN: RPL       ] found parent: fe80::209:9:9:9, staying in DAG
+88822000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+90481020 n8 [INFO: BC        ] UNION id=8 t=90
+90533000 n7 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+92512128 n12 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+93442128 n11 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+96773960 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+100471000 n11 [INFO: BC        ] UNION id=11 t=100
+102393960 n12 [WARN: RPL       ] found parent: fe80::209:9:9:9, staying in DAG
+104912128 n7 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+105502000 n12 [INFO: BC        ] UNION id=12 t=105
+108414000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+110311432 n2 [WARN: 6LoWPAN   ] input: empty packet
+111511432 n3 [WARN: 6LoWPAN   ] input: empty packet
+112583960 n7 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+117155000 n7 [INFO: BC        ] UNION id=7 t=117
+120022000 n2 [INFO: BC        ] EN id=2 t=120 cpu=120000000 lpm=0 tx=57248 rx=11125092 tot=120000000
+120127000 n1 [INFO: BC        ] EN id=1 t=120 cpu=120000000 lpm=0 tx=57216 rx=3232068 tot=120000000
+120155000 n7 [INFO: BC        ] EN id=7 t=120 cpu=120000000 lpm=0 tx=20032 rx=103743640 tot=120000000
+120396000 n10 [INFO: BC        ] EN id=10 t=120 cpu=120000000 lpm=0 tx=0 rx=120000000 tot=120000000
+120414000 n6 [INFO: BC        ] EN id=6 t=120 cpu=120000000 lpm=0 tx=36672 rx=37796812 tot=120000000
+120471000 n11 [INFO: BC        ] EN id=11 t=120 cpu=120000000 lpm=0 tx=26400 rx=87980272 tot=120000000
+120480000 n8 [INFO: BC        ] EN id=8 t=120 cpu=120000000 lpm=0 tx=67520 rx=68688112 tot=120000000
+120502000 n12 [INFO: BC        ] EN id=12 t=120 cpu=120000000 lpm=0 tx=24160 rx=80237192 tot=120000000
+120587000 n14 [INFO: BC        ] EN id=14 t=120 cpu=120000000 lpm=0 tx=0 rx=120000000 tot=120000000
+120660000 n9 [INFO: BC        ] EN id=9 t=120 cpu=120000000 lpm=0 tx=79200 rx=45308880 tot=120000000
+120845000 n3 [INFO: BC        ] EN id=3 t=120 cpu=120000000 lpm=0 tx=114688 rx=10365700 tot=120000000
+120919000 n5 [INFO: BC        ] EN id=5 t=120 cpu=120000000 lpm=0 tx=81792 rx=25760644 tot=120000000
+120926000 n4 [INFO: BC        ] EN id=4 t=120 cpu=120000000 lpm=0 tx=47200 rx=33430196 tot=120000000
+120966000 n13 [INFO: BC        ] EN id=13 t=120 cpu=120000000 lpm=0 tx=41792 rx=25674980 tot=120000000
+125312000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+126981432 n3 [WARN: 6LoWPAN   ] input: empty packet
+130441432 n9 [WARN: 6LoWPAN   ] input: empty packet
+131291432 n9 [WARN: 6LoWPAN   ] input: empty packet
+135514000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+138251432 n8 [WARN: 6LoWPAN   ] input: empty packet
+139101432 n8 [WARN: 6LoWPAN   ] input: empty packet
+142281432 n3 [WARN: 6LoWPAN   ] input: empty packet
+146761432 n9 [WARN: 6LoWPAN   ] input: empty packet
+147101432 n9 [WARN: 6LoWPAN   ] input: empty packet
+154571432 n8 [WARN: 6LoWPAN   ] input: empty packet
+158321432 n9 [WARN: 6LoWPAN   ] input: empty packet
+158661432 n9 [WARN: 6LoWPAN   ] input: empty packet
+160392000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+160712128 n14 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+163583960 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+166292128 n10 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+167587000 n14 [INFO: BC        ] UNION id=14 t=167
+174793960 n10 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+179396000 n10 [INFO: BC        ] UNION id=10 t=179
+180022000 n2 [INFO: BC        ] EN id=2 t=180 cpu=180000000 lpm=0 tx=67936 rx=12774148 tot=180000000
+180127000 n1 [INFO: BC        ] EN id=1 t=180 cpu=180000000 lpm=0 tx=67712 rx=4842860 tot=180000000
+180155000 n7 [INFO: BC        ] EN id=7 t=180 cpu=180000000 lpm=0 tx=45344 rx=105396640 tot=180000000
+180396000 n10 [INFO: BC        ] EN id=10 t=180 cpu=180000000 lpm=0 tx=16256 rx=163101248 tot=180000000
+180414000 n6 [INFO: BC        ] EN id=6 t=180 cpu=180000000 lpm=0 tx=46592 rx=39442296 tot=180000000
+180471000 n11 [INFO: BC        ] EN id=11 t=180 cpu=180000000 lpm=0 tx=48448 rx=89617784 tot=180000000
+180480000 n8 [INFO: BC        ] EN id=8 t=180 cpu=180000000 lpm=0 tx=108256 rx=70333532 tot=180000000
+180502000 n12 [INFO: BC        ] EN id=12 t=180 cpu=180000000 lpm=0 tx=38336 rx=81887660 tot=180000000
+180587000 n14 [INFO: BC        ] EN id=14 t=180 cpu=180000000 lpm=0 tx=24160 rx=143577644 tot=180000000
+180660000 n9 [INFO: BC        ] EN id=9 t=180 cpu=180000000 lpm=0 tx=110240 rx=46960580 tot=180000000
+180845000 n3 [INFO: BC        ] EN id=3 t=180 cpu=180000000 lpm=0 tx=137376 rx=12014668 tot=180000000
+180919000 n5 [INFO: BC        ] EN id=5 t=180 cpu=180000000 lpm=0 tx=110112 rx=27418796 tot=180000000
+180926000 n4 [INFO: BC        ] EN id=4 t=180 cpu=180000000 lpm=0 tx=60896 rx=35080552 tot=180000000
+180966000 n13 [INFO: BC        ] EN id=13 t=180 cpu=180000000 lpm=0 tx=50400 rx=27319052 tot=180000000
+194011432 n8 [WARN: 6LoWPAN   ] input: empty packet
+201991432 n7 [WARN: 6LoWPAN   ] input: empty packet
+205741432 n8 [WARN: 6LoWPAN   ] input: empty packet
+218321432 n8 [WARN: 6LoWPAN   ] input: empty packet
+226131432 n7 [WARN: 6LoWPAN   ] input: empty packet
+230051432 n8 [WARN: 6LoWPAN   ] input: empty packet
+240022000 n2 [INFO: BC        ] EN id=2 t=240 cpu=240000000 lpm=0 tx=74080 rx=14415544 tot=240000000
+240127000 n1 [INFO: BC        ] EN id=1 t=240 cpu=240000000 lpm=0 tx=75200 rx=6444860 tot=240000000
+240155000 n7 [INFO: BC        ] EN id=7 t=240 cpu=240000000 lpm=0 tx=57120 rx=107034892 tot=240000000
+240396000 n10 [INFO: BC        ] EN id=10 t=240 cpu=240000000 lpm=0 tx=36352 rx=164734940 tot=240000000
+240414000 n6 [INFO: BC        ] EN id=6 t=240 cpu=240000000 lpm=0 tx=53280 rx=41090212 tot=240000000
+240471000 n11 [INFO: BC        ] EN id=11 t=240 cpu=240000000 lpm=0 tx=59680 rx=91265792 tot=240000000
+240480000 n8 [INFO: BC        ] EN id=8 t=240 cpu=240000000 lpm=0 tx=119584 rx=71979340 tot=240000000
+240502000 n12 [INFO: BC        ] EN id=12 t=240 cpu=240000000 lpm=0 tx=49024 rx=83535932 tot=240000000
+240587000 n14 [INFO: BC        ] EN id=14 t=240 cpu=240000000 lpm=0 tx=42208 rx=145217872 tot=240000000
+240660000 n9 [INFO: BC        ] EN id=9 t=240 cpu=240000000 lpm=0 tx=117728 rx=48602112 tot=240000000
+240845000 n3 [INFO: BC        ] EN id=3 t=240 cpu=240000000 lpm=0 tx=146176 rx=13663400 tot=240000000
+240919000 n5 [INFO: BC        ] EN id=5 t=240 cpu=240000000 lpm=0 tx=119456 rx=29064264 tot=240000000
+240926000 n4 [INFO: BC        ] EN id=4 t=240 cpu=240000000 lpm=0 tx=72128 rx=36718912 tot=240000000
+240966000 n13 [INFO: BC        ] EN id=13 t=240 cpu=240000000 lpm=0 tx=58080 rx=28956896 tot=240000000
+258431432 n7 [WARN: 6LoWPAN   ] input: empty packet
+284751432 n4 [WARN: 6LoWPAN   ] input: empty packet
+300022000 n2 [INFO: BC        ] EN id=2 t=300 cpu=300000000 lpm=0 tx=91456 rx=16063396 tot=300000000
+300127000 n1 [INFO: BC        ] EN id=1 t=300 cpu=300000000 lpm=0 tx=82048 rx=8050864 tot=300000000
+300155000 n7 [INFO: BC        ] EN id=7 t=300 cpu=300000000 lpm=0 tx=75872 rx=108676912 tot=300000000
+300396000 n10 [INFO: BC        ] EN id=10 t=300 cpu=300000000 lpm=0 tx=49504 rx=166382416 tot=300000000
+300414000 n6 [INFO: BC        ] EN id=6 t=300 cpu=300000000 lpm=0 tx=61312 rx=42732716 tot=300000000
+300471000 n11 [INFO: BC        ] EN id=11 t=300 cpu=300000000 lpm=0 tx=70912 rx=92912040 tot=300000000
+300480000 n8 [INFO: BC        ] EN id=8 t=300 cpu=300000000 lpm=0 tx=130272 rx=73623180 tot=300000000
+300502000 n12 [INFO: BC        ] EN id=12 t=300 cpu=300000000 lpm=0 tx=58336 rx=85187780 tot=300000000
+300587000 n14 [INFO: BC        ] EN id=14 t=300 cpu=300000000 lpm=0 tx=49696 rx=146859860 tot=300000000
+300660000 n9 [INFO: BC        ] EN id=9 t=300 cpu=300000000 lpm=0 tx=129152 rx=50246360 tot=300000000
+300845000 n3 [INFO: BC        ] EN id=3 t=300 cpu=300000000 lpm=0 tx=157408 rx=15309648 tot=300000000
+300919000 n5 [INFO: BC        ] EN id=5 t=300 cpu=300000000 lpm=0 tx=130688 rx=30714620 tot=300000000
+300926000 n4 [INFO: BC        ] EN id=4 t=300 cpu=300000000 lpm=0 tx=90048 rx=38373544 tot=300000000
+300966000 n13 [INFO: BC        ] EN id=13 t=300 cpu=300000000 lpm=0 tx=68768 rx=30599628 tot=300000000
+301396000 n10 [INFO: BC        ] GEN id=10 seq=1 k=H e=0
+301397000 n10 [INFO: BC        ] TX id=10 seq=1 k=H e=0 'i=10 s=1 k=H e=0 t=2.9'
+301893384 n1 [INFO: BC        ] REG i=10 s=1 k=H e=0 t=2.9 hops=4 mid=55198 n=1
+301983192 n10 [INFO: BC        ] RX id=10 seq=1 code=2.04
+306022000 n2 [INFO: BC        ] GEN id=2 seq=1 k=H e=0
+306023000 n2 [INFO: BC        ] TX id=2 seq=1 k=H e=0 'i=2 s=1 k=H e=0 t=3.7'
+306143064 n1 [INFO: BC        ] REG i=2 s=1 k=H e=0 t=3.7 hops=1 mid=24586 n=2
+306152136 n2 [INFO: BC        ] RX id=2 seq=1 code=2.04
+307660000 n9 [INFO: BC        ] GEN id=9 seq=1 k=H e=0
+307661000 n9 [INFO: BC        ] TX id=9 seq=1 k=H e=0 'i=9 s=1 k=H e=0 p=0'
+308013288 n1 [INFO: BC        ] REG i=9 s=1 k=H e=0 p=0 hops=3 mid=48879 n=3
+308092936 n9 [INFO: BC        ] RX id=9 seq=1 code=2.04
+309155000 n7 [INFO: BC        ] GEN id=7 seq=1 k=H e=0
+309156000 n7 [INFO: BC        ] TX id=7 seq=1 k=H e=0 'i=7 s=1 k=H e=0 t=2.8'
+309543352 n1 [INFO: BC        ] REG i=7 s=1 k=H e=0 t=2.8 hops=3 mid=14861 n=4
+309602936 n7 [INFO: BC        ] RX id=7 seq=1 code=2.04
+313471000 n11 [INFO: BC        ] GEN id=11 seq=1 k=H e=0
+313472000 n11 [INFO: BC        ] TX id=11 seq=1 k=H e=0 'i=11 s=1 k=H e=0 t=4.1'
+314133384 n1 [INFO: BC        ] REG i=11 s=1 k=H e=0 t=4.1 hops=5 mid=50128 n=5
+314403448 n11 [INFO: BC        ] RX id=11 seq=1 code=2.04
+316845000 n3 [INFO: BC        ] GEN id=3 seq=1 k=H e=0
+316846000 n3 [INFO: BC        ] TX id=3 seq=1 k=H e=0 'i=3 s=1 k=H e=0 t=3.9'
+316853064 n1 [INFO: BC        ] REG i=3 s=1 k=H e=0 t=3.9 hops=1 mid=56456 n=6
+316872136 n3 [INFO: BC        ] RX id=3 seq=1 code=2.04
+319502000 n12 [INFO: BC        ] GEN id=12 seq=1 k=H e=0
+319503000 n12 [INFO: BC        ] TX id=12 seq=1 k=H e=0 'i=12 s=1 k=H e=0 p=0'
+320083320 n1 [INFO: BC        ] REG i=12 s=1 k=H e=0 p=0 hops=4 mid=36878 n=7
+320193192 n12 [INFO: BC        ] RX id=12 seq=1 code=2.04
+321471432 n4 [WARN: 6LoWPAN   ] input: empty packet
+321587000 n14 [INFO: BC        ] GEN id=14 seq=1 k=H e=0
+321588000 n14 [INFO: BC        ] TX id=14 seq=1 k=H e=0 'i=14 s=1 k=H e=0 p=0'
+322123320 n1 [INFO: BC        ] REG i=14 s=1 k=H e=0 p=0 hops=5 mid=53798 n=8
+322423448 n14 [INFO: BC        ] RX id=14 seq=1 code=2.04
+323480000 n8 [INFO: BC        ] GEN id=8 seq=1 k=H e=0
+323481000 n8 [INFO: BC        ] TX id=8 seq=1 k=H e=0 'i=8 s=1 k=H e=0 t=3.8'
+323993352 n1 [INFO: BC        ] REG i=8 s=1 k=H e=0 t=3.8 hops=4 mid=49299 n=9
+324233192 n8 [INFO: BC        ] RX id=8 seq=1 code=2.04
+325414000 n6 [INFO: BC        ] GEN id=6 seq=1 k=H e=0
+325415000 n6 [INFO: BC        ] TX id=6 seq=1 k=H e=0 'i=6 s=1 k=H e=0 p=0'
+325693288 n1 [INFO: BC        ] REG i=6 s=1 k=H e=0 p=0 hops=2 mid=51376 n=10
+325742680 n6 [INFO: BC        ] RX id=6 seq=1 code=2.04
+325926000 n4 [INFO: BC        ] GEN id=4 seq=1 k=H e=0
+325927000 n4 [INFO: BC        ] TX id=4 seq=1 k=H e=0 'i=4 s=1 k=H e=0 t=2.5'
+326203352 n1 [INFO: BC        ] REG i=4 s=1 k=H e=0 t=2.5 hops=2 mid=32625 n=11
+326232680 n4 [INFO: BC        ] RX id=4 seq=1 code=2.04
+328919000 n5 [INFO: BC        ] GEN id=5 seq=1 k=H e=0
+328920000 n5 [INFO: BC        ] TX id=5 seq=1 k=H e=0 'i=5 s=1 k=H e=0 t=2.3'
+328966000 n13 [INFO: BC        ] GEN id=13 seq=1 k=H e=0
+328967000 n13 [INFO: BC        ] TX id=13 seq=1 k=H e=0 'i=13 s=1 k=H e=0 p=0'
+329093352 n1 [INFO: BC        ] REG i=5 s=1 k=H e=0 t=2.3 hops=2 mid=54091 n=12
+331133320 n1 [INFO: BC        ] REG i=13 s=1 k=H e=0 p=0 hops=2 mid=34493 n=13
+331172680 n5 [INFO: BC        ] RX id=5 seq=1 code=2.04
+331422680 n13 [INFO: BC        ] RX id=13 seq=1 code=2.04
+337451432 n4 [WARN: 6LoWPAN   ] input: empty packet
+353431432 n4 [WARN: 6LoWPAN   ] input: empty packet
+360022000 n2 [INFO: BC        ] EN id=2 t=360 cpu=360000000 lpm=0 tx=120128 rx=17713884 tot=360000000
+360127000 n1 [INFO: BC        ] EN id=1 t=360 cpu=360000000 lpm=0 tx=125536 rx=9680796 tot=360000000
+360155000 n7 [INFO: BC        ] EN id=7 t=360 cpu=360000000 lpm=0 tx=97088 rx=110332680 tot=360000000
+360396000 n10 [INFO: BC        ] EN id=10 t=360 cpu=360000000 lpm=0 tx=57664 rx=168027308 tot=360000000
+360414000 n6 [INFO: BC        ] EN id=6 t=360 cpu=360000000 lpm=0 tx=69920 rx=44376176 tot=360000000
+360471020 n11 [INFO: BC        ] EN id=11 t=360 cpu=360000020 lpm=0 tx=82272 rx=94556496 tot=360000020
+360480000 n8 [INFO: BC        ] EN id=8 t=360 cpu=360000000 lpm=0 tx=157504 rx=75273020 tot=360000000
+360502000 n12 [INFO: BC        ] EN id=12 t=360 cpu=360000000 lpm=0 tx=73184 rx=86835496 tot=360000000
+360587000 n14 [INFO: BC        ] EN id=14 t=360 cpu=360000000 lpm=0 tx=60448 rx=148500016 tot=360000000
+360661020 n9 [INFO: BC        ] EN id=9 t=360 cpu=360001020 lpm=0 tx=165632 rx=51905252 tot=360001020
+360845000 n3 [INFO: BC        ] EN id=3 t=360 cpu=360000000 lpm=0 tx=215904 rx=16970044 tot=360000000
+360921020 n5 [INFO: BC        ] EN id=5 t=360 cpu=360002020 lpm=0 tx=173472 rx=32370936 tot=360002020
+360926000 n4 [INFO: BC        ] EN id=4 t=360 cpu=360000000 lpm=0 tx=117984 rx=40018780 tot=360000000
+360966000 n13 [INFO: BC        ] EN id=13 t=360 cpu=360000000 lpm=0 tx=87552 rx=32242272 tot=360000000
+420022000 n2 [INFO: BC        ] EN id=2 t=420 cpu=420000000 lpm=0 tx=127808 rx=19355508 tot=420000000
+420127000 n1 [INFO: BC        ] EN id=1 t=420 cpu=420000000 lpm=0 tx=130016 rx=11282796 tot=420000000
+420155000 n7 [INFO: BC        ] EN id=7 t=420 cpu=420000000 lpm=0 tx=104768 rx=111973520 tot=420000000
+420396000 n10 [INFO: BC        ] EN id=10 t=420 cpu=420000000 lpm=0 tx=71552 rx=169667784 tot=420000000
+420414000 n6 [INFO: BC        ] EVT id=6 ev=1 tipo=APERTURA val=1
+420414000 n6 [INFO: BC        ] GEN id=6 seq=2 k=A e=1
+420415000 n6 [INFO: BC        ] TX id=6 seq=2 k=A e=1 'i=6 s=2 k=A e=1 p=1'
+420415000 n6 [INFO: BC        ] EN id=6 t=420 cpu=420001000 lpm=0 tx=76576 rx=46024476 tot=420001000
+420471000 n11 [INFO: BC        ] EN id=11 t=420 cpu=420000000 lpm=0 tx=91424 rx=96198220 tot=420000000
+420480000 n8 [INFO: BC        ] EN id=8 t=420 cpu=420000000 lpm=0 tx=169312 rx=76913080 tot=420000000
+420502000 n12 [INFO: BC        ] EN id=12 t=420 cpu=420000000 lpm=0 tx=79872 rx=88484520 tot=420000000
+420587000 n14 [INFO: BC        ] EN id=14 t=420 cpu=420000000 lpm=0 tx=71136 rx=150146076 tot=420000000
+420660000 n9 [INFO: BC        ] EN id=9 t=420 cpu=420000000 lpm=0 tx=178176 rx=53550028 tot=420000000
+420723288 n1 [INFO: BC        ] REG i=6 s=2 k=A e=1 p=1 hops=2 mid=51377 n=14
+420772680 n6 [INFO: BC        ] RX id=6 seq=2 code=2.04
+420845000 n3 [INFO: BC        ] EN id=3 t=420 cpu=420000000 lpm=0 tx=230240 rx=18619484 tot=420000000
+420919000 n5 [INFO: BC        ] EN id=5 t=420 cpu=420000000 lpm=0 tx=181696 rx=34011188 tot=420000000
+420926000 n4 [INFO: BC        ] EN id=4 t=420 cpu=420000000 lpm=0 tx=123008 rx=41663960 tot=420000000
+420966000 n13 [INFO: BC        ] EN id=13 t=420 cpu=420000000 lpm=0 tx=95232 rx=33886116 tot=420000000
+480022000 n2 [INFO: BC        ] EN id=2 t=480 cpu=480000000 lpm=0 tx=136416 rx=20999716 tot=480000000
+480127000 n1 [INFO: BC        ] EN id=1 t=480 cpu=480000000 lpm=0 tx=140800 rx=12890276 tot=480000000
+480155000 n7 [INFO: BC        ] EN id=7 t=480 cpu=480000000 lpm=0 tx=112992 rx=113619444 tot=480000000
+480396000 n10 [INFO: BC        ] EN id=10 t=480 cpu=480000000 lpm=0 tx=76032 rx=171311664 tot=480000000
+480414000 n6 [INFO: BC        ] EVT id=6 ev=2 tipo=CIERRE val=0
+480414000 n6 [INFO: BC        ] GEN id=6 seq=3 k=N e=2
+480415000 n6 [INFO: BC        ] TX id=6 seq=3 k=N e=2 'i=6 s=3 k=N e=2 p=0'
+480415000 n6 [INFO: BC        ] EN id=6 t=480 cpu=480001000 lpm=0 tx=85184 rx=47669048 tot=480001000
+480471000 n11 [INFO: BC        ] EN id=11 t=480 cpu=480000000 lpm=0 tx=99648 rx=97841144 tot=480000000
+480480000 n8 [INFO: BC        ] EN id=8 t=480 cpu=480000000 lpm=0 tx=173792 rx=78551740 tot=480000000
+480502000 n12 [INFO: BC        ] EN id=12 t=480 cpu=480000000 lpm=0 tx=88640 rx=90129524 tot=480000000
+480587000 n14 [INFO: BC        ] EN id=14 t=480 cpu=480000000 lpm=0 tx=78816 rx=151787700 tot=480000000
+480660000 n9 [INFO: BC        ] EN id=9 t=480 cpu=480000000 lpm=0 tx=185856 rx=55196872 tot=480000000
+480733288 n1 [INFO: BC        ] REG i=6 s=3 k=N e=2 p=0 hops=2 mid=51378 n=15
+480782680 n6 [INFO: BC        ] RX id=6 seq=3 code=2.04
+480845000 n3 [INFO: BC        ] EN id=3 t=480 cpu=480000000 lpm=0 tx=244576 rx=20265468 tot=480000000
+480919000 n5 [INFO: BC        ] EN id=5 t=480 cpu=480000000 lpm=0 tx=187296 rx=35655396 tot=480000000
+480926000 n4 [INFO: BC        ] EN id=4 t=480 cpu=480000000 lpm=0 tx=131808 rx=43305912 tot=480000000
+480966000 n13 [INFO: BC        ] EN id=13 t=480 cpu=480000000 lpm=0 tx=104384 rx=35527516 tot=480000000
+540022000 n2 [INFO: BC        ] EN id=2 t=540 cpu=540000000 lpm=0 tx=144096 rx=22643556 tot=540000000
+540127000 n1 [INFO: BC        ] EN id=1 t=540 cpu=540000000 lpm=0 tx=147456 rx=14497756 tot=540000000
+540155000 n7 [INFO: BC        ] EN id=7 t=540 cpu=540000000 lpm=0 tx=125344 rx=115261588 tot=540000000
+540396000 n10 [INFO: BC        ] EN id=10 t=540 cpu=540000000 lpm=0 tx=85376 rx=172957916 tot=540000000
+540414000 n6 [INFO: BC        ] EN id=6 t=540 cpu=540000000 lpm=0 tx=97376 rx=49317208 tot=540000000
+540471000 n11 [INFO: BC        ] EN id=11 t=540 cpu=540000000 lpm=0 tx=105792 rx=99491544 tot=540000000
+540480000 n8 [INFO: BC        ] EN id=8 t=540 cpu=540000000 lpm=0 tx=182592 rx=80200800 tot=540000000
+540502000 n12 [INFO: BC        ] EN id=12 t=540 cpu=540000000 lpm=0 tx=96864 rx=91778776 tot=540000000
+540587000 n14 [INFO: BC        ] EN id=14 t=540 cpu=540000000 lpm=0 tx=84416 rx=153436800 tot=540000000
+540660000 n9 [INFO: BC        ] EN id=9 t=540 cpu=540000000 lpm=0 tx=190336 rx=56841076 tot=540000000
+540845000 n3 [INFO: BC        ] EN id=3 t=540 cpu=540000000 lpm=0 tx=252064 rx=21911564 tot=540000000
+540919000 n5 [INFO: BC        ] EN id=5 t=540 cpu=540000000 lpm=0 tx=197984 rx=37296236 tot=540000000
+540926000 n4 [INFO: BC        ] EN id=4 t=540 cpu=540000000 lpm=0 tx=136832 rx=44950636 tot=540000000
+540966000 n13 [INFO: BC        ] EVT id=13 ev=1 tipo=APERTURA val=1
+540966000 n13 [INFO: BC        ] GEN id=13 seq=2 k=A e=1
+540967000 n13 [INFO: BC        ] TX id=13 seq=2 k=A e=1 'i=13 s=2 k=A e=1 p=1'
+540967000 n13 [INFO: BC        ] EN id=13 t=540 cpu=540001000 lpm=0 tx=108864 rx=37170612 tot=540001000
+541253320 n1 [INFO: BC        ] REG i=13 s=2 k=A e=1 p=1 hops=2 mid=34494 n=16
+541372680 n13 [INFO: BC        ] RX id=13 seq=2 code=2.04
+600022000 n2 [INFO: BC        ] EN id=2 t=600 cpu=600000000 lpm=0 tx=152896 rx=24287400 tot=600000000
+600127000 n1 [INFO: BC        ] EN id=1 t=600 cpu=600000000 lpm=0 tx=155232 rx=16101160 tot=600000000
+600155000 n7 [INFO: BC        ] EN id=7 t=600 cpu=600000000 lpm=0 tx=130912 rx=116907284 tot=600000000
+600396000 n10 [INFO: BC        ] EN id=10 t=600 cpu=600000000 lpm=0 tx=89856 rx=174602904 tot=600000000
+600414000 n6 [INFO: BC        ] EN id=6 t=600 cpu=600000000 lpm=0 tx=102400 rx=50960496 tot=600000000
+600471000 n11 [INFO: BC        ] EN id=11 t=600 cpu=600000000 lpm=0 tx=116480 rx=101131276 tot=600000000
+600481020 n8 [INFO: BC        ] EN id=8 t=600 cpu=600001020 lpm=0 tx=193280 rx=81838640 tot=600001020
+600502000 n12 [INFO: BC        ] EN id=12 t=600 cpu=600000000 lpm=0 tx=105088 rx=93420916 tot=600000000
+600587000 n14 [INFO: BC        ] EN id=14 t=600 cpu=600000000 lpm=0 tx=88896 rx=155078788 tot=600000000
+600661020 n9 [INFO: BC        ] EN id=9 t=600 cpu=600001020 lpm=0 tx=204768 rx=58482328 tot=600001020
+600845000 n3 [INFO: BC        ] EN id=3 t=600 cpu=600000000 lpm=0 tx=262112 rx=23550512 tot=600000000
+600919000 n5 [INFO: BC        ] EN id=5 t=600 cpu=600000000 lpm=0 tx=206784 rx=38943076 tot=600000000
+600926000 n4 [INFO: BC        ] EN id=4 t=600 cpu=600000000 lpm=0 tx=145600 rx=46598968 tot=600000000
+600966000 n13 [INFO: BC        ] EN id=13 t=600 cpu=600000000 lpm=0 tx=116416 rx=38815256 tot=600000000
+601396000 n10 [INFO: BC        ] GEN id=10 seq=2 k=H e=0
+601397000 n10 [INFO: BC        ] TX id=10 seq=2 k=H e=0 'i=10 s=2 k=H e=0 t=3.1'
+601943384 n1 [INFO: BC        ] REG i=10 s=2 k=H e=0 t=3.1 hops=4 mid=55199 n=17
+602033192 n10 [INFO: BC        ] RX id=10 seq=2 code=2.04
+606022000 n2 [INFO: BC        ] GEN id=2 seq=2 k=H e=0
+606023000 n2 [INFO: BC        ] TX id=2 seq=2 k=H e=0 'i=2 s=2 k=H e=0 t=3.7'
+606193064 n1 [INFO: BC        ] REG i=2 s=2 k=H e=0 t=3.7 hops=1 mid=24587 n=18
+606202136 n2 [INFO: BC        ] RX id=2 seq=2 code=2.04
+607660000 n9 [INFO: BC        ] GEN id=9 seq=2 k=H e=0
+607661000 n9 [INFO: BC        ] TX id=9 seq=2 k=H e=0 'i=9 s=2 k=H e=0 p=0'
+608063288 n1 [INFO: BC        ] REG i=9 s=2 k=H e=0 p=0 hops=3 mid=48880 n=19
+608142936 n9 [INFO: BC        ] RX id=9 seq=2 code=2.04
+609155000 n7 [INFO: BC        ] GEN id=7 seq=2 k=H e=0
+609156000 n7 [INFO: BC        ] TX id=7 seq=2 k=H e=0 'i=7 s=2 k=H e=0 t=2.8'
+609593352 n1 [INFO: BC        ] REG i=7 s=2 k=H e=0 t=2.8 hops=3 mid=14862 n=20
+609652936 n7 [INFO: BC        ] RX id=7 seq=2 code=2.04
+613471000 n11 [INFO: BC        ] GEN id=11 seq=2 k=H e=0
+613472000 n11 [INFO: BC        ] TX id=11 seq=2 k=H e=0 'i=11 s=2 k=H e=0 t=3.9'
+614013384 n1 [INFO: BC        ] REG i=11 s=2 k=H e=0 t=3.9 hops=5 mid=50129 n=21
+614283448 n11 [INFO: BC        ] RX id=11 seq=2 code=2.04
+616845000 n3 [INFO: BC        ] GEN id=3 seq=2 k=H e=0
+616846000 n3 [INFO: BC        ] TX id=3 seq=2 k=H e=0 'i=3 s=2 k=H e=0 t=3.7'
+616903064 n1 [INFO: BC        ] REG i=3 s=2 k=H e=0 t=3.7 hops=1 mid=56457 n=22
+616922136 n3 [INFO: BC        ] RX id=3 seq=2 code=2.04
+619502000 n12 [INFO: BC        ] GEN id=12 seq=2 k=H e=0
+619503000 n12 [INFO: BC        ] TX id=12 seq=2 k=H e=0 'i=12 s=2 k=H e=0 p=0'
+619963320 n1 [INFO: BC        ] REG i=12 s=2 k=H e=0 p=0 hops=4 mid=36879 n=23
+620073192 n12 [INFO: BC        ] RX id=12 seq=2 code=2.04
+621587000 n14 [INFO: BC        ] GEN id=14 seq=2 k=H e=0
+621588000 n14 [INFO: BC        ] TX id=14 seq=2 k=H e=0 'i=14 s=2 k=H e=0 p=0'
+622173320 n1 [INFO: BC        ] REG i=14 s=2 k=H e=0 p=0 hops=5 mid=53799 n=24
+622473448 n14 [INFO: BC        ] RX id=14 seq=2 code=2.04
+623480000 n8 [INFO: BC        ] GEN id=8 seq=2 k=H e=0
+623481000 n8 [INFO: BC        ] TX id=8 seq=2 k=H e=0 'i=8 s=2 k=H e=0 t=4.2'
+624043352 n1 [INFO: BC        ] REG i=8 s=2 k=H e=0 t=4.2 hops=4 mid=49300 n=25
+624283192 n8 [INFO: BC        ] RX id=8 seq=2 code=2.04
+625414000 n6 [INFO: BC        ] GEN id=6 seq=4 k=H e=2
+625415000 n6 [INFO: BC        ] TX id=6 seq=4 k=H e=2 'i=6 s=4 k=H e=2 p=0'
+625573288 n1 [INFO: BC        ] REG i=6 s=4 k=H e=2 p=0 hops=2 mid=51379 n=26
+625622680 n6 [INFO: BC        ] RX id=6 seq=4 code=2.04
+625926000 n4 [INFO: BC        ] GEN id=4 seq=2 k=H e=0
+625927000 n4 [INFO: BC        ] TX id=4 seq=2 k=H e=0 'i=4 s=2 k=H e=0 t=2.9'
+626253352 n1 [INFO: BC        ] REG i=4 s=2 k=H e=0 t=2.9 hops=2 mid=32626 n=27
+626282680 n4 [INFO: BC        ] RX id=4 seq=2 code=2.04
+628919000 n5 [INFO: BC        ] GEN id=5 seq=2 k=H e=0
+628920000 n5 [INFO: BC        ] TX id=5 seq=2 k=H e=0 'i=5 s=2 k=H e=0 t=2.2'
+628966000 n13 [INFO: BC        ] GEN id=13 seq=3 k=H e=1
+628967000 n13 [INFO: BC        ] TX id=13 seq=3 k=H e=1 'i=13 s=3 k=H e=1 p=1'
+629483352 n1 [INFO: BC        ] REG i=5 s=2 k=H e=0 t=2.2 hops=2 mid=54092 n=28
+629692680 n5 [INFO: BC        ] RX id=5 seq=2 code=2.04
+630333320 n1 [INFO: BC        ] REG i=13 s=3 k=H e=1 p=1 hops=2 mid=34495 n=29
+630452680 n13 [INFO: BC        ] RX id=13 seq=3 code=2.04
+660022000 n2 [INFO: BC        ] EN id=2 t=660 cpu=660000000 lpm=0 tx=181024 rx=25934368 tot=660000000
+660127000 n1 [INFO: BC        ] EN id=1 t=660 cpu=660000000 lpm=0 tx=192704 rx=17728092 tot=660000000
+660155000 n7 [INFO: BC        ] EN id=7 t=660 cpu=660000000 lpm=0 tx=148640 rx=118557264 tot=660000000
+660396000 n10 [INFO: BC        ] EN id=10 t=660 cpu=660000000 lpm=0 tx=104224 rx=176245212 tot=660000000
+660414000 n6 [INFO: BC        ] EN id=6 t=660 cpu=660000000 lpm=0 tx=111008 rx=52602848 tot=660000000
+660471000 n11 [INFO: BC        ] EN id=11 t=660 cpu=660000000 lpm=0 tx=127840 rx=102779056 tot=660000000
+660480000 n8 [INFO: BC        ] EN id=8 t=660 cpu=660000000 lpm=0 tx=217856 rx=83490148 tot=660000000
+660502000 n12 [INFO: BC        ] EN id=12 t=660 cpu=660000000 lpm=0 tx=119392 rx=95065444 tot=660000000
+660587000 n14 [INFO: BC        ] EN id=14 t=660 cpu=660000000 lpm=0 tx=100576 rx=156721200 tot=660000000
+660660000 n9 [INFO: BC        ] EVT id=9 ev=1 tipo=APERTURA val=1
+660660000 n9 [INFO: BC        ] GEN id=9 seq=3 k=A e=1
+660661000 n9 [INFO: BC        ] TX id=9 seq=3 k=A e=1 'i=9 s=3 k=A e=1 p=1'
+660661000 n9 [INFO: BC        ] EN id=9 t=660 cpu=660001000 lpm=0 tx=243104 rx=60137264 tot=660001000
+660845000 n3 [INFO: BC        ] EN id=3 t=660 cpu=660000000 lpm=0 tx=316864 rx=25214704 tot=660000000
+660919000 n5 [INFO: BC        ] EN id=5 t=660 cpu=660000000 lpm=0 tx=255232 rx=40603880 tot=660000000
+660926000 n4 [INFO: BC        ] EN id=4 t=660 cpu=660000000 lpm=0 tx=172448 rx=48248080 tot=660000000
+660966000 n13 [INFO: BC        ] EVT id=13 ev=2 tipo=CIERRE val=0
+660966000 n13 [INFO: BC        ] GEN id=13 seq=4 k=N e=2
+660967000 n13 [INFO: BC        ] TX id=13 seq=4 k=N e=2 'i=13 s=4 k=N e=2 p=0'
+660967000 n13 [INFO: BC        ] EN id=13 t=660 cpu=660001000 lpm=0 tx=132672 rx=40459900 tot=660001000
+661103288 n1 [INFO: BC        ] REG i=9 s=3 k=A e=1 p=1 hops=3 mid=48881 n=30
+661953320 n1 [INFO: BC        ] REG i=13 s=4 k=N e=2 p=0 hops=2 mid=34496 n=31
+662712936 n9 [INFO: BC        ] RX id=9 seq=3 code=2.04
+662922680 n13 [INFO: BC        ] RX id=13 seq=4 code=2.04
+720022000 n2 [INFO: BC        ] EN id=2 t=720 cpu=720000000 lpm=0 tx=185504 rx=27575248 tot=720000000
+720127000 n1 [INFO: BC        ] EN id=1 t=720 cpu=720000000 lpm=0 tx=207456 rx=19338868 tot=720000000
+720155000 n7 [INFO: BC        ] EN id=7 t=720 cpu=720000000 lpm=0 tx=156864 rx=120199408 tot=720000000
+720396000 n10 [INFO: BC        ] EN id=10 t=720 cpu=720000000 lpm=0 tx=111904 rx=177886836 tot=720000000
+720414000 n6 [INFO: BC        ] EN id=6 t=720 cpu=720000000 lpm=0 tx=115488 rx=54245948 tot=720000000
+720471000 n11 [INFO: BC        ] EN id=11 t=720 cpu=720000000 lpm=0 tx=133984 rx=104420456 tot=720000000
+720480000 n8 [INFO: BC        ] EN id=8 t=720 cpu=720000000 lpm=0 tx=224000 rx=85126328 tot=720000000
+720502000 n12 [INFO: BC        ] EN id=12 t=720 cpu=720000000 lpm=0 tx=127072 rx=96707068 tot=720000000
+720587000 n14 [INFO: BC        ] EN id=14 t=720 cpu=720000000 lpm=0 tx=105056 rx=158361300 tot=720000000
+720660000 n9 [INFO: BC        ] EVT id=9 ev=2 tipo=CIERRE val=0
+720660000 n9 [INFO: BC        ] GEN id=9 seq=4 k=N e=2
+720661000 n9 [INFO: BC        ] TX id=9 seq=4 k=N e=2 'i=9 s=4 k=N e=2 p=0'
+720661000 n9 [INFO: BC        ] EN id=9 t=720 cpu=720001000 lpm=0 tx=254912 rx=61791508 tot=720001000
+720845000 n3 [INFO: BC        ] EN id=3 t=720 cpu=720000000 lpm=0 tx=333824 rx=26856756 tot=720000000
+720919000 n5 [INFO: BC        ] EN id=5 t=720 cpu=720000000 lpm=0 tx=265760 rx=42249340 tot=720000000
+720926000 n4 [INFO: BC        ] EN id=4 t=720 cpu=720000000 lpm=0 tx=181248 rx=49889704 tot=720000000
+720966000 n13 [INFO: BC        ] EN id=13 t=720 cpu=720000000 lpm=0 tx=147808 rx=42106764 tot=720000000
+721113288 n1 [INFO: BC        ] REG i=9 s=4 k=N e=2 p=0 hops=3 mid=48882 n=32
+721192936 n9 [INFO: BC        ] RX id=9 seq=4 code=2.04
+735845000 n3 [INFO: BC        ] EVT id=3 ev=1 tipo=TEMP_ALTA val=61
+735845000 n3 [INFO: BC        ] GEN id=3 seq=3 k=A e=1
+735846000 n3 [INFO: BC        ] TX id=3 seq=3 k=A e=1 'i=3 s=3 k=A e=1 t=6.1'
+735903064 n1 [INFO: BC        ] REG i=3 s=3 k=A e=1 t=6.1 hops=1 mid=56458 n=33
+735922136 n3 [INFO: BC        ] RX id=3 seq=3 code=2.04
+765022000 n2 [INFO: BC        ] EVT id=2 ev=1 tipo=TEMP_ALTA val=62
+765022000 n2 [INFO: BC        ] GEN id=2 seq=3 k=A e=1
+765023000 n2 [INFO: BC        ] TX id=2 seq=3 k=A e=1 'i=2 s=3 k=A e=1 t=6.2'
+765143064 n1 [INFO: BC        ] REG i=2 s=3 k=A e=1 t=6.2 hops=1 mid=24588 n=34
+765152136 n2 [INFO: BC        ] RX id=2 seq=3 code=2.04
+780022000 n2 [INFO: BC        ] EN id=2 t=780 cpu=780000000 lpm=0 tx=192832 rx=29218568 tot=780000000
+780127000 n1 [INFO: BC        ] EN id=1 t=780 cpu=780000000 lpm=0 tx=219328 rx=20947536 tot=780000000
+780155000 n7 [INFO: BC        ] EN id=7 t=780 cpu=780000000 lpm=0 tx=161344 rx=121843288 tot=780000000
+780396000 n10 [INFO: BC        ] EN id=10 t=780 cpu=780000000 lpm=0 tx=120128 rx=179529760 tot=780000000
+780414000 n6 [INFO: BC        ] EN id=6 t=780 cpu=780000000 lpm=0 tx=121088 rx=55889828 tot=780000000
+780471000 n11 [INFO: BC        ] EN id=11 t=780 cpu=780000000 lpm=0 tx=142208 rx=106069380 tot=780000000
+780480000 n8 [INFO: BC        ] EN id=8 t=780 cpu=780000000 lpm=0 tx=232224 rx=86775252 tot=780000000
+780502000 n12 [INFO: BC        ] EN id=12 t=780 cpu=780000000 lpm=0 tx=134752 rx=98351692 tot=780000000
+780587000 n14 [INFO: BC        ] EN id=14 t=780 cpu=780000000 lpm=0 tx=109536 rx=160002180 tot=780000000
+780660000 n9 [INFO: BC        ] EN id=9 t=780 cpu=780000000 lpm=0 tx=262432 rx=63429628 tot=780000000
+780845000 n3 [INFO: BC        ] EN id=3 t=780 cpu=780000000 lpm=0 tx=346944 rx=28502436 tot=780000000
+780919000 n5 [INFO: BC        ] EN id=5 t=780 cpu=780000000 lpm=0 tx=281152 rx=43892328 tot=780000000
+780926000 n4 [INFO: BC        ] EN id=4 t=780 cpu=780000000 lpm=0 tx=188928 rx=51534328 tot=780000000
+780966000 n13 [INFO: BC        ] EN id=13 t=780 cpu=780000000 lpm=0 tx=152832 rx=43745944 tot=780000000
+840022000 n2 [INFO: BC        ] EN id=2 t=840 cpu=840000000 lpm=0 tx=198432 rx=30858668 tot=840000000
+840127000 n1 [INFO: BC        ] EN id=1 t=840 cpu=840000000 lpm=0 tx=224928 rx=22552536 tot=840000000
+840155000 n7 [INFO: BC        ] EN id=7 t=840 cpu=840000000 lpm=0 tx=170688 rx=123486212 tot=840000000
+840396000 n10 [INFO: BC        ] EN id=10 t=840 cpu=840000000 lpm=0 tx=126272 rx=181180160 tot=840000000
+840414000 n6 [INFO: BC        ] EN id=6 t=840 cpu=840000000 lpm=0 tx=125568 rx=57530708 tot=840000000
+840471000 n11 [INFO: BC        ] EN id=11 t=840 cpu=840000000 lpm=0 tx=149888 rx=107711004 tot=840000000
+840480000 n8 [INFO: BC        ] EN id=8 t=840 cpu=840000000 lpm=0 tx=239904 rx=88410876 tot=840000000
+840502000 n12 [INFO: BC        ] EN id=12 t=840 cpu=840000000 lpm=0 tx=143552 rx=99996316 tot=840000000
+840587000 n14 [INFO: BC        ] EN id=14 t=840 cpu=840000000 lpm=0 tx=115104 rx=161645660 tot=840000000
+840660000 n9 [INFO: BC        ] EN id=9 t=840 cpu=840000000 lpm=0 tx=271200 rx=65079852 tot=840000000
+840845000 n3 [INFO: BC        ] EN id=3 t=840 cpu=840000000 lpm=0 tx=351424 rx=30142536 tot=840000000
+840919000 n5 [INFO: BC        ] EN id=5 t=840 cpu=840000000 lpm=0 tx=288832 rx=45530952 tot=840000000
+840926000 n4 [INFO: BC        ] EN id=4 t=840 cpu=840000000 lpm=0 tx=196608 rx=53178172 tot=840000000
+840966000 n13 [INFO: BC        ] EN id=13 t=840 cpu=840000000 lpm=0 tx=157856 rx=45385124 tot=840000000
+900022000 n2 [INFO: BC        ] EN id=2 t=900 cpu=900000000 lpm=0 tx=202912 rx=32500656 tot=900000000
+900127000 n1 [INFO: BC        ] EN id=1 t=900 cpu=900000000 lpm=0 tx=232416 rx=24154536 tot=900000000
+900155000 n7 [INFO: BC        ] EN id=7 t=900 cpu=900000000 lpm=0 tx=175712 rx=125130612 tot=900000000
+900396000 n10 [INFO: BC        ] EN id=10 t=900 cpu=900000000 lpm=0 tx=135616 rx=182826084 tot=900000000
+900414000 n6 [INFO: BC        ] EN id=6 t=900 cpu=900000000 lpm=0 tx=131168 rx=59177588 tot=900000000
+900471000 n11 [INFO: BC        ] EN id=11 t=900 cpu=900000000 lpm=0 tx=158112 rx=109356148 tot=900000000
+900480000 n8 [INFO: BC        ] EN id=8 t=900 cpu=900000000 lpm=0 tx=245504 rx=90056976 tot=900000000
+900502000 n12 [INFO: BC        ] EVT id=12 ev=1 tipo=APERTURA val=1
+900502000 n12 [INFO: BC        ] GEN id=12 seq=3 k=A e=1
+900503000 n12 [INFO: BC        ] TX id=12 seq=3 k=A e=1 'i=12 s=3 k=A e=1 p=1'
+900503000 n12 [INFO: BC        ] EN id=12 t=900 cpu=900001000 lpm=0 tx=148032 rx=101636416 tot=900001000
+900587000 n14 [INFO: BC        ] EN id=14 t=900 cpu=900000000 lpm=0 tx=120704 rx=163285760 tot=900000000
+900660000 n9 [INFO: BC        ] EN id=9 t=900 cpu=900000000 lpm=0 tx=280544 rx=66719104 tot=900000000
+900845000 n3 [INFO: BC        ] EN id=3 t=900 cpu=900000000 lpm=0 tx=356448 rx=31791440 tot=900000000
+900919000 n5 [INFO: BC        ] EN id=5 t=900 cpu=900000000 lpm=0 tx=296672 rx=47179492 tot=900000000
+900926000 n4 [INFO: BC        ] EN id=4 t=900 cpu=900000000 lpm=0 tx=202208 rx=54822052 tot=900000000
+900966000 n13 [INFO: BC        ] EN id=13 t=900 cpu=900000000 lpm=0 tx=163456 rx=47029004 tot=900000000
+900973320 n1 [INFO: BC        ] REG i=12 s=3 k=A e=1 p=1 hops=4 mid=36880 n=35
+901083192 n12 [INFO: BC        ] RX id=12 seq=3 code=2.04
+901396000 n10 [INFO: BC        ] GEN id=10 seq=3 k=H e=0
+901397000 n10 [INFO: BC        ] TX id=10 seq=3 k=H e=0 'i=10 s=3 k=H e=0 t=2.8'
+901993384 n1 [INFO: BC        ] REG i=10 s=3 k=H e=0 t=2.8 hops=4 mid=55200 n=36
+902083192 n10 [INFO: BC        ] RX id=10 seq=3 code=2.04
+906022000 n2 [INFO: BC        ] GEN id=2 seq=4 k=H e=1
+906023000 n2 [INFO: BC        ] TX id=2 seq=4 k=H e=1 'i=2 s=4 k=H e=1 t=8.6'
+906073064 n1 [INFO: BC        ] REG i=2 s=4 k=H e=1 t=8.6 hops=1 mid=24589 n=37
+906082136 n2 [INFO: BC        ] RX id=2 seq=4 code=2.04
+907660000 n9 [INFO: BC        ] GEN id=9 seq=5 k=H e=2
+907661000 n9 [INFO: BC        ] TX id=9 seq=5 k=H e=2 'i=9 s=5 k=H e=2 p=0'
+908113288 n1 [INFO: BC        ] REG i=9 s=5 k=H e=2 p=0 hops=3 mid=48883 n=38
+908192936 n9 [INFO: BC        ] RX id=9 seq=5 code=2.04
+909155000 n7 [INFO: BC        ] GEN id=7 seq=3 k=H e=0
+909156000 n7 [INFO: BC        ] TX id=7 seq=3 k=H e=0 'i=7 s=3 k=H e=0 t=3.0'
+909473352 n1 [INFO: BC        ] REG i=7 s=3 k=H e=0 t=3.0 hops=3 mid=14863 n=39
+909532936 n7 [INFO: BC        ] RX id=7 seq=3 code=2.04
+913471000 n11 [INFO: BC        ] GEN id=11 seq=3 k=H e=0
+913472000 n11 [INFO: BC        ] TX id=11 seq=3 k=H e=0 'i=11 s=3 k=H e=0 t=3.9'
+914063384 n1 [INFO: BC        ] REG i=11 s=3 k=H e=0 t=3.9 hops=5 mid=50130 n=40
+914333448 n11 [INFO: BC        ] RX id=11 seq=3 code=2.04
+916845000 n3 [INFO: BC        ] GEN id=3 seq=4 k=H e=1
+916846000 n3 [INFO: BC        ] TX id=3 seq=4 k=H e=1 'i=3 s=4 k=H e=1 t=8.3'
+916953064 n1 [INFO: BC        ] REG i=3 s=4 k=H e=1 t=8.3 hops=1 mid=56459 n=41
+916972136 n3 [INFO: BC        ] RX id=3 seq=4 code=2.04
+919502000 n12 [INFO: BC        ] GEN id=12 seq=4 k=H e=1
+919503000 n12 [INFO: BC        ] TX id=12 seq=4 k=H e=1 'i=12 s=4 k=H e=1 p=1'
+920013320 n1 [INFO: BC        ] REG i=12 s=4 k=H e=1 p=1 hops=4 mid=36881 n=42
+920123192 n12 [INFO: BC        ] RX id=12 seq=4 code=2.04
+921587000 n14 [INFO: BC        ] GEN id=14 seq=3 k=H e=0
+921588000 n14 [INFO: BC        ] TX id=14 seq=3 k=H e=0 'i=14 s=3 k=H e=0 p=0'
+922053320 n1 [INFO: BC        ] REG i=14 s=3 k=H e=0 p=0 hops=5 mid=53800 n=43
+922353448 n14 [INFO: BC        ] RX id=14 seq=3 code=2.04
+923481020 n8 [INFO: BC        ] GEN id=8 seq=3 k=H e=0
+923482020 n8 [INFO: BC        ] TX id=8 seq=3 k=H e=0 'i=8 s=3 k=H e=0 t=3.8'
+923923352 n1 [INFO: BC        ] REG i=8 s=3 k=H e=0 t=3.8 hops=4 mid=49301 n=44
+924163192 n8 [INFO: BC        ] RX id=8 seq=3 code=2.04
+925414000 n6 [INFO: BC        ] GEN id=6 seq=5 k=H e=2
+925415000 n6 [INFO: BC        ] TX id=6 seq=5 k=H e=2 'i=6 s=5 k=H e=2 p=0'
+925623288 n1 [INFO: BC        ] REG i=6 s=5 k=H e=2 p=0 hops=2 mid=51380 n=45
+925672680 n6 [INFO: BC        ] RX id=6 seq=5 code=2.04
+925926000 n4 [INFO: BC        ] GEN id=4 seq=3 k=H e=0
+925927000 n4 [INFO: BC        ] TX id=4 seq=3 k=H e=0 'i=4 s=3 k=H e=0 t=2.6'
+926133352 n1 [INFO: BC        ] REG i=4 s=3 k=H e=0 t=2.6 hops=2 mid=32627 n=46
+926162680 n4 [INFO: BC        ] RX id=4 seq=3 code=2.04
+928919000 n5 [INFO: BC        ] GEN id=5 seq=3 k=H e=0
+928920000 n5 [INFO: BC        ] TX id=5 seq=3 k=H e=0 'i=5 s=3 k=H e=0 t=2.0'
+928966000 n13 [INFO: BC        ] GEN id=13 seq=5 k=H e=2
+928967000 n13 [INFO: BC        ] TX id=13 seq=5 k=H e=2 'i=13 s=5 k=H e=2 p=0'
+929533352 n1 [INFO: BC        ] REG i=5 s=3 k=H e=0 t=2.0 hops=2 mid=54093 n=47
+929572680 n5 [INFO: BC        ] RX id=5 seq=3 code=2.04
+929873320 n1 [INFO: BC        ] REG i=13 s=5 k=H e=2 p=0 hops=2 mid=34497 n=48
+929992680 n13 [INFO: BC        ] RX id=13 seq=5 code=2.04
+960022000 n2 [INFO: BC        ] EN id=2 t=960 cpu=960000000 lpm=0 tx=234784 rx=34157560 tot=960000000
+960127000 n1 [INFO: BC        ] EN id=1 t=960 cpu=960000000 lpm=0 tx=270944 rx=25769872 tot=960000000
+960155000 n7 [INFO: BC        ] EN id=7 t=960 cpu=960000000 lpm=0 tx=190240 rx=126777632 tot=960000000
+960396000 n10 [INFO: BC        ] EN id=10 t=960 cpu=960000000 lpm=0 tx=146432 rx=184471984 tot=960000000
+960414000 n6 [INFO: BC        ] EN id=6 t=960 cpu=960000000 lpm=0 tx=140320 rx=60821568 tot=960000000
+960471000 n11 [INFO: BC        ] EN id=11 t=960 cpu=960000000 lpm=0 tx=170592 rx=110994604 tot=960000000
+960480000 n8 [INFO: BC        ] EN id=8 t=960 cpu=960000000 lpm=0 tx=269536 rx=91704964 tot=960000000
+960502000 n12 [INFO: BC        ] EVT id=12 ev=2 tipo=CIERRE val=0
+960502000 n12 [INFO: BC        ] GEN id=12 seq=5 k=N e=2
+960503000 n12 [INFO: BC        ] TX id=12 seq=5 k=N e=2 'i=12 s=5 k=N e=2 p=0'
+960503000 n12 [INFO: BC        ] EN id=12 t=960 cpu=960001000 lpm=0 tx=162944 rx=103284300 tot=960001000
+960587000 n14 [INFO: BC        ] EN id=14 t=960 cpu=960000000 lpm=0 tx=131456 rx=164931916 tot=960000000
+960660000 n9 [INFO: BC        ] EN id=9 t=960 cpu=960000000 lpm=0 tx=323360 rx=68373536 tot=960000000
+960845000 n3 [INFO: BC        ] EN id=3 t=960 cpu=960000000 lpm=0 tx=425344 rx=33463552 tot=960000000
+960919000 n5 [INFO: BC        ] EN id=5 t=960 cpu=960000000 lpm=0 tx=355008 rx=48842564 tot=960000000
+960926000 n4 [INFO: BC        ] EN id=4 t=960 cpu=960000000 lpm=0 tx=225504 rx=56478080 tot=960000000
+960966000 n13 [INFO: BC        ] EN id=13 t=960 cpu=960000000 lpm=0 tx=182272 rx=48676720 tot=960000000
+960983320 n1 [INFO: BC        ] REG i=12 s=5 k=N e=2 p=0 hops=4 mid=36882 n=49
+961093192 n12 [INFO: BC        ] RX id=12 seq=5 code=2.04
+1020022000 n2 [INFO: BC        ] EN id=2 t=1020 cpu=1020000000 lpm=0 tx=239808 rx=35801956 tot=1020000000
+1020127000 n1 [INFO: BC        ] EN id=1 t=1020 cpu=1020000000 lpm=0 tx=278112 rx=27376276 tot=1020000000
+1020155000 n7 [INFO: BC        ] EN id=7 t=1020 cpu=1020000000 lpm=0 tx=199040 rx=128423364 tot=1020000000
+1020396000 n10 [INFO: BC        ] EN id=10 t=1020 cpu=1020000000 lpm=0 tx=154112 rx=186106828 tot=1020000000
+1020414000 n6 [INFO: BC        ] EN id=6 t=1020 cpu=1020000000 lpm=0 tx=148896 rx=62469156 tot=1020000000
+1020471000 n11 [INFO: BC        ] EN id=11 t=1020 cpu=1020000000 lpm=0 tx=178272 rx=112639228 tot=1020000000
+1020480000 n8 [INFO: BC        ] EN id=8 t=1020 cpu=1020000000 lpm=0 tx=274016 rx=93348064 tot=1020000000
+1020502000 n12 [INFO: BC        ] EN id=12 t=1020 cpu=1020000000 lpm=0 tx=171584 rx=104934276 tot=1020000000
+1020587000 n14 [INFO: BC        ] EN id=14 t=1020 cpu=1020000000 lpm=0 tx=137056 rx=166578796 tot=1020000000
+1020660000 n9 [INFO: BC        ] EN id=9 t=1020 cpu=1020000000 lpm=0 tx=338496 rx=70025916 tot=1020000000
+1020845000 n3 [INFO: BC        ] EN id=3 t=1020 cpu=1020000000 lpm=0 tx=435360 rx=35106492 tot=1020000000
+1020919000 n5 [INFO: BC        ] EN id=5 t=1020 cpu=1020000000 lpm=0 tx=367872 rx=50487280 tot=1020000000
+1020926000 n4 [INFO: BC        ] EN id=4 t=1020 cpu=1020000000 lpm=0 tx=237312 rx=58117812 tot=1020000000
+1020966000 n13 [INFO: BC        ] EN id=13 t=1020 cpu=1020000000 lpm=0 tx=191072 rx=50321344 tot=1020000000
+1075022000 n2 [INFO: BC        ] EVT id=2 ev=2 tipo=TEMP_OK val=53
+1075022000 n2 [INFO: BC        ] GEN id=2 seq=5 k=N e=2
+1075023000 n2 [INFO: BC        ] TX id=2 seq=5 k=N e=2 'i=2 s=5 k=N e=2 t=5.3'
+1075053064 n1 [INFO: BC        ] REG i=2 s=5 k=N e=2 t=5.3 hops=1 mid=24590 n=50
+1075062136 n2 [INFO: BC        ] RX id=2 seq=5 code=2.04
+1080022000 n2 [INFO: BC        ] EN id=2 t=1080 cpu=1080000000 lpm=0 tx=254464 rx=37447128 tot=1080000000
+1080127000 n1 [INFO: BC        ] EN id=1 t=1080 cpu=1080000000 lpm=0 tx=285632 rx=28981640 tot=1080000000
+1080155000 n7 [INFO: BC        ] EN id=7 t=1080 cpu=1080000000 lpm=0 tx=210272 rx=130065508 tot=1080000000
+1080396000 n10 [INFO: BC        ] EN id=10 t=1080 cpu=1080000000 lpm=0 tx=161792 rx=187755560 tot=1080000000
+1080414000 n6 [INFO: BC        ] EN id=6 t=1080 cpu=1080000000 lpm=0 tx=153920 rx=64115444 tot=1080000000
+1080471000 n11 [INFO: BC        ] EN id=11 t=1080 cpu=1080000000 lpm=0 tx=187040 rx=114285672 tot=1080000000
+1080481020 n8 [INFO: BC        ] EN id=8 t=1080 cpu=1080001020 lpm=0 tx=283360 rx=94998096 tot=1080001020
+1080502000 n12 [INFO: BC        ] EN id=12 t=1080 cpu=1080000000 lpm=0 tx=179264 rx=106578900 tot=1080000000
+1080587000 n14 [INFO: BC        ] EN id=14 t=1080 cpu=1080000000 lpm=0 tx=145280 rx=168226940 tot=1080000000
+1080660000 n9 [INFO: BC        ] EN id=9 t=1080 cpu=1080000000 lpm=0 tx=343520 rx=71669204 tot=1080000000
+1080845000 n3 [INFO: BC        ] EN id=3 t=1080 cpu=1080000000 lpm=0 tx=443392 rx=36746780 tot=1080000000
+1080919000 n5 [INFO: BC        ] EN id=5 t=1080 cpu=1080000000 lpm=0 tx=376096 rx=52134312 tot=1080000000
+1080926000 n4 [INFO: BC        ] EN id=4 t=1080 cpu=1080000000 lpm=0 tx=244992 rx=59763872 tot=1080000000
+1080966000 n13 [INFO: BC        ] EN id=13 t=1080 cpu=1080000000 lpm=0 tx=195552 rx=51960332 tot=1080000000
+1090845000 n3 [INFO: BC        ] EVT id=3 ev=2 tipo=TEMP_OK val=54
+1090845000 n3 [INFO: BC        ] GEN id=3 seq=5 k=N e=2
+1090846000 n3 [INFO: BC        ] TX id=3 seq=5 k=N e=2 'i=3 s=5 k=N e=2 t=5.4'
+1090863064 n1 [INFO: BC        ] REG i=3 s=5 k=N e=2 t=5.4 hops=1 mid=56460 n=51
+1090882136 n3 [INFO: BC        ] RX id=3 seq=5 code=2.04
+1135480000 n8 [INFO: BC        ] EVT id=8 ev=1 tipo=TEMP_ALTA val=62
+1135480000 n8 [INFO: BC        ] GEN id=8 seq=4 k=A e=1
+1135481000 n8 [INFO: BC        ] TX id=8 seq=4 k=A e=1 'i=8 s=4 k=A e=1 t=6.2'
+1136083352 n1 [INFO: BC        ] REG i=8 s=4 k=A e=1 t=6.2 hops=4 mid=49302 n=52
+1136323192 n8 [INFO: BC        ] RX id=8 seq=4 code=2.04
+1140022000 n2 [INFO: BC        ] EN id=2 t=1140 cpu=1140000000 lpm=0 tx=262144 rx=39088752 tot=1140000000
+1140127000 n1 [INFO: BC        ] EN id=1 t=1140 cpu=1140000000 lpm=0 tx=294720 rx=30592224 tot=1140000000
+1140155000 n7 [INFO: BC        ] EN id=7 t=1140 cpu=1140000000 lpm=0 tx=216416 rx=131715904 tot=1140000000
+1140396000 n10 [INFO: BC        ] EN id=10 t=1140 cpu=1140000000 lpm=0 tx=171136 rx=189401812 tot=1140000000
+1140414000 n6 [INFO: BC        ] EN id=6 t=1140 cpu=1140000000 lpm=0 tx=159488 rx=65764924 tot=1140000000
+1140471000 n11 [INFO: BC        ] EN id=11 t=1140 cpu=1140000000 lpm=0 tx=195264 rx=115932704 tot=1140000000
+1140480000 n8 [INFO: BC        ] EN id=8 t=1140 cpu=1140000000 lpm=0 tx=297152 rx=96639104 tot=1140000000
+1140502000 n12 [INFO: BC        ] EN id=12 t=1140 cpu=1140000000 lpm=0 tx=187872 rx=108220888 tot=1140000000
+1140587000 n14 [INFO: BC        ] EVT id=14 ev=1 tipo=APERTURA val=1
+1140587000 n14 [INFO: BC        ] GEN id=14 seq=4 k=A e=1
+1140588000 n14 [INFO: BC        ] TX id=14 seq=4 k=A e=1 'i=14 s=4 k=A e=1 p=1'
+1140588000 n14 [INFO: BC        ] EN id=14 t=1140 cpu=1140001000 lpm=0 tx=150880 rx=169868928 tot=1140001000
+1140660000 n9 [INFO: BC        ] EN id=9 t=1140 cpu=1140000000 lpm=0 tx=357568 rx=73318724 tot=1140000000
+1140845000 n3 [INFO: BC        ] EN id=3 t=1140 cpu=1140000000 lpm=0 tx=456832 rx=38390560 tot=1140000000
+1140919000 n5 [INFO: BC        ] EN id=5 t=1140 cpu=1140000000 lpm=0 tx=387488 rx=53777184 tot=1140000000
+1140926000 n4 [INFO: BC        ] EN id=4 t=1140 cpu=1140000000 lpm=0 tx=249472 rx=61407752 tot=1140000000
+1140966000 n13 [INFO: BC        ] EN id=13 t=1140 cpu=1140000000 lpm=0 tx=200032 rx=53601212 tot=1140000000
+1141183320 n1 [INFO: BC        ] REG i=14 s=4 k=A e=1 p=1 hops=5 mid=53801 n=53
+1141483448 n14 [INFO: BC        ] RX id=14 seq=4 code=2.04
+1185155000 n7 [INFO: BC        ] EVT id=7 ev=1 tipo=TEMP_ALTA val=61
+1185155000 n7 [INFO: BC        ] GEN id=7 seq=4 k=A e=1
+1185156000 n7 [INFO: BC        ] TX id=7 seq=4 k=A e=1 'i=7 s=4 k=A e=1 t=6.1'
+1185553352 n1 [INFO: BC        ] REG i=7 s=4 k=A e=1 t=6.1 hops=3 mid=14864 n=54
+1185612936 n7 [INFO: BC        ] RX id=7 seq=4 code=2.04
+1200022000 n2 [INFO: BC        ] EN id=2 t=1200 cpu=1200000000 lpm=0 tx=273600 rx=40731276 tot=1200000000
+1200127000 n1 [INFO: BC        ] EN id=1 t=1200 cpu=1200000000 lpm=0 tx=305696 rx=32197064 tot=1200000000
+1200155000 n7 [INFO: BC        ] EN id=7 t=1200 cpu=1200000000 lpm=0 tx=224000 rx=133358912 tot=1200000000
+1200396000 n10 [INFO: BC        ] EN id=10 t=1200 cpu=1200000000 lpm=0 tx=178624 rx=191039692 tot=1200000000
+1200414000 n6 [INFO: BC        ] EN id=6 t=1200 cpu=1200000000 lpm=0 tx=165088 rx=67405804 tot=1200000000
+1200471000 n11 [INFO: BC        ] EN id=11 t=1200 cpu=1200000000 lpm=0 tx=202752 rx=117571692 tot=1200000000
+1200480000 n8 [INFO: BC        ] EN id=8 t=1200 cpu=1200000000 lpm=0 tx=311968 rx=98288260 tot=1200000000
+1200502000 n12 [INFO: BC        ] EN id=12 t=1200 cpu=1200000000 lpm=0 tx=196096 rx=109865248 tot=1200000000
+1200587000 n14 [INFO: BC        ] EN id=14 t=1200 cpu=1200000000 lpm=0 tx=158432 rx=171515448 tot=1200000000
+1200660000 n9 [INFO: BC        ] EN id=9 t=1200 cpu=1200000000 lpm=0 tx=372960 rx=74965760 tot=1200000000
+1200845000 n3 [INFO: BC        ] EN id=3 t=1200 cpu=1200000000 lpm=0 tx=467648 rx=40036564 tot=1200000000
+1200919000 n5 [INFO: BC        ] EN id=5 t=1200 cpu=1200000000 lpm=0 tx=402880 rx=55428384 tot=1200000000
+1200926000 n4 [INFO: BC        ] EN id=4 t=1200 cpu=1200000000 lpm=0 tx=264352 rx=63050620 tot=1200000000
+1200966000 n13 [INFO: BC        ] EN id=13 t=1200 cpu=1200000000 lpm=0 tx=204512 rx=55239092 tot=1200000000
+1201396000 n10 [INFO: BC        ] GEN id=10 seq=4 k=H e=0
+1201397000 n10 [INFO: BC        ] TX id=10 seq=4 k=H e=0 'i=10 s=4 k=H e=0 t=3.1'
+1201873384 n1 [INFO: BC        ] REG i=10 s=4 k=H e=0 t=3.1 hops=4 mid=55201 n=55
+1201963192 n10 [INFO: BC        ] RX id=10 seq=4 code=2.04
+1206022000 n2 [INFO: BC        ] GEN id=2 seq=6 k=H e=2
+1206023000 n2 [INFO: BC        ] TX id=2 seq=6 k=H e=2 'i=2 s=6 k=H e=2 t=3.6'
+1206123064 n1 [INFO: BC        ] REG i=2 s=6 k=H e=2 t=3.6 hops=1 mid=24591 n=56
+1206132136 n2 [INFO: BC        ] RX id=2 seq=6 code=2.04
+1207660000 n9 [INFO: BC        ] GEN id=9 seq=6 k=H e=2
+1207661000 n9 [INFO: BC        ] TX id=9 seq=6 k=H e=2 'i=9 s=6 k=H e=2 p=0'
+1207993288 n1 [INFO: BC        ] REG i=9 s=6 k=H e=2 p=0 hops=3 mid=48884 n=57
+1208072936 n9 [INFO: BC        ] RX id=9 seq=6 code=2.04
+1209155000 n7 [INFO: BC        ] GEN id=7 seq=5 k=H e=1
+1209156000 n7 [INFO: BC        ] TX id=7 seq=5 k=H e=1 'i=7 s=5 k=H e=1 t=6.2'
+1209523352 n1 [INFO: BC        ] REG i=7 s=5 k=H e=1 t=6.2 hops=3 mid=14865 n=58
+1209582936 n7 [INFO: BC        ] RX id=7 seq=5 code=2.04
+1213471020 n11 [INFO: BC        ] GEN id=11 seq=4 k=H e=0
+1213472020 n11 [INFO: BC        ] TX id=11 seq=4 k=H e=0 'i=11 s=4 k=H e=0 t=3.9'
+1213943384 n1 [INFO: BC        ] REG i=11 s=4 k=H e=0 t=3.9 hops=5 mid=50131 n=59
+1214213448 n11 [INFO: BC        ] RX id=11 seq=4 code=2.04
+1216845000 n3 [INFO: BC        ] GEN id=3 seq=6 k=H e=2
+1216846000 n3 [INFO: BC        ] TX id=3 seq=6 k=H e=2 'i=3 s=6 k=H e=2 t=3.8'
+1217003064 n1 [INFO: BC        ] REG i=3 s=6 k=H e=2 t=3.8 hops=1 mid=56461 n=60
+1217022136 n3 [INFO: BC        ] RX id=3 seq=6 code=2.04
+1219502000 n12 [INFO: BC        ] GEN id=12 seq=6 k=H e=2
+1219503000 n12 [INFO: BC        ] TX id=12 seq=6 k=H e=2 'i=12 s=6 k=H e=2 p=0'
+1220063320 n1 [INFO: BC        ] REG i=12 s=6 k=H e=2 p=0 hops=4 mid=36883 n=61
+1220173192 n12 [INFO: BC        ] RX id=12 seq=6 code=2.04
+1221587000 n14 [INFO: BC        ] GEN id=14 seq=5 k=H e=1
+1221588000 n14 [INFO: BC        ] TX id=14 seq=5 k=H e=1 'i=14 s=5 k=H e=1 p=1'
+1222103320 n1 [INFO: BC        ] REG i=14 s=5 k=H e=1 p=1 hops=5 mid=53802 n=62
+1222403448 n14 [INFO: BC        ] RX id=14 seq=5 code=2.04
+1223480000 n8 [INFO: BC        ] GEN id=8 seq=5 k=H e=1
+1223481000 n8 [INFO: BC        ] TX id=8 seq=5 k=H e=1 'i=8 s=5 k=H e=1 t=7.7'
+1223973352 n1 [INFO: BC        ] REG i=8 s=5 k=H e=1 t=7.7 hops=4 mid=49303 n=63
+1224213192 n8 [INFO: BC        ] RX id=8 seq=5 code=2.04
+1225414000 n6 [INFO: BC        ] GEN id=6 seq=6 k=H e=2
+1225415000 n6 [INFO: BC        ] TX id=6 seq=6 k=H e=2 'i=6 s=6 k=H e=2 p=0'
+1225673288 n1 [INFO: BC        ] REG i=6 s=6 k=H e=2 p=0 hops=2 mid=51381 n=64
+1225722680 n6 [INFO: BC        ] RX id=6 seq=6 code=2.04
+1225926000 n4 [INFO: BC        ] GEN id=4 seq=4 k=H e=0
+1225927000 n4 [INFO: BC        ] TX id=4 seq=4 k=H e=0 'i=4 s=4 k=H e=0 t=2.6'
+1226183352 n1 [INFO: BC        ] REG i=4 s=4 k=H e=0 t=2.6 hops=2 mid=32628 n=65
+1226212680 n4 [INFO: BC        ] RX id=4 seq=4 code=2.04
+1228919000 n5 [INFO: BC        ] GEN id=5 seq=4 k=H e=0
+1228920000 n5 [INFO: BC        ] TX id=5 seq=4 k=H e=0 'i=5 s=4 k=H e=0 t=1.9'
+1228966000 n13 [INFO: BC        ] GEN id=13 seq=6 k=H e=2
+1228967000 n13 [INFO: BC        ] TX id=13 seq=6 k=H e=2 'i=13 s=6 k=H e=2 p=0'
+1229413352 n1 [INFO: BC        ] REG i=5 s=4 k=H e=0 t=1.9 hops=2 mid=54094 n=66
+1229923320 n1 [INFO: BC        ] REG i=13 s=6 k=H e=2 p=0 hops=2 mid=34498 n=67
+1229962680 n5 [INFO: BC        ] RX id=5 seq=4 code=2.04
+1230212680 n13 [INFO: BC        ] RX id=13 seq=6 code=2.04
+1260022000 n2 [INFO: BC        ] EN id=2 t=1260 cpu=1260000000 lpm=0 tx=298528 rx=42379392 tot=1260000000
+1260127000 n1 [INFO: BC        ] EN id=1 t=1260 cpu=1260000000 lpm=0 tx=344800 rx=33821996 tot=1260000000
+1260155000 n7 [INFO: BC        ] EN id=7 t=1260 cpu=1260000000 lpm=0 tx=238528 rx=135007824 tot=1260000000
+1260396000 n10 [INFO: BC        ] EN id=10 t=1260 cpu=1260000000 lpm=0 tx=186784 rx=192686148 tot=1260000000
+1260414000 n6 [INFO: BC        ] EN id=6 t=1260 cpu=1260000000 lpm=0 tx=172608 rx=69049668 tot=1260000000
+1260471000 n11 [INFO: BC        ] EN id=11 t=1260 cpu=1260000000 lpm=0 tx=215232 rx=119216476 tot=1260000000
+1260480000 n8 [INFO: BC        ] EN id=8 t=1260 cpu=1260000000 lpm=0 tx=333920 rx=99940396 tot=1260000000
+1260502000 n12 [INFO: BC        ] EN id=12 t=1260 cpu=1260000000 lpm=0 tx=206848 rx=111511148 tot=1260000000
+1260587000 n14 [INFO: BC        ] EVT id=14 ev=2 tipo=CIERRE val=0
+1260587000 n14 [INFO: BC        ] GEN id=14 seq=6 k=N e=2
+1260588000 n14 [INFO: BC        ] TX id=14 seq=6 k=N e=2 'i=14 s=6 k=N e=2 p=0'
+1260588000 n14 [INFO: BC        ] EN id=14 t=1260 cpu=1260001000 lpm=0 tx=168992 rx=173154080 tot=1260001000
+1260660000 n9 [INFO: BC        ] EN id=9 t=1260 cpu=1260000000 lpm=0 tx=410176 rx=76624480 tot=1260000000
+1260845000 n3 [INFO: BC        ] EN id=3 t=1260 cpu=1260000000 lpm=0 tx=523520 rx=41684860 tot=1260000000
+1260919000 n5 [INFO: BC        ] EN id=5 t=1260 cpu=1260000000 lpm=0 tx=448768 rx=57083620 tot=1260000000
+1260926000 n4 [INFO: BC        ] EN id=4 t=1260 cpu=1260000000 lpm=0 tx=287648 rx=64704432 tot=1260000000
+1260966000 n13 [INFO: BC        ] EN id=13 t=1260 cpu=1260000000 lpm=0 tx=220192 rx=56893256 tot=1260000000
+1261203320 n1 [INFO: BC        ] REG i=14 s=6 k=N e=2 p=0 hops=5 mid=53803 n=68
+1261503448 n14 [INFO: BC        ] RX id=14 seq=6 code=2.04
+1320022000 n2 [INFO: BC        ] EN id=2 t=1320 cpu=1320000000 lpm=0 tx=303008 rx=44017272 tot=1320000000
+1320127000 n1 [INFO: BC        ] EN id=1 t=1320 cpu=1320000000 lpm=0 tx=352224 rx=35428400 tot=1320000000
+1320155000 n7 [INFO: BC        ] EN id=7 t=1320 cpu=1320000000 lpm=0 tx=244672 rx=136652224 tot=1320000000
+1320396000 n10 [INFO: BC        ] EN id=10 t=1320 cpu=1320000000 lpm=0 tx=192928 rx=194324548 tot=1320000000
+1320414000 n6 [INFO: BC        ] EN id=6 t=1320 cpu=1320000000 lpm=0 tx=177088 rx=70690548 tot=1320000000
+1320471000 n11 [INFO: BC        ] EN id=11 t=1320 cpu=1320000000 lpm=0 tx=222912 rx=120864100 tot=1320000000
+1320480000 n8 [INFO: BC        ] EN id=8 t=1320 cpu=1320000000 lpm=0 tx=348192 rx=101584924 tot=1320000000
+1320502000 n12 [INFO: BC        ] EN id=12 t=1320 cpu=1320000000 lpm=0 tx=215648 rx=113155772 tot=1320000000
+1320587000 n14 [INFO: BC        ] EN id=14 t=1320 cpu=1320000000 lpm=0 tx=177088 rx=174797792 tot=1320000000
+1320660000 n9 [INFO: BC        ] EN id=9 t=1320 cpu=1320000000 lpm=0 tx=421792 rx=78263852 tot=1320000000
+1320845000 n3 [INFO: BC        ] EN id=3 t=1320 cpu=1320000000 lpm=0 tx=534336 rx=43334644 tot=1320000000
+1320919000 n5 [INFO: BC        ] EN id=5 t=1320 cpu=1320000000 lpm=0 tx=459296 rx=58726776 tot=1320000000
+1320926000 n4 [INFO: BC        ] EN id=4 t=1320 cpu=1320000000 lpm=0 tx=296448 rx=66343056 tot=1320000000
+1320966000 n13 [INFO: BC        ] EN id=13 t=1320 cpu=1320000000 lpm=0 tx=224672 rx=58531136 tot=1320000000
+1380022000 n2 [INFO: BC        ] EN id=2 t=1380 cpu=1380000000 lpm=0 tx=308608 rx=45657372 tot=1380000000
+1380127000 n1 [INFO: BC        ] EN id=1 t=1380 cpu=1380000000 lpm=0 tx=357824 rx=37027400 tot=1380000000
+1380155000 n7 [INFO: BC        ] EN id=7 t=1380 cpu=1380000000 lpm=0 tx=249152 rx=138296104 tot=1380000000
+1380396000 n10 [INFO: BC        ] EN id=10 t=1380 cpu=1380000000 lpm=0 tx=197408 rx=195971428 tot=1380000000
+1380414000 n6 [INFO: BC        ] EVT id=6 ev=3 tipo=APERTURA val=1
+1380414000 n6 [INFO: BC        ] GEN id=6 seq=7 k=A e=3
+1380415000 n6 [INFO: BC        ] TX id=6 seq=7 k=A e=3 'i=6 s=7 k=A e=3 p=1'
+1380415000 n6 [INFO: BC        ] EN id=6 t=1380 cpu=1380001000 lpm=0 tx=182688 rx=72331428 tot=1380001000
+1380471020 n11 [INFO: BC        ] EN id=11 t=1380 cpu=1380000020 lpm=0 tx=230592 rx=122511724 tot=1380000020
+1380480000 n8 [INFO: BC        ] EN id=8 t=1380 cpu=1380000000 lpm=0 tx=356960 rx=103231368 tot=1380000000
+1380502000 n12 [INFO: BC        ] EN id=12 t=1380 cpu=1380000000 lpm=0 tx=223872 rx=114800916 tot=1380000000
+1380587000 n14 [INFO: BC        ] EN id=14 t=1380 cpu=1380000000 lpm=0 tx=182112 rx=176442972 tot=1380000000
+1380660000 n9 [INFO: BC        ] EN id=9 t=1380 cpu=1380000000 lpm=0 tx=430592 rx=79902476 tot=1380000000
+1380713288 n1 [INFO: BC        ] REG i=6 s=7 k=A e=3 p=1 hops=2 mid=51382 n=69
+1380762680 n6 [INFO: BC        ] RX id=6 seq=7 code=2.04
+1380845000 n3 [INFO: BC        ] EN id=3 t=1380 cpu=1380000000 lpm=0 tx=544352 rx=44973560 tot=1380000000
+1380921020 n5 [INFO: BC        ] EN id=5 t=1380 cpu=1380002020 lpm=0 tx=466976 rx=60368400 tot=1380002020
+1380926000 n4 [INFO: BC        ] EN id=4 t=1380 cpu=1380000000 lpm=0 tx=301472 rx=67990456 tot=1380000000
+1380966000 n13 [INFO: BC        ] EN id=13 t=1380 cpu=1380000000 lpm=0 tx=230272 rx=60175016 tot=1380000000
+1440022000 n2 [INFO: BC        ] EN id=2 t=1440 cpu=1440000000 lpm=0 tx=313088 rx=47298252 tot=1440000000
+1440127000 n1 [INFO: BC        ] EN id=1 t=1440 cpu=1440000000 lpm=0 tx=364480 rx=38636772 tot=1440000000
+1440155000 n7 [INFO: BC        ] EVT id=7 ev=2 tipo=TEMP_OK val=54
+1440155000 n7 [INFO: BC        ] GEN id=7 seq=6 k=N e=2
+1440156000 n7 [INFO: BC        ] TX id=7 seq=6 k=N e=2 'i=7 s=6 k=N e=2 t=5.4'
+1440156000 n7 [INFO: BC        ] EN id=7 t=1440 cpu=1440001000 lpm=0 tx=254176 rx=139941284 tot=1440001000
+1440396000 n10 [INFO: BC        ] EN id=10 t=1440 cpu=1440000000 lpm=0 tx=202432 rx=197616608 tot=1440000000
+1440414000 n6 [INFO: BC        ] EVT id=6 ev=4 tipo=CIERRE val=0
+1440414000 n6 [INFO: BC        ] GEN id=6 seq=8 k=N e=4
+1440415000 n6 [INFO: BC        ] TX id=6 seq=8 k=N e=4 'i=6 s=8 k=N e=4 p=0'
+1440415000 n6 [INFO: BC        ] EN id=6 t=1440 cpu=1440001000 lpm=0 tx=190208 rx=73970072 tot=1440001000
+1440471000 n11 [INFO: BC        ] EN id=11 t=1440 cpu=1440000000 lpm=0 tx=235072 rx=124149604 tot=1440000000
+1440480000 n8 [INFO: BC        ] EN id=8 t=1440 cpu=1440000000 lpm=0 tx=361440 rx=104872248 tot=1440000000
+1440502000 n12 [INFO: BC        ] EN id=12 t=1440 cpu=1440000000 lpm=0 tx=231552 rx=116442540 tot=1440000000
+1440553352 n1 [INFO: BC        ] REG i=7 s=6 k=N e=2 t=5.4 hops=3 mid=14866 n=70
+1440587000 n14 [INFO: BC        ] EN id=14 t=1440 cpu=1440000000 lpm=0 tx=187712 rx=178083852 tot=1440000000
+1440612936 n7 [INFO: BC        ] RX id=7 seq=6 code=2.04
+1440660000 n9 [INFO: BC        ] EN id=9 t=1440 cpu=1440000000 lpm=0 tx=438272 rx=81547100 tot=1440000000
+1440723288 n1 [INFO: BC        ] REG i=6 s=8 k=N e=4 p=0 hops=2 mid=51383 n=71
+1440772680 n6 [INFO: BC        ] RX id=6 seq=8 code=2.04
+1440845000 n3 [INFO: BC        ] EN id=3 t=1440 cpu=1440000000 lpm=0 tx=554368 rx=46625256 tot=1440000000
+1440919000 n5 [INFO: BC        ] EN id=5 t=1440 cpu=1440000000 lpm=0 tx=471456 rx=62003280 tot=1440000000
+1440926000 n4 [INFO: BC        ] EN id=4 t=1440 cpu=1440000000 lpm=0 tx=312064 rx=69630760 tot=1440000000
+1440966000 n13 [INFO: BC        ] EN id=13 t=1440 cpu=1440000000 lpm=0 tx=234752 rx=61812896 tot=1440000000
+1500022000 n2 [INFO: BC        ] EN id=2 t=1500 cpu=1500000000 lpm=0 tx=324544 rx=48938556 tot=1500000000
+1500127000 n1 [INFO: BC        ] EN id=1 t=1500 cpu=1500000000 lpm=0 tx=373568 rx=40244580 tot=1500000000
+1500155000 n7 [INFO: BC        ] EN id=7 t=1500 cpu=1500000000 lpm=0 tx=261760 rx=141583184 tot=1500000000
+1500396000 n10 [INFO: BC        ] EN id=10 t=1500 cpu=1500000000 lpm=0 tx=207456 rx=199255788 tot=1500000000
+1500414000 n6 [INFO: BC        ] EN id=6 t=1500 cpu=1500000000 lpm=0 tx=197728 rx=75613936 tot=1500000000
+1500471000 n11 [INFO: BC        ] EN id=11 t=1500 cpu=1500000000 lpm=0 tx=239552 rx=125786704 tot=1500000000
+1500480000 n8 [INFO: BC        ] EN id=8 t=1500 cpu=1500000000 lpm=0 tx=367040 rx=106513128 tot=1500000000
+1500502000 n12 [INFO: BC        ] EN id=12 t=1500 cpu=1500000000 lpm=0 tx=240352 rx=118081164 tot=1500000000
+1500587000 n14 [INFO: BC        ] EN id=14 t=1500 cpu=1500000000 lpm=0 tx=192192 rx=179723952 tot=1500000000
+1500660000 n9 [INFO: BC        ] EN id=9 t=1500 cpu=1500000000 lpm=0 tx=442752 rx=83193980 tot=1500000000
+1500845000 n3 [INFO: BC        ] EN id=3 t=1500 cpu=1500000000 lpm=0 tx=559968 rx=48269136 tot=1500000000
+1500919000 n5 [INFO: BC        ] EN id=5 t=1500 cpu=1500000000 lpm=0 tx=479136 rx=63653124 tot=1500000000
+1500926000 n4 [INFO: BC        ] EN id=4 t=1500 cpu=1500000000 lpm=0 tx=318208 rx=71272160 tot=1500000000
+1500966000 n13 [INFO: BC        ] EN id=13 t=1500 cpu=1500000000 lpm=0 tx=240352 rx=63455996 tot=1500000000
+1501396000 n10 [INFO: BC        ] GEN id=10 seq=5 k=H e=0
+1501397000 n10 [INFO: BC        ] TX id=10 seq=5 k=H e=0 'i=10 s=5 k=H e=0 t=3.8'
+1501923384 n1 [INFO: BC        ] REG i=10 s=5 k=H e=0 t=3.8 hops=4 mid=55202 n=72
+1502013192 n10 [INFO: BC        ] RX id=10 seq=5 code=2.04
+1506022000 n2 [INFO: BC        ] GEN id=2 seq=7 k=H e=2
+1506023000 n2 [INFO: BC        ] TX id=2 seq=7 k=H e=2 'i=2 s=7 k=H e=2 t=3.3'
+1506173064 n1 [INFO: BC        ] REG i=2 s=7 k=H e=2 t=3.3 hops=1 mid=24592 n=73
+1506182136 n2 [INFO: BC        ] RX id=2 seq=7 code=2.04
+1507661020 n9 [INFO: BC        ] GEN id=9 seq=7 k=H e=2
+1507662020 n9 [INFO: BC        ] TX id=9 seq=7 k=H e=2 'i=9 s=7 k=H e=2 p=0'
+1508043288 n1 [INFO: BC        ] REG i=9 s=7 k=H e=2 p=0 hops=3 mid=48885 n=74
+1508122936 n9 [INFO: BC        ] RX id=9 seq=7 code=2.04
+1509155000 n7 [INFO: BC        ] GEN id=7 seq=7 k=H e=2
+1509156000 n7 [INFO: BC        ] TX id=7 seq=7 k=H e=2 'i=7 s=7 k=H e=2 t=4.7'
+1509573352 n1 [INFO: BC        ] REG i=7 s=7 k=H e=2 t=4.7 hops=3 mid=14867 n=75
+1509632936 n7 [INFO: BC        ] RX id=7 seq=7 code=2.04
+1513471000 n11 [INFO: BC        ] GEN id=11 seq=5 k=H e=0
+1513472000 n11 [INFO: BC        ] TX id=11 seq=5 k=H e=0 'i=11 s=5 k=H e=0 t=5.0'
+1513993384 n1 [INFO: BC        ] REG i=11 s=5 k=H e=0 t=5.0 hops=5 mid=50132 n=76
+1514263448 n11 [INFO: BC        ] RX id=11 seq=5 code=2.04
+1515480000 n8 [INFO: BC        ] EVT id=8 ev=2 tipo=TEMP_OK val=53
+1515480000 n8 [INFO: BC        ] GEN id=8 seq=6 k=N e=2
+1515481000 n8 [INFO: BC        ] TX id=8 seq=6 k=N e=2 'i=8 s=6 k=N e=2 t=5.3'
+1516033352 n1 [INFO: BC        ] REG i=8 s=6 k=N e=2 t=5.3 hops=4 mid=49304 n=77
+1516273192 n8 [INFO: BC        ] RX id=8 seq=6 code=2.04
+1516845000 n3 [INFO: BC        ] GEN id=3 seq=7 k=H e=2
+1516846000 n3 [INFO: BC        ] TX id=3 seq=7 k=H e=2 'i=3 s=7 k=H e=2 t=3.9'
+1516883064 n1 [INFO: BC        ] REG i=3 s=7 k=H e=2 t=3.9 hops=1 mid=56462 n=78
+1516902136 n3 [INFO: BC        ] RX id=3 seq=7 code=2.04
+1519502000 n12 [INFO: BC        ] GEN id=12 seq=7 k=H e=2
+1519503000 n12 [INFO: BC        ] TX id=12 seq=7 k=H e=2 'i=12 s=7 k=H e=2 p=0'
+1519943320 n1 [INFO: BC        ] REG i=12 s=7 k=H e=2 p=0 hops=4 mid=36884 n=79
+1520053192 n12 [INFO: BC        ] RX id=12 seq=7 code=2.04
+1521587000 n14 [INFO: BC        ] GEN id=14 seq=7 k=H e=2
+1521588000 n14 [INFO: BC        ] TX id=14 seq=7 k=H e=2 'i=14 s=7 k=H e=2 p=0'
+1522153320 n1 [INFO: BC        ] REG i=14 s=7 k=H e=2 p=0 hops=5 mid=53804 n=80
+1522453448 n14 [INFO: BC        ] RX id=14 seq=7 code=2.04
+1523480000 n8 [INFO: BC        ] GEN id=8 seq=7 k=H e=2
+1523481000 n8 [INFO: BC        ] TX id=8 seq=7 k=H e=2 'i=8 s=7 k=H e=2 t=5.2'
+1524023352 n1 [INFO: BC        ] REG i=8 s=7 k=H e=2 t=5.2 hops=4 mid=49305 n=81
+1524263192 n8 [INFO: BC        ] RX id=8 seq=7 code=2.04
+1525414000 n6 [INFO: BC        ] GEN id=6 seq=9 k=H e=4
+1525415000 n6 [INFO: BC        ] TX id=6 seq=9 k=H e=4 'i=6 s=9 k=H e=4 p=0'
+1525723288 n1 [INFO: BC        ] REG i=6 s=9 k=H e=4 p=0 hops=2 mid=51384 n=82
+1525772680 n6 [INFO: BC        ] RX id=6 seq=9 code=2.04
+1525926000 n4 [INFO: BC        ] GEN id=4 seq=5 k=H e=0
+1525927000 n4 [INFO: BC        ] TX id=4 seq=5 k=H e=0 'i=4 s=5 k=H e=0 t=2.5'
+1526233352 n1 [INFO: BC        ] REG i=4 s=5 k=H e=0 t=2.5 hops=2 mid=32629 n=83
+1526262680 n4 [INFO: BC        ] RX id=4 seq=5 code=2.04
+1528919000 n5 [INFO: BC        ] GEN id=5 seq=5 k=H e=0
+1528920000 n5 [INFO: BC        ] TX id=5 seq=5 k=H e=0 'i=5 s=5 k=H e=0 t=1.9'
+1528966000 n13 [INFO: BC        ] GEN id=13 seq=7 k=H e=2
+1528967000 n13 [INFO: BC        ] TX id=13 seq=7 k=H e=2 'i=13 s=7 k=H e=2 p=0'
+1529803352 n1 [INFO: BC        ] REG i=5 s=5 k=H e=0 t=1.9 hops=2 mid=54095 n=84
+1529842680 n5 [INFO: BC        ] RX id=5 seq=5 code=2.04
+1530483320 n1 [INFO: BC        ] REG i=13 s=7 k=H e=2 p=0 hops=2 mid=34499 n=85
+1530602680 n13 [INFO: BC        ] RX id=13 seq=7 code=2.04
+1560022000 n2 [INFO: BC        ] EN id=2 t=1560 cpu=1560000000 lpm=0 tx=349472 rx=50586672 tot=1560000000
+1560127000 n1 [INFO: BC        ] EN id=1 t=1560 cpu=1560000000 lpm=0 tx=412096 rx=41868948 tot=1560000000
+1560155000 n7 [INFO: BC        ] EN id=7 t=1560 cpu=1560000000 lpm=0 tx=276864 rx=143233016 tot=1560000000
+1560396000 n10 [INFO: BC        ] EN id=10 t=1560 cpu=1560000000 lpm=0 tx=215072 rx=200903164 tot=1560000000
+1560414000 n6 [INFO: BC        ] EN id=6 t=1560 cpu=1560000000 lpm=0 tx=206368 rx=77258580 tot=1560000000
+1560471000 n11 [INFO: BC        ] EN id=11 t=1560 cpu=1560000000 lpm=0 tx=248288 rx=127435116 tot=1560000000
+1560480000 n8 [INFO: BC        ] EN id=8 t=1560 cpu=1560000000 lpm=0 tx=390976 rx=108164652 tot=1560000000
+1560502000 n12 [INFO: BC        ] EN id=12 t=1560 cpu=1560000000 lpm=0 tx=247904 rx=119719540 tot=1560000000
+1560587000 n14 [INFO: BC        ] EN id=14 t=1560 cpu=1560000000 lpm=0 tx=199744 rx=181366364 tot=1560000000
+1560660000 n9 [INFO: BC        ] EN id=9 t=1560 cpu=1560000000 lpm=0 tx=483712 rx=84847336 tot=1560000000
+1560845000 n3 [INFO: BC        ] EN id=3 t=1560 cpu=1560000000 lpm=0 tx=620832 rx=49924124 tot=1560000000
+1560919000 n5 [INFO: BC        ] EN id=5 t=1560 cpu=1560000000 lpm=0 tx=535968 rx=65313192 tot=1560000000
+1560926000 n4 [INFO: BC        ] EN id=4 t=1560 cpu=1560000000 lpm=0 tx=338304 rx=72919228 tot=1560000000
+1560966000 n13 [INFO: BC        ] EN id=13 t=1560 cpu=1560000000 lpm=0 tx=256032 rx=65101940 tot=1560000000
+1585471020 n11 [INFO: BC        ] EVT id=11 ev=1 tipo=TEMP_ALTA val=61
+1585471020 n11 [INFO: BC        ] GEN id=11 seq=6 k=A e=1
+1585472020 n11 [INFO: BC        ] TX id=11 seq=6 k=A e=1 'i=11 s=6 k=A e=1 t=6.1'
+1586073384 n1 [INFO: BC        ] REG i=11 s=6 k=A e=1 t=6.1 hops=5 mid=50133 n=86
+1586343448 n11 [INFO: BC        ] RX id=11 seq=6 code=2.04
+1620022000 n2 [INFO: BC        ] EN id=2 t=1620 cpu=1620000000 lpm=0 tx=354496 rx=52231072 tot=1620000000
+1620127000 n1 [INFO: BC        ] EN id=1 t=1620 cpu=1620000000 lpm=0 tx=420640 rx=43469416 tot=1620000000
+1620155000 n7 [INFO: BC        ] EN id=7 t=1620 cpu=1620000000 lpm=0 tx=281344 rx=144876896 tot=1620000000
+1620396000 n10 [INFO: BC        ] EN id=10 t=1620 cpu=1620000000 lpm=0 tx=221216 rx=202548344 tot=1620000000
+1620414000 n6 [INFO: BC        ] EN id=6 t=1620 cpu=1620000000 lpm=0 tx=210848 rx=78902460 tot=1620000000
+1620471000 n11 [INFO: BC        ] EN id=11 t=1620 cpu=1620000000 lpm=0 tx=256448 rx=129075048 tot=1620000000
+1620481020 n8 [INFO: BC        ] EN id=8 t=1620 cpu=1620001020 lpm=0 tx=403232 rx=109802500 tot=1620001020
+1620502000 n12 [INFO: BC        ] EN id=12 t=1620 cpu=1620000000 lpm=0 tx=258784 rx=121364908 tot=1620000000
+1620587000 n14 [INFO: BC        ] EN id=14 t=1620 cpu=1620000000 lpm=0 tx=205344 rx=183012464 tot=1620000000
+1620661020 n9 [INFO: BC        ] EVT id=9 ev=3 tipo=APERTURA val=1
+1620661020 n9 [INFO: BC        ] GEN id=9 seq=8 k=A e=3
+1620662020 n9 [INFO: BC        ] TX id=9 seq=8 k=A e=3 'i=9 s=8 k=A e=3 p=1'
+1620662020 n9 [INFO: BC        ] EN id=9 t=1620 cpu=1620002020 lpm=0 tx=494848 rx=86496692 tot=1620002020
+1620845000 n3 [INFO: BC        ] EN id=3 t=1620 cpu=1620000000 lpm=0 tx=634912 rx=51571716 tot=1620000000
+1620919000 n5 [INFO: BC        ] EN id=5 t=1620 cpu=1620000000 lpm=0 tx=548768 rx=66957924 tot=1620000000
+1620926000 n4 [INFO: BC        ] EN id=4 t=1620 cpu=1620000000 lpm=0 tx=342784 rx=74566108 tot=1620000000
+1620966000 n13 [INFO: BC        ] EN id=13 t=1620 cpu=1620000000 lpm=0 tx=260512 rx=66745820 tot=1620000000
+1621093288 n1 [INFO: BC        ] REG i=9 s=8 k=A e=3 p=1 hops=3 mid=48886 n=87
+1621172936 n9 [INFO: BC        ] RX id=9 seq=8 code=2.04
+1640396000 n10 [INFO: BC        ] EVT id=10 ev=1 tipo=TEMP_ALTA val=62
+1640396000 n10 [INFO: BC        ] GEN id=10 seq=6 k=A e=1
+1640397000 n10 [INFO: BC        ] TX id=10 seq=6 k=A e=1 'i=10 s=6 k=A e=1 t=6.2'
+1640983384 n1 [INFO: BC        ] REG i=10 s=6 k=A e=1 t=6.2 hops=4 mid=55203 n=88
+1641073192 n10 [INFO: BC        ] RX id=10 seq=6 code=2.04
+1680022000 n2 [INFO: BC        ] EN id=2 t=1680 cpu=1680000000 lpm=0 tx=365120 rx=53880664 tot=1680000000
+1680127000 n1 [INFO: BC        ] EN id=1 t=1680 cpu=1680000000 lpm=0 tx=430240 rx=45077256 tot=1680000000
+1680155000 n7 [INFO: BC        ] EN id=7 t=1680 cpu=1680000000 lpm=0 tx=292768 rx=146521008 tot=1680000000
+1680396000 n10 [INFO: BC        ] EN id=10 t=1680 cpu=1680000000 lpm=0 tx=232032 rx=204194244 tot=1680000000
+1680414000 n6 [INFO: BC        ] EN id=6 t=1680 cpu=1680000000 lpm=0 tx=215872 rx=80547640 tot=1680000000
+1680471000 n11 [INFO: BC        ] EN id=11 t=1680 cpu=1680000000 lpm=0 tx=264128 rx=130719672 tot=1680000000
+1680480000 n8 [INFO: BC        ] EN id=8 t=1680 cpu=1680000000 lpm=0 tx=410912 rx=111444124 tot=1680000000
+1680502000 n12 [INFO: BC        ] EN id=12 t=1680 cpu=1680000000 lpm=0 tx=267552 rx=123006132 tot=1680000000
+1680587000 n14 [INFO: BC        ] EN id=14 t=1680 cpu=1680000000 lpm=0 tx=209824 rx=184656344 tot=1680000000
+1680660000 n9 [INFO: BC        ] EVT id=9 ev=4 tipo=CIERRE val=0
+1680660000 n9 [INFO: BC        ] GEN id=9 seq=9 k=N e=4
+1680661000 n9 [INFO: BC        ] TX id=9 seq=9 k=N e=4 'i=9 s=9 k=N e=4 p=0'
+1680661000 n9 [INFO: BC        ] EN id=9 t=1680 cpu=1680001000 lpm=0 tx=502368 rx=88132592 tot=1680001000
+1680845000 n3 [INFO: BC        ] EN id=3 t=1680 cpu=1680000000 lpm=0 tx=645184 rx=53217956 tot=1680000000
+1680919000 n5 [INFO: BC        ] EN id=5 t=1680 cpu=1680000000 lpm=0 tx=563584 rx=68604508 tot=1680000000
+1680926000 n4 [INFO: BC        ] EN id=4 t=1680 cpu=1680000000 lpm=0 tx=354784 rx=76209988 tot=1680000000
+1680966000 n13 [INFO: BC        ] EN id=13 t=1680 cpu=1680000000 lpm=0 tx=268192 rx=68390444 tot=1680000000
+1681103288 n1 [INFO: BC        ] REG i=9 s=9 k=N e=4 p=0 hops=3 mid=48887 n=89
+1681182936 n9 [INFO: BC        ] RX id=9 seq=9 code=2.04
+1711131432 n12 [WARN: 6LoWPAN   ] input: empty packet
+1722861432 n12 [WARN: 6LoWPAN   ] input: empty packet
+1740022000 n2 [INFO: BC        ] EN id=2 t=1740 cpu=1740000000 lpm=0 tx=380128 rx=55516444 tot=1740000000
+1740127000 n1 [INFO: BC        ] EN id=1 t=1740 cpu=1740000000 lpm=0 tx=443744 rx=46683524 tot=1740000000
+1740155000 n7 [INFO: BC        ] EN id=7 t=1740 cpu=1740000000 lpm=0 tx=301568 rx=148165632 tot=1740000000
+1740396000 n10 [INFO: BC        ] EN id=10 t=1740 cpu=1740000000 lpm=0 tx=236512 rx=205834344 tot=1740000000
+1740414000 n6 [INFO: BC        ] EN id=6 t=1740 cpu=1740000000 lpm=0 tx=220896 rx=82191256 tot=1740000000
+1740471020 n11 [INFO: BC        ] EN id=11 t=1740 cpu=1740000020 lpm=0 tx=274496 rx=132363108 tot=1740000020
+1740480000 n8 [INFO: BC        ] EN id=8 t=1740 cpu=1740000000 lpm=0 tx=415392 rx=113091332 tot=1740000000
+1740502000 n12 [INFO: BC        ] EN id=12 t=1740 cpu=1740000000 lpm=0 tx=284352 rx=124653744 tot=1740000000
+1740587000 n14 [INFO: BC        ] EN id=14 t=1740 cpu=1740000000 lpm=0 tx=218624 rx=186297968 tot=1740000000
+1740660000 n9 [INFO: BC        ] EN id=9 t=1740 cpu=1740000000 lpm=0 tx=518464 rx=89783412 tot=1740000000
+1740845000 n3 [INFO: BC        ] EN id=3 t=1740 cpu=1740000000 lpm=0 tx=666976 rx=54868092 tot=1740000000
+1740919000 n5 [INFO: BC        ] EN id=5 t=1740 cpu=1740000000 lpm=0 tx=586688 rx=70247628 tot=1740000000
+1740926000 n4 [INFO: BC        ] EN id=4 t=1740 cpu=1740000000 lpm=0 tx=362464 rx=77856048 tot=1740000000
+1740966000 n13 [INFO: BC        ] EN id=13 t=1740 cpu=1740000000 lpm=0 tx=274336 rx=70035952 tot=1740000000
+1750911432 n12 [WARN: 6LoWPAN   ] input: empty packet
+1766211432 n12 [WARN: 6LoWPAN   ] input: empty packet
+1800022000 n2 [INFO: BC        ] EN id=2 t=1800 cpu=1800000000 lpm=0 tx=393696 rx=57159456 tot=1800000000
+1800127000 n1 [INFO: BC        ] EN id=1 t=1800 cpu=1800000000 lpm=0 tx=457792 rx=48298676 tot=1800000000
+1800155000 n7 [INFO: BC        ] EN id=7 t=1800 cpu=1800000000 lpm=0 tx=306048 rx=149800512 tot=1800000000
+1800396000 n10 [INFO: BC        ] EN id=10 t=1800 cpu=1800000000 lpm=0 tx=245312 rx=207472968 tot=1800000000
+1800414000 n6 [INFO: BC        ] EN id=6 t=1800 cpu=1800000000 lpm=0 tx=229920 rx=83839544 tot=1800000000
+1800471000 n11 [INFO: BC        ] EN id=11 t=1800 cpu=1800000000 lpm=0 tx=280864 rx=134009776 tot=1800000000
+1800480000 n8 [INFO: BC        ] EN id=8 t=1800 cpu=1800000000 lpm=0 tx=421536 rx=114734620 tot=1800000000
+1800502000 n12 [INFO: BC        ] EN id=12 t=1800 cpu=1800000000 lpm=0 tx=289920 rx=126292168 tot=1800000000
+1800587000 n14 [INFO: BC        ] EN id=14 t=1800 cpu=1800000000 lpm=0 tx=226112 rx=187938068 tot=1800000000
+1800660000 n9 [INFO: BC        ] EN id=9 t=1800 cpu=1800000000 lpm=0 tx=526144 rx=91429144 tot=1800000000
+1800845000 n3 [INFO: BC        ] EN id=3 t=1800 cpu=1800000000 lpm=0 tx=689120 rx=56517696 tot=1800000000
+1800921020 n5 [INFO: BC        ] EN id=5 t=1800 cpu=1800002020 lpm=0 tx=597824 rx=71894060 tot=1800002020
+1800926000 n4 [INFO: BC        ] EN id=4 t=1800 cpu=1800000000 lpm=0 tx=373408 rx=79497628 tot=1800000000
+1800966000 n13 [INFO: BC        ] EN id=13 t=1800 cpu=1800000000 lpm=0 tx=282272 rx=71680532 tot=1800000000
+1801396000 n10 [INFO: BC        ] GEN id=10 seq=7 k=H e=1
+1801397000 n10 [INFO: BC        ] TX id=10 seq=7 k=H e=1 'i=10 s=7 k=H e=1 t=7.3'
+1801973384 n1 [INFO: BC        ] REG i=10 s=7 k=H e=1 t=7.3 hops=4 mid=55204 n=90
+1802063192 n10 [INFO: BC        ] RX id=10 seq=7 code=2.04
+1806022000 n2 [INFO: BC        ] GEN id=2 seq=8 k=H e=2
+1806023000 n2 [INFO: BC        ] TX id=2 seq=8 k=H e=2 'i=2 s=8 k=H e=2 t=3.7'
+1806053064 n1 [INFO: BC        ] REG i=2 s=8 k=H e=2 t=3.7 hops=1 mid=24593 n=91
+1806062136 n2 [INFO: BC        ] RX id=2 seq=8 code=2.04
+1807661020 n9 [INFO: BC        ] GEN id=9 seq=10 k=H e=4
+1807662020 n9 [INFO: BC        ] TX id=9 seq=10 k=H e=4 'i=9 s=10 k=H e=4 p=0'
+1808093320 n1 [INFO: BC        ] REG i=9 s=10 k=H e=4 p=0 hops=3 mid=48888 n=92
+1808172936 n9 [INFO: BC        ] RX id=9 seq=10 code=2.04
+1809155000 n7 [INFO: BC        ] GEN id=7 seq=8 k=H e=2
+1809156000 n7 [INFO: BC        ] TX id=7 seq=8 k=H e=2 'i=7 s=8 k=H e=2 t=3.0'
+1809623352 n1 [INFO: BC        ] REG i=7 s=8 k=H e=2 t=3.0 hops=3 mid=14868 n=93
+1809682936 n7 [INFO: BC        ] RX id=7 seq=8 code=2.04
+1813471000 n11 [INFO: BC        ] GEN id=11 seq=7 k=H e=1
+1813472000 n11 [INFO: BC        ] TX id=11 seq=7 k=H e=1 'i=11 s=7 k=H e=1 t=7.7'
+1814213384 n1 [INFO: BC        ] REG i=11 s=7 k=H e=1 t=7.7 hops=5 mid=50134 n=94
+1814483448 n11 [INFO: BC        ] RX id=11 seq=7 code=2.04
+1816845000 n3 [INFO: BC        ] GEN id=3 seq=8 k=H e=2
+1816846000 n3 [INFO: BC        ] TX id=3 seq=8 k=H e=2 'i=3 s=8 k=H e=2 t=3.7'
+1816933064 n1 [INFO: BC        ] REG i=3 s=8 k=H e=2 t=3.7 hops=1 mid=56463 n=95
+1816952136 n3 [INFO: BC        ] RX id=3 seq=8 code=2.04
+1819502000 n12 [INFO: BC        ] GEN id=12 seq=8 k=H e=2
+1819503000 n12 [INFO: BC        ] TX id=12 seq=8 k=H e=2 'i=12 s=8 k=H e=2 p=0'
+1819993320 n1 [INFO: BC        ] REG i=12 s=8 k=H e=2 p=0 hops=4 mid=36885 n=96
+1820103192 n12 [INFO: BC        ] RX id=12 seq=8 code=2.04
+1821587000 n14 [INFO: BC        ] GEN id=14 seq=8 k=H e=2
+1821588000 n14 [INFO: BC        ] TX id=14 seq=8 k=H e=2 'i=14 s=8 k=H e=2 p=0'
+1822203320 n1 [INFO: BC        ] REG i=14 s=8 k=H e=2 p=0 hops=5 mid=53805 n=97
+1822673448 n14 [INFO: BC        ] RX id=14 seq=8 code=2.04
+1823480000 n8 [INFO: BC        ] GEN id=8 seq=8 k=H e=2
+1823481000 n8 [INFO: BC        ] TX id=8 seq=8 k=H e=2 'i=8 s=8 k=H e=2 t=4.2'
+1824073352 n1 [INFO: BC        ] REG i=8 s=8 k=H e=2 t=4.2 hops=4 mid=49306 n=98
+1824313192 n8 [INFO: BC        ] RX id=8 seq=8 code=2.04
+1825414000 n6 [INFO: BC        ] GEN id=6 seq=10 k=H e=4
+1825415000 n6 [INFO: BC        ] TX id=6 seq=10 k=H e=4 'i=6 s=10 k=H e=4 p=0'
+1825603320 n1 [INFO: BC        ] REG i=6 s=10 k=H e=4 p=0 hops=2 mid=51385 n=99
+1825652680 n6 [INFO: BC        ] RX id=6 seq=10 code=2.04
+1825926000 n4 [INFO: BC        ] GEN id=4 seq=6 k=H e=0
+1825927000 n4 [INFO: BC        ] TX id=4 seq=6 k=H e=0 'i=4 s=6 k=H e=0 t=2.6'
+1826113352 n1 [INFO: BC        ] REG i=4 s=6 k=H e=0 t=2.6 hops=2 mid=32630 n=100
+1826142680 n4 [INFO: BC        ] RX id=4 seq=6 code=2.04
+1828919000 n5 [INFO: BC        ] GEN id=5 seq=6 k=H e=0
+1828920000 n5 [INFO: BC        ] TX id=5 seq=6 k=H e=0 'i=5 s=6 k=H e=0 t=2.2'
+1828966000 n13 [INFO: BC        ] GEN id=13 seq=8 k=H e=2
+1828967000 n13 [INFO: BC        ] TX id=13 seq=8 k=H e=2 'i=13 s=8 k=H e=2 p=0'
+1829513320 n1 [INFO: BC        ] REG i=13 s=8 k=H e=2 p=0 hops=2 mid=34500 n=101
+1829802680 n13 [INFO: BC        ] RX id=13 seq=8 code=2.04
+1830023352 n1 [INFO: BC        ] REG i=5 s=6 k=H e=0 t=2.2 hops=2 mid=54096 n=102
+1830062680 n5 [INFO: BC        ] RX id=5 seq=6 code=2.04
+1860022000 n2 [INFO: BC        ] EN id=2 t=1860 cpu=1860000000 lpm=0 tx=422368 rx=58804724 tot=1860000000
+1860127000 n1 [INFO: BC        ] EN id=1 t=1860 cpu=1860000000 lpm=0 tx=505760 rx=49923856 tot=1860000000
+1860155000 n7 [INFO: BC        ] EN id=7 t=1860 cpu=1860000000 lpm=0 tx=326784 rx=151448604 tot=1860000000
+1860396000 n10 [INFO: BC        ] EN id=10 t=1860 cpu=1860000000 lpm=0 tx=252928 rx=209116232 tot=1860000000
+1860414000 n6 [INFO: BC        ] EN id=6 t=1860 cpu=1860000000 lpm=0 tx=239136 rx=85483596 tot=1860000000
+1860471000 n11 [INFO: BC        ] EN id=11 t=1860 cpu=1860000000 lpm=0 tx=288480 rx=135655188 tot=1860000000
+1860480000 n8 [INFO: BC        ] EN id=8 t=1860 cpu=1860000000 lpm=0 tx=448768 rx=116390332 tot=1860000000
+1860502000 n12 [INFO: BC        ] EVT id=12 ev=3 tipo=APERTURA val=1
+1860502000 n12 [INFO: BC        ] GEN id=12 seq=9 k=A e=3
+1860503000 n12 [INFO: BC        ] TX id=12 seq=9 k=A e=3 'i=12 s=9 k=A e=3 p=1'
+1860503000 n12 [INFO: BC        ] EN id=12 t=1860 cpu=1860001000 lpm=0 tx=310784 rx=127940356 tot=1860001000
+1860587000 n14 [INFO: BC        ] EN id=14 t=1860 cpu=1860000000 lpm=0 tx=237120 rx=189581948 tot=1860000000
+1860660000 n9 [INFO: BC        ] EN id=9 t=1860 cpu=1860000000 lpm=0 tx=588304 rx=93090260 tot=1860000000
+1860845000 n3 [INFO: BC        ] EN id=3 t=1860 cpu=1860000000 lpm=0 tx=773824 rx=58185892 tot=1860000000
+1860919000 n5 [INFO: BC        ] EN id=5 t=1860 cpu=1860000000 lpm=0 tx=675104 rx=73567060 tot=1860000000
+1860926000 n4 [INFO: BC        ] EN id=4 t=1860 cpu=1860000000 lpm=0 tx=397824 rx=81147656 tot=1860000000
+1860963320 n1 [INFO: BC        ] REG i=12 s=9 k=A e=3 p=1 hops=4 mid=36886 n=103
+1860966000 n13 [INFO: BC        ] EN id=13 t=1860 cpu=1860000000 lpm=0 tx=297888 rx=73318176 tot=1860000000
+1861073192 n12 [INFO: BC        ] RX id=12 seq=9 code=2.04
+1895396000 n10 [INFO: BC        ] EVT id=10 ev=2 tipo=TEMP_OK val=53
+1895396000 n10 [INFO: BC        ] GEN id=10 seq=8 k=N e=2
+1895397000 n10 [INFO: BC        ] TX id=10 seq=8 k=N e=2 'i=10 s=8 k=N e=2 t=5.3'
+1895983384 n1 [INFO: BC        ] REG i=10 s=8 k=N e=2 t=5.3 hops=4 mid=55205 n=104
+1896073192 n10 [INFO: BC        ] RX id=10 seq=8 code=2.04
+1920022000 n2 [INFO: BC        ] EN id=2 t=1920 cpu=1920000000 lpm=0 tx=439936 rx=60452584 tot=1920000000
+1920127000 n1 [INFO: BC        ] EN id=1 t=1920 cpu=1920000000 lpm=0 tx=518240 rx=51536516 tot=1920000000
+1920155000 n7 [INFO: BC        ] EN id=7 t=1920 cpu=1920000000 lpm=0 tx=348064 rx=153094208 tot=1920000000
+1920396000 n10 [INFO: BC        ] EN id=10 t=1920 cpu=1920000000 lpm=0 tx=267744 rx=210771752 tot=1920000000
+1920414000 n6 [INFO: BC        ] EN id=6 t=1920 cpu=1920000000 lpm=0 tx=243616 rx=87126696 tot=1920000000
+1920471000 n11 [INFO: BC        ] EN id=11 t=1920 cpu=1920000000 lpm=0 tx=300832 rx=137289112 tot=1920000000
+1920480000 n8 [INFO: BC        ] EN id=8 t=1920 cpu=1920000000 lpm=0 tx=456448 rx=118030064 tot=1920000000
+1920502000 n12 [INFO: BC        ] EVT id=12 ev=4 tipo=CIERRE val=0
+1920502000 n12 [INFO: BC        ] GEN id=12 seq=10 k=N e=4
+1920503000 n12 [INFO: BC        ] TX id=12 seq=10 k=N e=4 'i=12 s=10 k=N e=4 p=0'
+1920503000 n12 [INFO: BC        ] EN id=12 t=1920 cpu=1920001000 lpm=0 tx=318880 rx=129587920 tot=1920001000
+1920587000 n14 [INFO: BC        ] EN id=14 t=1920 cpu=1920000000 lpm=0 tx=245920 rx=191221680 tot=1920000000
+1920660000 n9 [INFO: BC        ] EN id=9 t=1920 cpu=1920000000 lpm=0 tx=601984 rx=94741084 tot=1920000000
+1920845000 n3 [INFO: BC        ] EN id=3 t=1920 cpu=1920000000 lpm=0 tx=788704 rx=59830196 tot=1920000000
+1920919000 n5 [INFO: BC        ] EN id=5 t=1920 cpu=1920000000 lpm=0 tx=691360 rx=75210472 tot=1920000000
+1920926000 n4 [INFO: BC        ] EN id=4 t=1920 cpu=1920000000 lpm=0 tx=419648 rx=82801136 tot=1920000000
+1920966000 n13 [INFO: BC        ] EN id=13 t=1920 cpu=1920000000 lpm=0 tx=305568 rx=74956020 tot=1920000000
+1920973352 n1 [INFO: BC        ] REG i=12 s=10 k=N e=4 p=0 hops=4 mid=36887 n=105
+1921083192 n12 [INFO: BC        ] RX id=12 seq=10 code=2.04
+1945471000 n11 [INFO: BC        ] EVT id=11 ev=2 tipo=TEMP_OK val=54
+1945471000 n11 [INFO: BC        ] GEN id=11 seq=8 k=N e=2
+1945472000 n11 [INFO: BC        ] TX id=11 seq=8 k=N e=2 'i=11 s=8 k=N e=2 t=5.4'
+1946133384 n1 [INFO: BC        ] REG i=11 s=8 k=N e=2 t=5.4 hops=5 mid=50135 n=106
+1946403448 n11 [INFO: BC        ] RX id=11 seq=8 code=2.04
+1980022000 n2 [INFO: BC        ] EN id=2 t=1980 cpu=1980000000 lpm=0 tx=448736 rx=62094536 tot=1980000000
+1980127000 n1 [INFO: BC        ] EN id=1 t=1980 cpu=1980000000 lpm=0 tx=534848 rx=53137208 tot=1980000000
+1980155000 n7 [INFO: BC        ] EN id=7 t=1980 cpu=1980000000 lpm=0 tx=354208 rx=154737496 tot=1980000000
+1980396000 n10 [INFO: BC        ] EN id=10 t=1980 cpu=1980000000 lpm=0 tx=275968 rx=212410896 tot=1980000000
+1980414000 n6 [INFO: BC        ] EN id=6 t=1980 cpu=1980000000 lpm=0 tx=250272 rx=88778776 tot=1980000000
+1980471000 n11 [INFO: BC        ] EN id=11 t=1980 cpu=1980000000 lpm=0 tx=312192 rx=138936568 tot=1980000000
+1980480000 n8 [INFO: BC        ] EN id=8 t=1980 cpu=1980000000 lpm=0 tx=474912 rx=119673388 tot=1980000000
+1980502000 n12 [INFO: BC        ] EN id=12 t=1980 cpu=1980000000 lpm=0 tx=336864 rx=131239196 tot=1980000000
+1980587000 n14 [INFO: BC        ] EN id=14 t=1980 cpu=1980000000 lpm=0 tx=253600 rx=192860632 tot=1980000000
+1980660000 n9 [INFO: BC        ] EN id=9 t=1980 cpu=1980000000 lpm=0 tx=622144 rx=96392092 tot=1980000000
+1980845000 n3 [INFO: BC        ] EN id=3 t=1980 cpu=1980000000 lpm=0 tx=811296 rx=61484816 tot=1980000000
+1980919000 n5 [INFO: BC        ] EN id=5 t=1980 cpu=1980000000 lpm=0 tx=716704 rx=76867348 tot=1980000000
+1980926000 n4 [INFO: BC        ] EN id=4 t=1980 cpu=1980000000 lpm=0 tx=427328 rx=84438980 tot=1980000000
+1980966000 n13 [INFO: BC        ] EN id=13 t=1980 cpu=1980000000 lpm=0 tx=314368 rx=76600644 tot=1980000000
+1996831432 n5 [WARN: 6LoWPAN   ] input: empty packet
+2012471432 n5 [WARN: 6LoWPAN   ] input: empty packet
+2024881432 n5 [WARN: 6LoWPAN   ] input: empty packet
+2040022000 n2 [INFO: BC        ] EN id=2 t=2040 cpu=2040000000 lpm=0 tx=462560 rx=63744872 tot=2040000000
+2040127000 n1 [INFO: BC        ] EN id=1 t=2040 cpu=2040000000 lpm=0 tx=541696 rx=54743996 tot=2040000000
+2040155000 n7 [INFO: BC        ] EN id=7 t=2040 cpu=2040000000 lpm=0 tx=363232 rx=156380040 tot=2040000000
+2040396000 n10 [INFO: BC        ] EN id=10 t=2040 cpu=2040000000 lpm=0 tx=284576 rx=214048776 tot=2040000000
+2040414000 n6 [INFO: BC        ] EN id=6 t=2040 cpu=2040000000 lpm=0 tx=254752 rx=90416656 tot=2040000000
+2040471000 n11 [INFO: BC        ] EN id=11 t=2040 cpu=2040000000 lpm=0 tx=319872 rx=140578520 tot=2040000000
+2040480000 n8 [INFO: BC        ] EN id=8 t=2040 cpu=2040000000 lpm=0 tx=484608 rx=121317244 tot=2040000000
+2040502000 n12 [INFO: BC        ] EN id=12 t=2040 cpu=2040000000 lpm=0 tx=342464 rx=132880404 tot=2040000000
+2040521432 n5 [WARN: 6LoWPAN   ] input: empty packet
+2040587000 n14 [INFO: BC        ] EN id=14 t=2040 cpu=2040000000 lpm=0 tx=258624 rx=194505812 tot=2040000000
+2040660000 n9 [INFO: BC        ] EN id=9 t=2040 cpu=2040000000 lpm=0 tx=630944 rx=98030716 tot=2040000000
+2040845000 n3 [INFO: BC        ] EN id=3 t=2040 cpu=2040000000 lpm=0 tx=816320 rx=63129996 tot=2040000000
+2040919000 n5 [INFO: BC        ] EN id=5 t=2040 cpu=2040000000 lpm=0 tx=728224 rx=78508360 tot=2040000000
+2040926000 n4 [INFO: BC        ] EN id=4 t=2040 cpu=2040000000 lpm=0 tx=442528 rx=86092316 tot=2040000000
+2040966000 n13 [INFO: BC        ] EN id=13 t=2040 cpu=2040000000 lpm=0 tx=320512 rx=78248824 tot=2040000000
+2052081432 n5 [WARN: 6LoWPAN   ] input: empty packet
+2064661432 n5 [WARN: 6LoWPAN   ] input: empty packet
+2080471432 n5 [WARN: 6LoWPAN   ] input: empty packet
+2100022000 n2 [INFO: BC        ] EN id=2 t=2100 cpu=2100000000 lpm=0 tx=467040 rx=65386860 tot=2100000000
+2100127000 n1 [INFO: BC        ] EN id=1 t=2100 cpu=2100000000 lpm=0 tx=546176 rx=56353104 tot=2100000000
+2100155000 n7 [INFO: BC        ] EN id=7 t=2100 cpu=2100000000 lpm=0 tx=368832 rx=158020140 tot=2100000000
+2100396000 n10 [INFO: BC        ] EN id=10 t=2100 cpu=2100000000 lpm=0 tx=292800 rx=215693920 tot=2100000000
+2100414000 n6 [INFO: BC        ] EN id=6 t=2100 cpu=2100000000 lpm=0 tx=260896 rx=92067056 tot=2100000000
+2100471000 n11 [INFO: BC        ] EN id=11 t=2100 cpu=2100000000 lpm=0 tx=324896 rx=142222920 tot=2100000000
+2100480000 n8 [INFO: BC        ] EN id=8 t=2100 cpu=2100000000 lpm=0 tx=496096 rx=122967064 tot=2100000000
+2100502000 n12 [INFO: BC        ] EN id=12 t=2100 cpu=2100000000 lpm=0 tx=351808 rx=134529328 tot=2100000000
+2100587000 n14 [INFO: BC        ] EN id=14 t=2100 cpu=2100000000 lpm=0 tx=264224 rx=196148912 tot=2100000000
+2100660000 n9 [INFO: BC        ] EN id=9 t=2100 cpu=2100000000 lpm=0 tx=639168 rx=99678860 tot=2100000000
+2100845000 n3 [INFO: BC        ] EN id=3 t=2100 cpu=2100000000 lpm=0 tx=824928 rx=64767096 tot=2100000000
+2100919000 n5 [INFO: BC        ] EN id=5 t=2100 cpu=2100000000 lpm=0 tx=734336 rx=80148884 tot=2100000000
+2100926000 n4 [INFO: BC        ] EN id=4 t=2100 cpu=2100000000 lpm=0 tx=450208 rx=87730160 tot=2100000000
+2100966000 n13 [INFO: BC        ] EN id=13 t=2100 cpu=2100000000 lpm=0 tx=324992 rx=79890032 tot=2100000000
+2101396000 n10 [INFO: BC        ] GEN id=10 seq=9 k=H e=2
+2101397000 n10 [INFO: BC        ] TX id=10 seq=9 k=H e=2 'i=10 s=9 k=H e=2 t=2.8'
+2101853384 n1 [INFO: BC        ] REG i=10 s=9 k=H e=2 t=2.8 hops=4 mid=55206 n=107
+2101943192 n10 [INFO: BC        ] RX id=10 seq=9 code=2.04
+2106022000 n2 [INFO: BC        ] GEN id=2 seq=9 k=H e=2
+2106023000 n2 [INFO: BC        ] TX id=2 seq=9 k=H e=2 'i=2 s=9 k=H e=2 t=3.7'
+2106103064 n1 [INFO: BC        ] REG i=2 s=9 k=H e=2 t=3.7 hops=1 mid=24594 n=108
+2106112136 n2 [INFO: BC        ] RX id=2 seq=9 code=2.04
+2107660000 n9 [INFO: BC        ] GEN id=9 seq=11 k=H e=4
+2107661000 n9 [INFO: BC        ] TX id=9 seq=11 k=H e=4 'i=9 s=11 k=H e=4 p=0'
+2107973320 n1 [INFO: BC        ] REG i=9 s=11 k=H e=4 p=0 hops=3 mid=48889 n=109
+2108052936 n9 [INFO: BC        ] RX id=9 seq=11 code=2.04
+2109155000 n7 [INFO: BC        ] GEN id=7 seq=9 k=H e=2
+2109156000 n7 [INFO: BC        ] TX id=7 seq=9 k=H e=2 'i=7 s=9 k=H e=2 t=3.2'
+2109503352 n1 [INFO: BC        ] REG i=7 s=9 k=H e=2 t=3.2 hops=3 mid=14869 n=110
+2109562936 n7 [INFO: BC        ] RX id=7 seq=9 code=2.04
+2113471000 n11 [INFO: BC        ] GEN id=11 seq=9 k=H e=2
+--- fin: tiempo simulado 2113471000 us
+TEST OK
+Test ended at simulation time: 2113471020

@@ -1,0 +1,41 @@
+/* marca.css · lo único que cambia de un proyecto a otro: la fuente y la paleta.
+   Las plantillas (base.css, documento.css, deck.css, lienzo.css, tablero.css, semana.css y marca-charts.js)
+   solo leen estas variables. Al adoptar las plantillas en un proyecto:
+   1. Cambia la fuente (el @import y --fuente) y los valores de :root por los tokens del proyecto.
+   2. Reemplaza logo.svg y favicon.svg (o apunta a los PNG del proyecto en el <head>).
+   3. Cambia NOMBRE y BAJADA en el bloque .marca de cada HTML.
+   Por defecto lleva la marca ZUPAL (identidad Altiplano, 23-nov-2026). Ejemplo de cliente: Taram Capital
+   (taram-app, design/plantillas/_comun/taram.css).
+   Contraste: --brand lleva texto y rellenos con texto blanco (≥ 4,5:1 sobre --paper); --deep es el fondo
+   oscuro de la marca (cabecera, portada del deck, pieza «tinta») y --on-deep el texto encima. */
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Geist+Mono&display=swap');
+:root{
+  /* Acción: el color que lleva enlaces, cifras destacadas y rellenos; su fondo tenue y un acento claro
+     (serie secundaria de un gráfico, PR abiertos en el tablero). En ZUPAL la acción es el grafito y el acento, cielo (el azul de las nubes de la web, 29-nov-2026). */
+  --brand:#1D1F22; --brand-soft:#EEF0EF; --accent:#598B9E;
+  /* Series de un gráfico, en este orden y sin ciclar: azul niebla, arcilla, liquen y ocre. Pasan el validador de
+     daltonismo sobre --paper en claro y en oscuro (dataviz, 24-nov-2026). Una serie sola usa --brand. */
+  --serie-1:#2E6DA4; --serie-2:#C65F35; --serie-3:#23906F; --serie-4:#A87A12;
+  --ink:#1D1F22; --muted:#5E6368; --line:#E3E1DB; --soft:#F1F0EC; --tinte:#F6F5F2; --paper:#FAFAF8;
+  --ok:#2f7d5b; --ok-bg:#e6f4ec; --warn:#8a5a00; --warn-bg:#fdf6d8;
+  --deep:#1D1F22; --on-deep:#FAFAF8; --on-deep-muted:#A9AEB2;
+  --sombra:0 1px 2px color-mix(in srgb,var(--deep) 5%,transparent),0 8px 24px -12px color-mix(in srgb,var(--deep) 18%,transparent);
+  --r:16px; --max:1120px; --text:720px;
+  --fuente:'Inter Tight',system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:'Inter Tight',system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+/* Modo oscuro Altiplano: lo activa <html data-tema="oscuro"> (el documento lo trae por defecto; el deck y el
+   tablero no). Solo en pantalla: al imprimir manda la paleta clara. Se invierte la identidad: cal y bruma sobre
+   grafito. --brand pasa a piedra, así que el texto sobre un relleno de marca, que es var(--paper), queda oscuro. */
+@media screen{
+  [data-tema="oscuro"]{
+    color-scheme:dark;
+    --brand:#E3E1DB; --brand-soft:#26292D; --accent:#79A3B0;
+    --serie-1:#5A93C9; --serie-2:#D06E48; --serie-3:#33A27F; --serie-4:#B08420;
+    --ink:#F1F0EC; --muted:#A9AEB2; --line:#33363B; --soft:#202327; --tinte:#1A1C1F; --paper:#131416;
+    --ok:#6cc79a; --ok-bg:#16301f; --warn:#e3c065; --warn-bg:#33290f;
+    --deep:#1D1F22; --on-deep:#FAFAF8; --on-deep-muted:#A9AEB2;
+    --sombra:0 1px 2px rgb(0 0 0/30%),0 8px 24px -12px rgb(0 0 0/60%);
+  }
+}

@@ -1,0 +1,1851 @@
+Random seed: 1
+65000 n5 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+65000 n5 [INFO: Main      ] - Routing: RPL Lite
+65000 n5 [INFO: Main      ] - Net: sicslowpan
+65000 n5 [INFO: Main      ] - MAC: TSCH
+65000 n5 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+65000 n5 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+65000 n5 [INFO: Main      ] Node ID: 5
+65000 n5 [INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+65000 n5 [INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+65000 n5 [INFO: BC        ] ROL id=5 rol=camara camara=2 modo=evento base=21 fase=28
+137000 n11 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+137000 n11 [INFO: Main      ] - Routing: RPL Lite
+137000 n11 [INFO: Main      ] - Net: sicslowpan
+137000 n11 [INFO: Main      ] - MAC: TSCH
+137000 n11 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+137000 n11 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+137000 n11 [INFO: Main      ] Node ID: 11
+137000 n11 [INFO: Main      ] Link-layer address: 000b.000b.000b.000b
+137000 n11 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20b:b:b:b
+137000 n11 [INFO: BC        ] ROL id=11 rol=camara camara=4 modo=evento base=34 fase=11
+240000 n9 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+240000 n9 [INFO: Main      ] - Routing: RPL Lite
+240000 n9 [INFO: Main      ] - Net: sicslowpan
+240000 n9 [INFO: Main      ] - MAC: TSCH
+240000 n9 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+240000 n9 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+240000 n9 [INFO: Main      ] Node ID: 9
+240000 n9 [INFO: Main      ] Link-layer address: 0009.0009.0009.0009
+240000 n9 [INFO: Main      ] Tentative link-local IPv6 address: fe80::209:9:9:9
+240000 n9 [INFO: BC        ] ROL id=9 rol=puerta camara=3 modo=evento base=25 fase=9
+302000 n10 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+302000 n10 [INFO: Main      ] - Routing: RPL Lite
+302000 n10 [INFO: Main      ] - Net: sicslowpan
+302000 n10 [INFO: Main      ] - MAC: TSCH
+302000 n10 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+302000 n10 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+302000 n10 [INFO: Main      ] Node ID: 10
+302000 n10 [INFO: Main      ] Link-layer address: 000a.000a.000a.000a
+302000 n10 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20a:a:a:a
+302000 n10 [INFO: BC        ] ROL id=10 rol=camara camara=4 modo=evento base=35 fase=29
+505000 n7 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+505000 n7 [INFO: Main      ] - Routing: RPL Lite
+505000 n7 [INFO: Main      ] - Net: sicslowpan
+505000 n7 [INFO: Main      ] - MAC: TSCH
+505000 n7 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+505000 n7 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+505000 n7 [INFO: Main      ] Node ID: 7
+505000 n7 [INFO: Main      ] Link-layer address: 0007.0007.0007.0007
+505000 n7 [INFO: Main      ] Tentative link-local IPv6 address: fe80::207:7:7:7
+505000 n7 [INFO: BC        ] ROL id=7 rol=camara camara=3 modo=evento base=23 fase=19
+541000 n13 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+541000 n13 [INFO: Main      ] - Routing: RPL Lite
+541000 n13 [INFO: Main      ] - Net: sicslowpan
+541000 n13 [INFO: Main      ] - MAC: TSCH
+541000 n13 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+541000 n13 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+541000 n13 [INFO: Main      ] Node ID: 13
+541000 n13 [INFO: Main      ] Link-layer address: 000d.000d.000d.000d
+541000 n13 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20d:d:d:d
+541000 n13 [INFO: BC        ] ROL id=13 rol=anden camara=0 modo=evento base=27 fase=16
+549000 n1 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+549000 n1 [INFO: Main      ] - Routing: RPL Lite
+549000 n1 [INFO: Main      ] - Net: sicslowpan
+549000 n1 [INFO: Main      ] - MAC: TSCH
+549000 n1 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+549000 n1 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+549000 n1 [INFO: Main      ] Node ID: 1
+549000 n1 [INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+549000 n1 [INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+549000 n1 [INFO: BC        ] ROL id=1 rol=sink camara=0
+642000 n3 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+642000 n3 [INFO: Main      ] - Routing: RPL Lite
+642000 n3 [INFO: Main      ] - Net: sicslowpan
+642000 n3 [INFO: Main      ] - MAC: TSCH
+642000 n3 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+642000 n3 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+642000 n3 [INFO: Main      ] Node ID: 3
+642000 n3 [INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+642000 n3 [INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+642000 n3 [INFO: BC        ] ROL id=3 rol=camara camara=1 modo=evento base=38 fase=2
+692000 n14 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+692000 n14 [INFO: Main      ] - Routing: RPL Lite
+692000 n14 [INFO: Main      ] - Net: sicslowpan
+692000 n14 [INFO: Main      ] - MAC: TSCH
+692000 n14 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+692000 n14 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+692000 n14 [INFO: Main      ] Node ID: 14
+692000 n14 [INFO: Main      ] Link-layer address: 000e.000e.000e.000e
+692000 n14 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20e:e:e:e
+692000 n14 [INFO: BC        ] ROL id=14 rol=anden camara=0 modo=evento base=38 fase=1
+765000 n2 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+765000 n2 [INFO: Main      ] - Routing: RPL Lite
+765000 n2 [INFO: Main      ] - Net: sicslowpan
+765000 n2 [INFO: Main      ] - MAC: TSCH
+765000 n2 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+765000 n2 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+765000 n2 [INFO: Main      ] Node ID: 2
+765000 n2 [INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+765000 n2 [INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+765000 n2 [INFO: BC        ] ROL id=2 rol=camara camara=1 modo=evento base=38 fase=10
+815000 n6 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+815000 n6 [INFO: Main      ] - Routing: RPL Lite
+815000 n6 [INFO: Main      ] - Net: sicslowpan
+815000 n6 [INFO: Main      ] - MAC: TSCH
+815000 n6 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+815000 n6 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+815000 n6 [INFO: Main      ] Node ID: 6
+815000 n6 [INFO: Main      ] Link-layer address: 0006.0006.0006.0006
+815000 n6 [INFO: Main      ] Tentative link-local IPv6 address: fe80::206:6:6:6
+815000 n6 [INFO: BC        ] ROL id=6 rol=puerta camara=2 modo=evento base=27 fase=21
+907000 n8 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+907000 n8 [INFO: Main      ] - Routing: RPL Lite
+907000 n8 [INFO: Main      ] - Net: sicslowpan
+907000 n8 [INFO: Main      ] - MAC: TSCH
+907000 n8 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+907000 n8 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+907000 n8 [INFO: Main      ] Node ID: 8
+907000 n8 [INFO: Main      ] Link-layer address: 0008.0008.0008.0008
+907000 n8 [INFO: Main      ] Tentative link-local IPv6 address: fe80::208:8:8:8
+907000 n8 [INFO: BC        ] ROL id=8 rol=camara camara=3 modo=evento base=34 fase=15
+971000 n4 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+971000 n4 [INFO: Main      ] - Routing: RPL Lite
+971000 n4 [INFO: Main      ] - Net: sicslowpan
+971000 n4 [INFO: Main      ] - MAC: TSCH
+971000 n4 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+971000 n4 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+971000 n4 [INFO: Main      ] Node ID: 4
+971000 n4 [INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+971000 n4 [INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+971000 n4 [INFO: BC        ] ROL id=4 rol=camara camara=2 modo=evento base=35 fase=19
+999000 n12 [INFO: Main      ] Starting Contiki-NG-7a4df8a-dirty
+999000 n12 [INFO: Main      ] - Routing: RPL Lite
+999000 n12 [INFO: Main      ] - Net: sicslowpan
+999000 n12 [INFO: Main      ] - MAC: TSCH
+999000 n12 [INFO: Main      ] - 802.15.4 PANID: 0x81a5
+999000 n12 [INFO: Main      ] - 802.15.4 TSCH default hopping sequence length: 4
+999000 n12 [INFO: Main      ] Node ID: 12
+999000 n12 [INFO: Main      ] Link-layer address: 000c.000c.000c.000c
+999000 n12 [INFO: Main      ] Tentative link-local IPv6 address: fe80::20c:c:c:c
+999000 n12 [INFO: BC        ] ROL id=12 rol=puerta camara=4 modo=evento base=27 fase=19
+12834128 n2 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+12834128 n3 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+15960000 n6 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+19081000 n5 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+19465000 n9 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+20679000 n7 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+20765000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+22804000 n4 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+30765960 n2 [WARN: RPL       ] found parent: fe80::201:1:1:1, staying in DAG
+32275960 n3 [WARN: RPL       ] found parent: fe80::201:1:1:1, staying in DAG
+32636000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+36750000 n5 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+36840000 n7 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+37765000 n2 [INFO: BC        ] UNION id=2 t=37
+38642000 n3 [INFO: BC        ] UNION id=3 t=38
+38812000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+42101000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+43224000 n13 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+43727000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+44807000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+46330000 n4 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+51815000 n9 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+51968000 n7 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+55811888 n5 [WARN: RPL       ] dis_input: not in an instance yet, discard
+60065000 n5 [INFO: BC        ] EN id=5 t=60 cpu=60000000 lpm=0 tx=768 rx=48197088 tot=60000000
+60137000 n11 [INFO: BC        ] EN id=11 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60240000 n9 [INFO: BC        ] EN id=9 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60302000 n10 [INFO: BC        ] EN id=10 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60505000 n7 [INFO: BC        ] EN id=7 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60541000 n13 [INFO: BC        ] EN id=13 t=60 cpu=60000000 lpm=0 tx=0 rx=43777176 tot=60000000
+60549000 n1 [INFO: BC        ] EN id=1 t=60 cpu=60000000 lpm=0 tx=32320 rx=172088 tot=60000000
+60642000 n3 [INFO: BC        ] EN id=3 t=60 cpu=60000000 lpm=0 tx=32352 rx=8046020 tot=60000000
+60692000 n14 [INFO: BC        ] EN id=14 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60765000 n2 [INFO: BC        ] EN id=2 t=60 cpu=60000000 lpm=0 tx=32544 rx=7927632 tot=60000000
+60815000 n6 [INFO: BC        ] EN id=6 t=60 cpu=60000000 lpm=0 tx=768 rx=43495416 tot=60000000
+60907000 n8 [INFO: BC        ] EN id=8 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60971000 n4 [INFO: BC        ] EN id=4 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+60999000 n12 [INFO: BC        ] EN id=12 t=60 cpu=60000000 lpm=0 tx=0 rx=60000000 tot=60000000
+63983432 n1 [WARN: 6LoWPAN   ] input: empty packet
+64115000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+64826000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+65493432 n1 [WARN: 6LoWPAN   ] input: empty packet
+65606000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+69764000 n7 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+74573432 n3 [WARN: 6LoWPAN   ] input: empty packet
+76083432 n3 [WARN: 6LoWPAN   ] input: empty packet
+76694000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+77301888 n4 [WARN: RPL       ] dis_input: not in an instance yet, discard
+77301888 n6 [WARN: RPL       ] dis_input: not in an instance yet, discard
+77301888 n13 [WARN: RPL       ] dis_input: not in an instance yet, discard
+80374128 n5 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+80374128 n6 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+80374128 n6 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+80374128 n13 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+80759000 n9 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+80800000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+82103432 n1 [WARN: 6LoWPAN   ] input: empty packet
+82125960 n13 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+83082000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+83444128 n4 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+83613432 n1 [WARN: 6LoWPAN   ] input: empty packet
+83633432 n3 [WARN: 6LoWPAN   ] input: empty packet
+83633432 n5 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+83751000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+91285000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+92685960 n4 [WARN: RPL       ] found parent: fe80::202:2:2:2, staying in DAG
+92871000 n7 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+96615000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+96754000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+100273432 n6 [WARN: 6LoWPAN   ] input: empty packet
+100971000 n4 [INFO: BC        ] UNION id=4 t=100
+103848000 n6 [WARN: RPL       ] local repair (DAO max rtx)
+103848000 n6 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+105164000 n5 [WARN: RPL       ] local repair (DAO max rtx)
+105164000 n5 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+106548000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+108155000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+109063000 n13 [WARN: RPL       ] local repair (DAO max rtx)
+109063000 n13 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+113084000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+114141888 n9 [WARN: RPL       ] dis_input: not in an instance yet, discard
+115373432 n6 [WARN: 6LoWPAN   ] input: empty packet
+119863432 n2 [WARN: 6LoWPAN   ] input: empty packet
+120065000 n5 [INFO: BC        ] EN id=5 t=120 cpu=120000000 lpm=0 tx=19264 rx=48412616 tot=120000000
+120137000 n11 [INFO: BC        ] EN id=11 t=120 cpu=120000000 lpm=0 tx=0 rx=120000000 tot=120000000
+120240000 n9 [INFO: BC        ] EN id=9 t=120 cpu=120000000 lpm=0 tx=2112 rx=87834684 tot=120000000
+120302000 n10 [INFO: BC        ] EN id=10 t=120 cpu=120000000 lpm=0 tx=0 rx=120000000 tot=120000000
+120505000 n7 [INFO: BC        ] EN id=7 t=120 cpu=120000000 lpm=0 tx=768 rx=111278088 tot=120000000
+120541000 n13 [INFO: BC        ] EN id=13 t=120 cpu=120000000 lpm=0 tx=19872 rx=43992428 tot=120000000
+120549000 n1 [INFO: BC        ] EN id=1 t=120 cpu=120000000 lpm=0 tx=53920 rx=351276 tot=120000000
+120642000 n3 [INFO: BC        ] EN id=3 t=120 cpu=120000000 lpm=0 tx=63808 rx=8264356 tot=120000000
+120692000 n14 [INFO: BC        ] EN id=14 t=120 cpu=120000000 lpm=0 tx=0 rx=120000000 tot=120000000
+120765000 n2 [INFO: BC        ] EN id=2 t=120 cpu=120000000 lpm=0 tx=84480 rx=8146716 tot=120000000
+120815000 n6 [INFO: BC        ] EN id=6 t=120 cpu=120000000 lpm=0 tx=24800 rx=43715248 tot=120000000
+120907000 n8 [INFO: BC        ] EN id=8 t=120 cpu=120000000 lpm=0 tx=0 rx=120000000 tot=120000000
+120971000 n4 [INFO: BC        ] EN id=4 t=120 cpu=120000000 lpm=0 tx=30848 rx=63321340 tot=120000000
+120999000 n12 [INFO: BC        ] EN id=12 t=120 cpu=120000000 lpm=0 tx=0 rx=120000000 tot=120000000
+126670000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+127453432 n6 [WARN: 6LoWPAN   ] input: empty packet
+131943432 n2 [WARN: 6LoWPAN   ] input: empty packet
+132024000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+135255000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+139533432 n6 [WARN: 6LoWPAN   ] input: empty packet
+141127000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+144043432 n4 [WARN: 6LoWPAN   ] input: empty packet
+147043432 n2 [WARN: 6LoWPAN   ] input: empty packet
+151413000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+151613432 n6 [WARN: 6LoWPAN   ] input: empty packet
+154051888 n9 [WARN: RPL       ] dis_input: not in an instance yet, discard
+159143432 n4 [WARN: 6LoWPAN   ] input: empty packet
+160133000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+160194128 n7 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+160194128 n9 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+162456000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+163264128 n5 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+163264128 n6 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+163264128 n13 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+163693432 n6 [WARN: 6LoWPAN   ] input: empty packet
+169934000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+175755960 n7 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+176132000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+179632000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+180065000 n5 [INFO: BC        ] EN id=5 t=180 cpu=180000000 lpm=0 tx=43168 rx=48601548 tot=180000000
+180137000 n11 [INFO: BC        ] EN id=11 t=180 cpu=180000000 lpm=0 tx=0 rx=180000000 tot=180000000
+180240000 n9 [INFO: BC        ] EN id=9 t=180 cpu=180000000 lpm=0 tx=19136 rx=88055264 tot=180000000
+180302000 n10 [INFO: BC        ] EN id=10 t=180 cpu=180000000 lpm=0 tx=0 rx=180000000 tot=180000000
+180505000 n7 [INFO: BC        ] EN id=7 t=180 cpu=180000000 lpm=0 tx=19360 rx=111496412 tot=180000000
+180541000 n13 [INFO: BC        ] EN id=13 t=180 cpu=180000000 lpm=0 tx=34176 rx=44174548 tot=180000000
+180549000 n1 [INFO: BC        ] EN id=1 t=180 cpu=180000000 lpm=0 tx=68320 rx=530636 tot=180000000
+180642000 n3 [INFO: BC        ] EN id=3 t=180 cpu=180000000 lpm=0 tx=88960 rx=8470336 tot=180000000
+180692000 n14 [INFO: BC        ] EN id=14 t=180 cpu=180000000 lpm=0 tx=0 rx=180000000 tot=180000000
+180765000 n2 [INFO: BC        ] EN id=2 t=180 cpu=180000000 lpm=0 tx=96256 rx=8360852 tot=180000000
+180815000 n6 [INFO: BC        ] EN id=6 t=180 cpu=180000000 lpm=0 tx=50400 rx=43902524 tot=180000000
+180907000 n8 [INFO: BC        ] EN id=8 t=180 cpu=180000000 lpm=0 tx=0 rx=180000000 tot=180000000
+180971000 n4 [INFO: BC        ] EN id=4 t=180 cpu=180000000 lpm=0 tx=57216 rx=63534172 tot=180000000
+180999000 n12 [INFO: BC        ] EN id=12 t=180 cpu=180000000 lpm=0 tx=0 rx=180000000 tot=180000000
+182385000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+183323432 n6 [WARN: 6LoWPAN   ] input: empty packet
+187528000 n5 [WARN: RPL       ] local repair (DAO max rtx)
+187528000 n5 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+188246000 n13 [WARN: RPL       ] local repair (DAO max rtx)
+188246000 n13 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+189964000 n6 [WARN: RPL       ] local repair (DAO max rtx)
+189964000 n6 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+193486000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+193486000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+198423432 n6 [WARN: 6LoWPAN   ] input: empty packet
+198637000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+199037000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+204190000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+205956216 n9 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+207465960 n5 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+214018000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+220549000 n10 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+222613432 n9 [WARN: 6LoWPAN   ] input: empty packet
+225247000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+225247000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+230326000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+230801888 n8 [WARN: RPL       ] dis_input: not in an instance yet, discard
+232306000 n5 [WARN: RPL       ] local repair (DAO max rtx)
+232306000 n5 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+233874128 n5 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+233874128 n6 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+233874128 n7 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+233874128 n9 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+234693432 n9 [WARN: 6LoWPAN   ] input: empty packet
+235131000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+236505000 n7 [INFO: BC        ] UNION id=7 t=236
+240065000 n5 [INFO: BC        ] EN id=5 t=240 cpu=240000000 lpm=0 tx=77056 rx=48819292 tot=240000000
+240137000 n11 [INFO: BC        ] EN id=11 t=240 cpu=240000000 lpm=0 tx=0 rx=240000000 tot=240000000
+240240000 n9 [INFO: BC        ] EN id=9 t=240 cpu=240000000 lpm=0 tx=51456 rx=88280728 tot=240000000
+240302000 n10 [INFO: BC        ] EN id=10 t=240 cpu=240000000 lpm=0 tx=0 rx=240000000 tot=240000000
+240505000 n7 [INFO: BC        ] EN id=7 t=240 cpu=240000000 lpm=0 tx=41696 rx=111689084 tot=240000000
+240541000 n13 [INFO: BC        ] EN id=13 t=240 cpu=240000000 lpm=0 tx=39808 rx=44351128 tot=240000000
+240549000 n1 [INFO: BC        ] EN id=1 t=240 cpu=240000000 lpm=0 tx=98752 rx=724700 tot=240000000
+240642000 n3 [INFO: BC        ] EN id=3 t=240 cpu=240000000 lpm=0 tx=116928 rx=8673824 tot=240000000
+240692000 n14 [INFO: BC        ] EN id=14 t=240 cpu=240000000 lpm=0 tx=0 rx=240000000 tot=240000000
+240765000 n2 [INFO: BC        ] EN id=2 t=240 cpu=240000000 lpm=0 tx=159936 rx=8594496 tot=240000000
+240815000 n6 [INFO: BC        ] EN id=6 t=240 cpu=240000000 lpm=0 tx=74912 rx=44096972 tot=240000000
+240907000 n8 [INFO: BC        ] EN id=8 t=240 cpu=240000000 lpm=0 tx=2112 rx=210258420 tot=240000000
+240971000 n4 [INFO: BC        ] EN id=4 t=240 cpu=240000000 lpm=0 tx=116960 rx=63763572 tot=240000000
+240999000 n12 [INFO: BC        ] EN id=12 t=240 cpu=240000000 lpm=0 tx=0 rx=240000000 tot=240000000
+246822000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+248283432 n9 [WARN: 6LoWPAN   ] input: empty packet
+252294128 n8 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+254578000 n5 [WARN: RPL       ] local repair (DAO max rtx)
+254578000 n5 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+255364128 n5 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+256308000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+256649000 n6 [WARN: RPL       ] local repair (DAO max rtx)
+256649000 n6 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+258434128 n10 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+262992000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+262992000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+264875960 n8 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+264895960 n9 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+268965000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+269405960 n10 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+274535000 n11 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+280079000 n5 [WARN: RPL       ] local repair (DAO max rtx)
+280079000 n5 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+282994128 n5 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+282994128 n6 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+283317000 n8 [WARN: RPL       ] local repair (DAO max rtx)
+283317000 n8 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+287533432 n8 [WARN: 6LoWPAN   ] input: empty packet
+292204128 n8 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+292204128 n12 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+293163000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+293163000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+294391000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+294756000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+294756000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+299613432 n8 [WARN: 6LoWPAN   ] input: empty packet
+300065000 n5 [INFO: BC        ] EN id=5 t=300 cpu=300000000 lpm=0 tx=120448 rx=49037304 tot=300000000
+300137000 n11 [INFO: BC        ] EN id=11 t=300 cpu=300000000 lpm=0 tx=1344 rx=274524488 tot=300000000
+300240000 n9 [INFO: BC        ] EN id=9 t=300 cpu=300000000 lpm=0 tx=90112 rx=88506040 tot=300000000
+300302000 n10 [INFO: BC        ] EN id=10 t=300 cpu=300000000 lpm=0 tx=33280 rx=254573192 tot=300000000
+300505000 n7 [INFO: BC        ] EN id=7 t=300 cpu=300000000 lpm=0 tx=98912 rx=111920216 tot=300000000
+300541000 n13 [INFO: BC        ] EN id=13 t=300 cpu=300000000 lpm=0 tx=41344 rx=44521996 tot=300000000
+300549000 n1 [INFO: BC        ] EN id=1 t=300 cpu=300000000 lpm=0 tx=132832 rx=916408 tot=300000000
+300642000 n3 [INFO: BC        ] EN id=3 t=300 cpu=300000000 lpm=0 tx=133824 rx=8890532 tot=300000000
+300692000 n14 [INFO: BC        ] EN id=14 t=300 cpu=300000000 lpm=0 tx=0 rx=300000000 tot=300000000
+300765000 n2 [INFO: BC        ] EN id=2 t=300 cpu=300000000 lpm=0 tx=244768 rx=8850948 tot=300000000
+300815000 n6 [INFO: BC        ] EN id=6 t=300 cpu=300000000 lpm=0 tx=121888 rx=44304572 tot=300000000
+300907000 n8 [INFO: BC        ] EN id=8 t=300 cpu=300000000 lpm=0 tx=31520 rx=210473688 tot=300000000
+300971000 n4 [INFO: BC        ] EN id=4 t=300 cpu=300000000 lpm=0 tx=227616 rx=64020228 tot=300000000
+300999000 n12 [INFO: BC        ] EN id=12 t=300 cpu=300000000 lpm=0 tx=6400 rx=285520596 tot=300000000
+301173020 n13 [WARN: RPL       ] local repair (TSCH leaving)
+302642000 n3 [INFO: BC        ] GEN id=3 seq=1 k=H e=0
+302643000 n3 [INFO: BC        ] TX id=3 seq=1 k=H e=0 'i=3 s=1 k=H e=0 t=3.7'
+304075064 n1 [INFO: BC        ] REG i=3 s=1 k=H e=0 t=3.7 hops=1 mid=24586 n=1
+304094136 n3 [INFO: BC        ] RX id=3 seq=1 code=2.04
+305645960 n12 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+306940000 n13 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+310765000 n2 [INFO: BC        ] GEN id=2 seq=1 k=H e=0
+310766000 n2 [INFO: BC        ] TX id=2 seq=1 k=H e=0 'i=2 s=1 k=H e=0 t=3.6'
+311398000 n5 [WARN: RPL       ] local repair (DAO max rtx)
+311398000 n5 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+311625064 n1 [INFO: BC        ] REG i=2 s=1 k=H e=0 t=3.6 hops=1 mid=48010 n=2
+313102000 n8 [WARN: RPL       ] local repair (DAO max rtx)
+313102000 n8 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+313694128 n5 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+313694128 n9 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+314645064 n1 [INFO: BC        ] REG i=2 s=1 k=H e=0 t=3.6 hops=1 mid=48010 n=3
+314713432 n8 [WARN: 6LoWPAN   ] input: empty packet
+316764128 n8 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+316764128 n10 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+319505000 n7 [INFO: BC        ] GEN id=7 seq=1 k=H e=0
+319506000 n7 [INFO: BC        ] TX id=7 seq=1 k=H e=0 'i=7 s=1 k=H e=0 t=2.5'
+319971000 n4 [INFO: BC        ] GEN id=4 seq=1 k=H e=0
+319972000 n4 [INFO: BC        ] TX id=4 seq=1 k=H e=0 'i=4 s=1 k=H e=0 t=3.6'
+320685064 n1 [INFO: BC        ] REG i=2 s=1 k=H e=0 t=3.6 hops=1 mid=48010 n=4
+321960000 n6 [WARN: RPL       ] local repair (DAO max rtx)
+321960000 n6 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+325215352 n1 [INFO: BC        ] REG i=4 s=1 k=H e=0 t=3.6 hops=2 mid=56456 n=5
+325974128 n6 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+326793432 n8 [WARN: 6LoWPAN   ] input: empty packet
+327632000 n14 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+329745352 n1 [INFO: BC        ] REG i=4 s=1 k=H e=0 t=3.6 hops=2 mid=56456 n=6
+332765352 n1 [INFO: BC        ] REG i=4 s=1 k=H e=0 t=3.6 hops=2 mid=56456 n=7
+333134000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+333134000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+334275064 n1 [INFO: BC        ] REG i=2 s=1 k=H e=0 t=3.6 hops=1 mid=48010 n=8
+338251888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+338644000 n5 [WARN: RPL       ] local repair (DAO max rtx)
+338644000 n5 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+341179000 n13 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+342635000 n8 [WARN: RPL       ] local repair (DAO max rtx)
+342635000 n8 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+342845000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+342845000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+343531000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+343531000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+344845352 n1 [INFO: BC        ] REG i=4 s=1 k=H e=0 t=3.6 hops=2 mid=56456 n=9
+346364136 n2 [INFO: BC        ] RX id=2 seq=1 code=2.04
+346423432 n8 [WARN: 6LoWPAN   ] input: empty packet
+347933432 n8 [WARN: 6LoWPAN   ] input: empty packet
+350069000 n6 [WARN: RPL       ] local repair (DAO max rtx)
+350069000 n6 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+353601888 n14 [WARN: RPL       ] dis_input: not in an instance yet, discard
+353943432 n5 [WARN: 6LoWPAN   ] input: empty packet
+358503432 n8 [WARN: 6LoWPAN   ] input: empty packet
+360013432 n8 [WARN: 6LoWPAN   ] input: empty packet
+360065000 n5 [INFO: BC        ] EN id=5 t=360 cpu=360000000 lpm=0 tx=133120 rx=49238876 tot=360000000
+360137000 n11 [INFO: BC        ] EN id=11 t=360 cpu=360000000 lpm=0 tx=7008 rx=274738464 tot=360000000
+360240000 n9 [INFO: BC        ] EN id=9 t=360 cpu=360000000 lpm=0 tx=116256 rx=88711620 tot=360000000
+360302000 n10 [INFO: BC        ] EN id=10 t=360 cpu=360000000 lpm=0 tx=63584 rx=254775816 tot=360000000
+360505000 n7 [INFO: BC        ] EN id=7 t=360 cpu=360000000 lpm=0 tx=195008 rx=112170456 tot=360000000
+360541000 n13 [INFO: BC        ] EN id=13 t=360 cpu=360000000 lpm=0 tx=42016 rx=85441588 tot=360000000
+360549000 n1 [INFO: BC        ] EN id=1 t=360 cpu=360000000 lpm=0 tx=191168 rx=1128176 tot=360000000
+360642000 n3 [INFO: BC        ] EN id=3 t=360 cpu=360000000 lpm=0 tx=144160 rx=9107588 tot=360000000
+360692000 n14 [INFO: BC        ] EN id=14 t=360 cpu=360000000 lpm=0 tx=2784 rx=329560180 tot=360000000
+360765000 n2 [INFO: BC        ] EN id=2 t=360 cpu=360000000 lpm=0 tx=341056 rx=9104348 tot=360000000
+360815000 n6 [INFO: BC        ] EN id=6 t=360 cpu=360000000 lpm=0 tx=156288 rx=44524348 tot=360000000
+360907000 n8 [INFO: BC        ] EN id=8 t=360 cpu=360000000 lpm=0 tx=68352 rx=210677548 tot=360000000
+360971000 n4 [INFO: BC        ] EN id=4 t=360 cpu=360000000 lpm=0 tx=313760 rx=64267544 tot=360000000
+360999000 n12 [INFO: BC        ] EN id=12 t=360 cpu=360000000 lpm=0 tx=34816 rx=285717192 tot=360000000
+361484680 n4 [INFO: BC        ] RX id=4 seq=1 code=2.04
+362814128 n5 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+362814128 n6 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+362814128 n9 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+366023432 n5 [WARN: 6LoWPAN   ] input: empty packet
+367565960 n8 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+370583432 n8 [WARN: 6LoWPAN   ] input: empty packet
+372093432 n8 [WARN: 6LoWPAN   ] input: empty packet
+381123432 n5 [WARN: 6LoWPAN   ] input: empty packet
+381231888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+382663432 n8 [WARN: 6LoWPAN   ] input: empty packet
+384304128 n10 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+384304128 n12 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+385491000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+385491000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+385615352 n1 [INFO: BC        ] REG i=7 s=1 k=H e=0 t=2.5 hops=4 mid=51376 n=10
+388157000 n5 [WARN: RPL       ] local repair (DAO max rtx)
+388157000 n5 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+390441888 n14 [WARN: RPL       ] dis_input: not in an instance yet, discard
+391715672 n7 [ERR : TCP/IP    ] output: destination off-link and no default route
+391715672 n7 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+391737000 n8 [WARN: RPL       ] local repair (DAO max rtx)
+391737000 n8 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+391780000 n6 [WARN: RPL       ] local repair (DAO max rtx)
+391780000 n6 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+392157000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+392157000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+394713432 n5 [WARN: 6LoWPAN   ] input: empty packet
+394735672 n7 [ERR : TCP/IP    ] output: destination off-link and no default route
+394735672 n7 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+396245672 n7 [ERR : TCP/IP    ] output: destination off-link and no default route
+396245672 n7 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+396253432 n8 [WARN: 6LoWPAN   ] input: empty packet
+397755672 n7 [ERR : TCP/IP    ] output: destination off-link and no default route
+397755672 n7 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+397763432 n8 [WARN: 6LoWPAN   ] input: empty packet
+399265672 n7 [ERR : TCP/IP    ] output: destination off-link and no default route
+399265672 n7 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+402275960 n6 [WARN: RPL       ] found parent: fe80::202:2:2:2, staying in DAG
+406793432 n5 [WARN: 6LoWPAN   ] input: empty packet
+409571000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+409571000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+409843432 n8 [WARN: 6LoWPAN   ] input: empty packet
+411533000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+411533000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+411934128 n5 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+412854936 n7 [INFO: BC        ] RX id=7 seq=1 code=2.04
+415001888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+418873432 n5 [WARN: 6LoWPAN   ] input: empty packet
+420065000 n5 [INFO: BC        ] EN id=5 t=420 cpu=420000000 lpm=0 tx=160864 rx=49432516 tot=420000000
+420137000 n11 [INFO: BC        ] EN id=11 t=420 cpu=420000000 lpm=0 tx=10560 rx=274947776 tot=420000000
+420240000 n9 [INFO: BC        ] EN id=9 t=420 cpu=420000000 lpm=0 tx=161920 rx=88924652 tot=420000000
+420302000 n10 [INFO: BC        ] EN id=10 t=420 cpu=420000000 lpm=0 tx=87520 rx=254972184 tot=420000000
+420505000 n7 [INFO: BC        ] EN id=7 t=420 cpu=420000000 lpm=0 tx=240448 rx=112378008 tot=420000000
+420541000 n13 [INFO: BC        ] EN id=13 t=420 cpu=420000000 lpm=0 tx=47456 rx=85662976 tot=420000000
+420549000 n1 [INFO: BC        ] EN id=1 t=420 cpu=420000000 lpm=0 tx=235520 rx=1329240 tot=420000000
+420642000 n3 [INFO: BC        ] EN id=3 t=420 cpu=420000000 lpm=0 tx=173888 rx=9311984 tot=420000000
+420692000 n14 [INFO: BC        ] EN id=14 t=420 cpu=420000000 lpm=0 tx=7680 rx=329776584 tot=420000000
+420765000 n2 [INFO: BC        ] EN id=2 t=420 cpu=420000000 lpm=0 tx=422240 rx=9360868 tot=420000000
+420815000 n6 [INFO: BC        ] EVT id=6 ev=1 tipo=APERTURA val=1
+420815000 n6 [INFO: BC        ] GEN id=6 seq=1 k=A e=1
+420815000 n6 [INFO: BC        ] UNION id=6 t=420
+420816000 n6 [INFO: BC        ] TX id=6 seq=1 k=A e=1 'i=6 s=1 k=A e=1 p=1'
+420816000 n6 [INFO: BC        ] EN id=6 t=420 cpu=420001000 lpm=0 tx=181120 rx=44738276 tot=420001000
+420907000 n8 [INFO: BC        ] EN id=8 t=420 cpu=420000000 lpm=0 tx=89152 rx=210861832 tot=420000000
+420971000 n4 [INFO: BC        ] EN id=4 t=420 cpu=420000000 lpm=0 tx=399776 rx=64517456 tot=420000000
+420999000 n12 [INFO: BC        ] EN id=12 t=420 cpu=420000000 lpm=0 tx=52384 rx=285911128 tot=420000000
+421065000 n5 [INFO: BC        ] UNION id=5 t=421
+421923432 n8 [WARN: 6LoWPAN   ] input: empty packet
+434003432 n8 [WARN: 6LoWPAN   ] input: empty packet
+436973432 n3 [WARN: 6LoWPAN   ] input: empty packet
+444513432 n2 [WARN: 6LoWPAN   ] input: empty packet
+446083432 n8 [WARN: 6LoWPAN   ] input: empty packet
+453565288 n1 [INFO: BC        ] REG i=6 s=1 k=A e=1 p=1 hops=2 mid=54091 n=11
+453583432 n3 [WARN: 6LoWPAN   ] input: empty packet
+453603432 n5 [WARN: 6LoWPAN   ] input: empty packet
+453633432 n8 [WARN: 6LoWPAN   ] input: empty packet
+455124680 n6 [INFO: BC        ] RX id=6 seq=1 code=2.04
+458095288 n1 [INFO: BC        ] REG i=6 s=1 k=A e=1 p=1 hops=2 mid=54091 n=12
+464121888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+464121888 n14 [WARN: RPL       ] dis_input: not in an instance yet, discard
+464135288 n1 [INFO: BC        ] REG i=6 s=1 k=A e=1 p=1 hops=2 mid=54091 n=13
+471693432 n2 [WARN: 6LoWPAN   ] input: empty packet
+473213432 n3 [WARN: 6LoWPAN   ] input: empty packet
+473331888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+474705288 n1 [INFO: BC        ] REG i=6 s=1 k=A e=1 p=1 hops=2 mid=54091 n=14
+476404128 n13 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+479471888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+480065000 n5 [INFO: BC        ] EN id=5 t=480 cpu=480000000 lpm=0 tx=188512 rx=49633596 tot=480000000
+480137000 n11 [INFO: BC        ] EN id=11 t=480 cpu=480000000 lpm=0 tx=12768 rx=275160068 tot=480000000
+480240000 n9 [INFO: BC        ] EN id=9 t=480 cpu=480000000 lpm=0 tx=163456 rx=89092416 tot=480000000
+480302000 n10 [INFO: BC        ] EN id=10 t=480 cpu=480000000 lpm=0 tx=88288 rx=255139600 tot=480000000
+480505000 n7 [INFO: BC        ] EN id=7 t=480 cpu=480000000 lpm=0 tx=242752 rx=112539796 tot=480000000
+480541000 n13 [INFO: BC        ] EN id=13 t=480 cpu=480000000 lpm=0 tx=51808 rx=85876252 tot=480000000
+480549000 n1 [INFO: BC        ] EN id=1 t=480 cpu=480000000 lpm=0 tx=269280 rx=1523764 tot=480000000
+480642000 n3 [INFO: BC        ] EN id=3 t=480 cpu=480000000 lpm=0 tx=194272 rx=9515472 tot=480000000
+480692000 n14 [INFO: BC        ] EN id=14 t=480 cpu=480000000 lpm=0 tx=12000 rx=329987496 tot=480000000
+480765000 n2 [INFO: BC        ] EN id=2 t=480 cpu=480000000 lpm=0 tx=471744 rx=9591032 tot=480000000
+480815000 n6 [INFO: BC        ] EVT id=6 ev=2 tipo=CIERRE val=0
+480815000 n6 [INFO: BC        ] GEN id=6 seq=2 k=N e=2
+480816000 n6 [INFO: BC        ] TX id=6 seq=2 k=N e=2 'i=6 s=2 k=N e=2 p=0'
+480816000 n6 [INFO: BC        ] EN id=6 t=480 cpu=480001000 lpm=0 tx=237280 rx=44957804 tot=480001000
+480907000 n8 [INFO: BC        ] EN id=8 t=480 cpu=480000000 lpm=0 tx=92864 rx=211022468 tot=480000000
+480971000 n4 [INFO: BC        ] EN id=4 t=480 cpu=480000000 lpm=0 tx=418528 rx=64725344 tot=480000000
+480999000 n12 [INFO: BC        ] EN id=12 t=480 cpu=480000000 lpm=0 tx=54688 rx=286073808 tot=480000000
+483765288 n1 [INFO: BC        ] REG i=6 s=2 k=N e=2 p=0 hops=2 mid=54092 n=15
+483814680 n6 [INFO: BC        ] RX id=6 seq=2 code=2.04
+487541000 n13 [INFO: BC        ] UNION id=13 t=487
+504809000 n7 [WARN: RPL       ] local repair (TSCH leaving)
+506449000 n8 [WARN: RPL       ] local repair (TSCH leaving)
+507965960 n9 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+508763020 n9 [WARN: RPL       ] local repair (TSCH leaving)
+508763020 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+510915000 n9 [WARN: RPL       ] rpl_icmp6_dao_output: no preferred parent, skip sending DAO
+514060000 n9 [WARN: RPL       ] rpl_icmp6_dao_output: no preferred parent, skip sending DAO
+515583020 n12 [WARN: RPL       ] local repair (TSCH leaving)
+516782000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+517277000 n9 [WARN: RPL       ] rpl_icmp6_dao_output: no preferred parent, skip sending DAO
+519381888 n10 [WARN: RPL       ] local repair (TSCH leaving)
+519381888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+524032000 n9 [WARN: RPL       ] rpl_icmp6_dao_output: no preferred parent, skip sending DAO
+527223000 n9 [WARN: RPL       ] rpl_icmp6_dao_output: no preferred parent, skip sending DAO
+527223000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+533623432 n4 [WARN: 6LoWPAN   ] input: empty packet
+536645960 n7 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+538153432 n4 [WARN: 6LoWPAN   ] input: empty packet
+538153432 n9 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+540065000 n5 [INFO: BC        ] EN id=5 t=540 cpu=540000000 lpm=0 tx=218368 rx=49846368 tot=540000000
+540137000 n11 [INFO: BC        ] EN id=11 t=540 cpu=540000000 lpm=0 tx=17760 rx=275373144 tot=540000000
+540240000 n9 [INFO: BC        ] EN id=9 t=540 cpu=540000000 lpm=0 tx=194048 rx=97193368 tot=540000000
+540302000 n10 [INFO: BC        ] EN id=10 t=540 cpu=540000000 lpm=0 tx=89824 rx=276170052 tot=540000000
+540505000 n7 [INFO: BC        ] EN id=7 t=540 cpu=540000000 lpm=0 tx=251936 rx=124580908 tot=540000000
+540508000 n8 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+540541000 n13 [INFO: BC        ] EVT id=13 ev=1 tipo=APERTURA val=1
+540541000 n13 [INFO: BC        ] GEN id=13 seq=1 k=A e=1
+540542000 n13 [INFO: BC        ] TX id=13 seq=1 k=A e=1 'i=13 s=1 k=A e=1 p=1'
+540542000 n13 [INFO: BC        ] EN id=13 t=540 cpu=540001000 lpm=0 tx=85088 rx=86090320 tot=540001000
+540549000 n1 [INFO: BC        ] EN id=1 t=540 cpu=540000000 lpm=0 tx=280672 rx=1704932 tot=540000000
+540642000 n3 [INFO: BC        ] EN id=3 t=540 cpu=540000000 lpm=0 tx=218272 rx=9739656 tot=540000000
+540692000 n14 [INFO: BC        ] EN id=14 t=540 cpu=540000000 lpm=0 tx=15552 rx=330206440 tot=540000000
+540765000 n2 [INFO: BC        ] EN id=2 t=540 cpu=540000000 lpm=0 tx=481760 rx=9816608 tot=540000000
+540815000 n6 [INFO: BC        ] EN id=6 t=540 cpu=540000000 lpm=0 tx=257952 rx=45162740 tot=540000000
+540871888 n14 [WARN: RPL       ] dis_input: not in an instance yet, discard
+540907000 n8 [INFO: BC        ] EN id=8 t=540 cpu=540000000 lpm=0 tx=106432 rx=245552048 tot=540000000
+540971000 n4 [INFO: BC        ] EN id=4 t=540 cpu=540000000 lpm=0 tx=439456 rx=64920956 tot=540000000
+540999000 n12 [INFO: BC        ] EN id=12 t=540 cpu=540000000 lpm=0 tx=55456 rx=311586128 tot=540000000
+547011888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+547185320 n1 [INFO: BC        ] REG i=13 s=1 k=A e=1 p=1 hops=3 mid=36878 n=16
+548645000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+550324936 n13 [INFO: BC        ] RX id=13 seq=1 code=2.04
+558240000 n9 [INFO: BC        ] UNION id=9 t=558
+559343432 n9 [WARN: 6LoWPAN   ] input: empty packet
+562353432 n8 [WARN: 6LoWPAN   ] input: empty packet
+564347000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+564347000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+565363432 n7 [WARN: 6LoWPAN   ] input: empty packet
+565431888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+568393432 n8 [WARN: 6LoWPAN   ] input: empty packet
+572855320 n1 [INFO: BC        ] REG i=13 s=1 k=A e=1 p=1 hops=3 mid=36878 n=17
+577711888 n11 [WARN: RPL       ] dis_input: not in an instance yet, discard
+577711888 n14 [WARN: RPL       ] dis_input: not in an instance yet, discard
+585015960 n8 [WARN: RPL       ] found parent: fe80::209:9:9:9, staying in DAG
+586503432 n7 [WARN: 6LoWPAN   ] input: empty packet
+586523432 n9 [WARN: 6LoWPAN   ] input: empty packet
+591090000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+594023432 n4 [WARN: 6LoWPAN   ] input: empty packet
+596134128 n7 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+598907000 n8 [INFO: BC        ] UNION id=8 t=598
+600065000 n5 [INFO: BC        ] EN id=5 t=600 cpu=600000000 lpm=0 tx=248704 rx=50075260 tot=600000000
+600137000 n11 [INFO: BC        ] EN id=11 t=600 cpu=600000000 lpm=0 tx=21408 rx=275586448 tot=600000000
+600240000 n9 [INFO: BC        ] EN id=9 t=600 cpu=600000000 lpm=0 tx=251040 rx=97406996 tot=600000000
+600302000 n10 [INFO: BC        ] EN id=10 t=600 cpu=600000000 lpm=0 tx=94048 rx=288502540 tot=600000000
+600505000 n7 [INFO: BC        ] EN id=7 t=600 cpu=600000000 lpm=0 tx=272768 rx=124776768 tot=600000000
+600541000 n13 [INFO: BC        ] EN id=13 t=600 cpu=600000000 lpm=0 tx=99840 rx=86307908 tot=600000000
+600549000 n1 [INFO: BC        ] EN id=1 t=600 cpu=600000000 lpm=0 tx=323712 rx=1909992 tot=600000000
+600642000 n3 [INFO: BC        ] EN id=3 t=600 cpu=600000000 lpm=0 tx=256448 rx=9967700 tot=600000000
+600692000 n14 [INFO: BC        ] EN id=14 t=600 cpu=600000000 lpm=0 tx=19200 rx=330414744 tot=600000000
+600765000 n2 [INFO: BC        ] EN id=2 t=600 cpu=600000000 lpm=0 tx=566624 rx=10074052 tot=600000000
+600815000 n6 [INFO: BC        ] EN id=6 t=600 cpu=600000000 lpm=0 tx=269728 rx=45387448 tot=600000000
+600907000 n8 [INFO: BC        ] EN id=8 t=600 cpu=600000000 lpm=0 tx=139616 rx=249384224 tot=600000000
+600971000 n4 [INFO: BC        ] EN id=4 t=600 cpu=600000000 lpm=0 tx=540128 rx=65174124 tot=600000000
+600999000 n12 [INFO: BC        ] EN id=12 t=600 cpu=600000000 lpm=0 tx=55456 rx=371586128 tot=600000000
+602274128 n11 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+602274128 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+602274128 n14 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+602274128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+602642000 n3 [INFO: BC        ] GEN id=3 seq=2 k=H e=0
+602643000 n3 [INFO: BC        ] TX id=3 seq=2 k=H e=0 'i=3 s=2 k=H e=0 t=3.6'
+604623432 n7 [WARN: 6LoWPAN   ] input: empty packet
+606075064 n1 [INFO: BC        ] REG i=3 s=2 k=H e=0 t=3.6 hops=1 mid=24587 n=18
+606094136 n3 [INFO: BC        ] RX id=3 seq=2 code=2.04
+606349000 n12 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+609240000 n9 [INFO: BC        ] GEN id=9 seq=1 k=H e=0
+609241000 n9 [INFO: BC        ] TX id=9 seq=1 k=H e=0 'i=9 s=1 k=H e=0 p=0'
+610765000 n2 [INFO: BC        ] GEN id=2 seq=2 k=H e=0
+610766000 n2 [INFO: BC        ] TX id=2 seq=2 k=H e=0 'i=2 s=2 k=H e=0 t=4.1'
+612115064 n1 [INFO: BC        ] REG i=2 s=2 k=H e=0 t=4.1 hops=1 mid=48011 n=19
+613653432 n4 [WARN: 6LoWPAN   ] input: empty packet
+615144136 n2 [INFO: BC        ] RX id=2 seq=2 code=2.04
+615907000 n8 [INFO: BC        ] GEN id=8 seq=1 k=H e=0
+615908000 n8 [INFO: BC        ] TX id=8 seq=1 k=H e=0 'i=8 s=1 k=H e=0 t=3.4'
+616541000 n13 [INFO: BC        ] GEN id=13 seq=2 k=H e=1
+616542000 n13 [INFO: BC        ] TX id=13 seq=2 k=H e=1 'i=13 s=2 k=H e=1 p=1'
+616645064 n1 [INFO: BC        ] REG i=2 s=2 k=H e=0 t=4.1 hops=1 mid=48011 n=20
+619505000 n7 [INFO: BC        ] GEN id=7 seq=2 k=H e=0
+619665320 n1 [INFO: BC        ] REG i=13 s=2 k=H e=1 p=1 hops=3 mid=36879 n=21
+619723432 n7 [WARN: 6LoWPAN   ] input: empty packet
+619784936 n13 [INFO: BC        ] RX id=13 seq=2 code=2.04
+619971000 n4 [INFO: BC        ] GEN id=4 seq=2 k=H e=0
+619972000 n4 [INFO: BC        ] TX id=4 seq=2 k=H e=0 'i=4 s=2 k=H e=0 t=3.5'
+621815000 n6 [INFO: BC        ] GEN id=6 seq=3 k=H e=2
+621816000 n6 [INFO: BC        ] TX id=6 seq=3 k=H e=2 'i=6 s=3 k=H e=2 p=0'
+624265960 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+624628000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+624628000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+628065000 n5 [INFO: BC        ] GEN id=5 seq=1 k=H e=0
+628066000 n5 [INFO: BC        ] TX id=5 seq=1 k=H e=0 'i=5 s=1 k=H e=0 t=2.3'
+628563000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+628563000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+629904128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+631851000 n11 [WARN: RPL       ] local repair (DAO max rtx)
+631851000 n11 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+632974128 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+634765352 n1 [INFO: BC        ] REG i=5 s=1 k=H e=0 t=2.3 hops=2 mid=32625 n=22
+634804680 n5 [INFO: BC        ] RX id=5 seq=1 code=2.04
+636333432 n7 [WARN: 6LoWPAN   ] input: empty packet
+637785352 n1 [INFO: BC        ] REG i=5 s=1 k=H e=0 t=2.3 hops=2 mid=32625 n=23
+645254128 n7 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+645335352 n1 [INFO: BC        ] REG i=4 s=2 k=H e=0 t=3.5 hops=2 mid=56457 n=24
+648413432 n7 [WARN: 6LoWPAN   ] input: empty packet
+649865288 n1 [INFO: BC        ] REG i=9 s=1 k=H e=0 p=0 hops=3 mid=49299 n=25
+650429000 n11 [WARN: RPL       ] local repair (DAO max rtx)
+650429000 n11 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+651375352 n1 [INFO: BC        ] REG i=4 s=2 k=H e=0 t=3.5 hops=2 mid=56457 n=26
+652264000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+652264000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+654444000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+654444000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+655905288 n1 [INFO: BC        ] REG i=9 s=1 k=H e=0 p=0 hops=3 mid=49299 n=27
+657415352 n1 [INFO: BC        ] REG i=8 s=1 k=H e=0 t=3.4 hops=4 mid=14861 n=28
+660065000 n5 [INFO: BC        ] EN id=5 t=660 cpu=660000000 lpm=0 tx=275232 rx=50302416 tot=660000000
+660137000 n11 [INFO: BC        ] EN id=11 t=660 cpu=660000000 lpm=0 tx=62624 rx=275803524 tot=660000000
+660240000 n9 [INFO: BC        ] EVT id=9 ev=1 tipo=APERTURA val=1
+660240000 n9 [INFO: BC        ] GEN id=9 seq=2 k=A e=1
+660240000 n9 [INFO: BC        ] EN id=9 t=660 cpu=660000000 lpm=0 tx=359520 rx=97647268 tot=660000000
+660302000 n10 [INFO: BC        ] EN id=10 t=660 cpu=660000000 lpm=0 tx=99040 rx=288711912 tot=660000000
+660435288 n1 [INFO: BC        ] REG i=9 s=1 k=H e=0 p=0 hops=3 mid=49299 n=29
+660505000 n7 [INFO: BC        ] EN id=7 t=660 cpu=660000000 lpm=0 tx=327968 rx=124998216 tot=660000000
+660541000 n13 [INFO: BC        ] EVT id=13 ev=2 tipo=CIERRE val=0
+660541000 n13 [INFO: BC        ] GEN id=13 seq=3 k=N e=2
+660542000 n13 [INFO: BC        ] TX id=13 seq=3 k=N e=2 'i=13 s=3 k=N e=2 p=0'
+660542000 n13 [INFO: BC        ] EN id=13 t=660 cpu=660001000 lpm=0 tx=107392 rx=86521808 tot=660001000
+660549000 n1 [INFO: BC        ] EN id=1 t=660 cpu=660000000 lpm=0 tx=362464 rx=2118376 tot=660000000
+660642000 n3 [INFO: BC        ] EN id=3 t=660 cpu=660000000 lpm=0 tx=298976 rx=10199696 tot=660000000
+660692000 n14 [INFO: BC        ] EN id=14 t=660 cpu=660000000 lpm=0 tx=44832 rx=330635452 tot=660000000
+660765000 n2 [INFO: BC        ] EN id=2 t=660 cpu=660000000 lpm=0 tx=651680 rx=10341364 tot=660000000
+660815000 n6 [INFO: BC        ] EN id=6 t=660 cpu=660000000 lpm=0 tx=296512 rx=45623940 tot=660000000
+660907000 n8 [INFO: BC        ] EN id=8 t=660 cpu=660000000 lpm=0 tx=223648 rx=249616328 tot=660000000
+660971000 n4 [INFO: BC        ] EN id=4 t=660 cpu=660000000 lpm=0 tx=670336 rx=65445840 tot=660000000
+660999000 n12 [INFO: BC        ] EN id=12 t=660 cpu=660000000 lpm=0 tx=86368 rx=378840744 tot=660000000
+661945352 n1 [INFO: BC        ] REG i=4 s=2 k=H e=0 t=3.5 hops=2 mid=56457 n=30
+663455352 n1 [INFO: BC        ] REG i=8 s=1 k=H e=0 t=3.4 hops=4 mid=14861 n=31
+663513432 n7 [WARN: 6LoWPAN   ] input: empty packet
+667985320 n1 [INFO: BC        ] REG i=13 s=3 k=N e=2 p=0 hops=3 mid=36880 n=32
+668104936 n13 [INFO: BC        ] RX id=13 seq=3 code=2.04
+668560000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+668560000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+671005320 n1 [INFO: BC        ] REG i=13 s=3 k=N e=2 p=0 hops=3 mid=36880 n=33
+674025352 n1 [INFO: BC        ] REG i=8 s=1 k=H e=0 t=3.4 hops=4 mid=14861 n=34
+675593432 n7 [WARN: 6LoWPAN   ] input: empty packet
+678555288 n1 [INFO: BC        ] REG i=9 s=1 k=H e=0 p=0 hops=3 mid=49299 n=35
+680065352 n1 [INFO: BC        ] REG i=8 s=1 k=H e=0 t=3.4 hops=4 mid=14861 n=36
+687615352 n1 [INFO: BC        ] REG i=4 s=2 k=H e=0 t=3.5 hops=2 mid=56457 n=37
+688234128 n7 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+688234128 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+688234128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+688234128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+690635288 n1 [INFO: BC        ] REG i=9 s=1 k=H e=0 p=0 hops=3 mid=49299 n=38
+696675352 n1 [INFO: BC        ] REG i=8 s=1 k=H e=0 t=3.4 hops=4 mid=14861 n=39
+698185352 n1 [INFO: BC        ] REG i=4 s=2 k=H e=0 t=3.5 hops=2 mid=56457 n=40
+701205288 n1 [INFO: BC        ] REG i=6 s=3 k=H e=2 p=0 hops=2 mid=54093 n=41
+707977000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+707977000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+708445000 n9 [WARN: coap      ] Server not responding giving up...
+708445000 n9 [INFO: BC        ] TIMEOUT id=9 seq=1
+708755288 n1 [INFO: BC        ] REG i=6 s=3 k=H e=2 p=0 hops=2 mid=54093 n=42
+709241000 n9 [INFO: BC        ] TX id=9 seq=2 k=A e=1 'i=9 s=2 k=A e=1 p=1'
+709724128 n7 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+711321000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+711321000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+711533000 n10 [WARN: RPL       ] rpl_icmp6_dao_output: no preferred parent, skip sending DAO
+711596000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+711596000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+711775288 n1 [INFO: BC        ] REG i=6 s=3 k=H e=2 p=0 hops=2 mid=54093 n=43
+714864000 n8 [WARN: coap      ] Server not responding giving up...
+714864000 n8 [INFO: BC        ] TIMEOUT id=8 seq=1
+715818000 n11 [WARN: RPL       ] local repair (DAO max rtx)
+715818000 n11 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+717815288 n1 [INFO: BC        ] REG i=6 s=3 k=H e=2 p=0 hops=2 mid=54093 n=44
+720065000 n5 [INFO: BC        ] EN id=5 t=720 cpu=720000000 lpm=0 tx=299200 rx=50531548 tot=720000000
+720137000 n11 [INFO: BC        ] EN id=11 t=720 cpu=720000000 lpm=0 tx=86016 rx=276003460 tot=720000000
+720240000 n9 [INFO: BC        ] EVT id=9 ev=2 tipo=CIERRE val=0
+720240000 n9 [INFO: BC        ] GEN id=9 seq=3 k=N e=2
+720240000 n9 [INFO: BC        ] EN id=9 t=720 cpu=720000000 lpm=0 tx=407296 rx=97873836 tot=720000000
+720302000 n10 [INFO: BC        ] EN id=10 t=720 cpu=720000000 lpm=0 tx=102688 rx=288923752 tot=720000000
+720505000 n7 [INFO: BC        ] EN id=7 t=720 cpu=720000000 lpm=0 tx=351008 rx=125206268 tot=720000000
+720541000 n13 [INFO: BC        ] EN id=13 t=720 cpu=720000000 lpm=0 tx=118016 rx=86746900 tot=720000000
+720549000 n1 [INFO: BC        ] EN id=1 t=720 cpu=720000000 lpm=0 tx=392640 rx=2327628 tot=720000000
+720642000 n3 [INFO: BC        ] EN id=3 t=720 cpu=720000000 lpm=0 tx=328992 rx=10423320 tot=720000000
+720692000 n14 [INFO: BC        ] EN id=14 t=720 cpu=720000000 lpm=0 tx=60256 rx=330825652 tot=720000000
+720765000 n2 [INFO: BC        ] EN id=2 t=720 cpu=720000000 lpm=0 tx=745664 rx=10602464 tot=720000000
+720815000 n6 [INFO: BC        ] EN id=6 t=720 cpu=720000000 lpm=0 tx=346880 rx=45863188 tot=720000000
+720907000 n8 [INFO: BC        ] EN id=8 t=720 cpu=720000000 lpm=0 tx=266112 rx=249835604 tot=720000000
+720971000 n4 [INFO: BC        ] EN id=4 t=720 cpu=720000000 lpm=0 tx=777664 rx=65700744 tot=720000000
+720999000 n12 [INFO: BC        ] EN id=12 t=720 cpu=720000000 lpm=0 tx=103936 rx=379035772 tot=720000000
+728144128 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+728144128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+728144128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+728385288 n1 [INFO: BC        ] REG i=9 s=2 k=A e=1 p=1 hops=3 mid=49300 n=45
+730765000 n2 [INFO: BC        ] EVT id=2 ev=1 tipo=TEMP_ALTA val=61
+730765000 n2 [INFO: BC        ] GEN id=2 seq=3 k=A e=1
+730766000 n2 [INFO: BC        ] TX id=2 seq=3 k=A e=1 'i=2 s=3 k=A e=1 t=6.1'
+731405288 n1 [INFO: BC        ] REG i=9 s=2 k=A e=1 p=1 hops=3 mid=49300 n=46
+731839000 n6 [WARN: coap      ] Server not responding giving up...
+731839000 n6 [INFO: BC        ] TIMEOUT id=6 seq=3
+732915064 n1 [INFO: BC        ] REG i=2 s=3 k=A e=1 t=6.1 hops=1 mid=48012 n=47
+735642000 n3 [INFO: BC        ] EVT id=3 ev=1 tipo=TEMP_ALTA val=62
+735642000 n3 [INFO: BC        ] GEN id=3 seq=3 k=A e=1
+735643000 n3 [INFO: BC        ] TX id=3 seq=3 k=A e=1 'i=3 s=3 k=A e=1 t=6.2'
+736025000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+736025000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+744995064 n1 [INFO: BC        ] REG i=3 s=3 k=A e=1 t=6.2 hops=1 mid=24588 n=48
+745014136 n3 [INFO: BC        ] RX id=3 seq=3 code=2.04
+746505064 n1 [INFO: BC        ] REG i=3 s=3 k=A e=1 t=6.2 hops=1 mid=24588 n=49
+747066000 n11 [WARN: RPL       ] local repair (DAO max rtx)
+747066000 n11 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+748412000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+748412000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+750964020 n12 [WARN: RPL       ] local repair (DAO max rtx)
+750964020 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+751035288 n1 [INFO: BC        ] REG i=9 s=2 k=A e=1 p=1 hops=3 mid=49300 n=50
+754055064 n1 [INFO: BC        ] REG i=2 s=3 k=A e=1 t=6.1 hops=1 mid=48012 n=51
+755771888 n10 [WARN: RPL       ] dis_input: not in an instance yet, discard
+758484000 n4 [WARN: coap      ] Server not responding giving up...
+758484000 n4 [INFO: BC        ] TIMEOUT id=4 seq=2
+758585288 n1 [INFO: BC        ] REG i=9 s=2 k=A e=1 p=1 hops=3 mid=49300 n=52
+758844128 n7 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+758844128 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+758844128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+758844128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+761605064 n1 [INFO: BC        ] REG i=2 s=3 k=A e=1 t=6.1 hops=1 mid=48012 n=53
+766135064 n1 [INFO: BC        ] REG i=2 s=3 k=A e=1 t=6.1 hops=1 mid=48012 n=54
+773685288 n1 [INFO: BC        ] REG i=9 s=2 k=A e=1 p=1 hops=3 mid=49300 n=55
+776640000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+776640000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+779257000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+779257000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+780065000 n5 [INFO: BC        ] EN id=5 t=780 cpu=780000000 lpm=0 tx=310080 rx=50756192 tot=780000000
+780137000 n11 [INFO: BC        ] EN id=11 t=780 cpu=780000000 lpm=0 tx=100672 rx=276208312 tot=780000000
+780240000 n9 [INFO: BC        ] EN id=9 t=780 cpu=780000000 lpm=0 tx=479136 rx=98126200 tot=780000000
+780302000 n10 [INFO: BC        ] EN id=10 t=780 cpu=780000000 lpm=0 tx=103456 rx=289136280 tot=780000000
+780505000 n7 [INFO: BC        ] EN id=7 t=780 cpu=780000000 lpm=0 tx=379296 rx=125422196 tot=780000000
+780541000 n13 [INFO: BC        ] EN id=13 t=780 cpu=780000000 lpm=0 tx=126624 rx=86962780 tot=780000000
+780549000 n1 [INFO: BC        ] EN id=1 t=780 cpu=780000000 lpm=0 tx=444192 rx=2544044 tot=780000000
+780642000 n3 [INFO: BC        ] EN id=3 t=780 cpu=780000000 lpm=0 tx=348928 rx=10653156 tot=780000000
+780692000 n14 [INFO: BC        ] EN id=14 t=780 cpu=780000000 lpm=0 tx=95648 rx=331042348 tot=780000000
+780765000 n2 [INFO: BC        ] EN id=2 t=780 cpu=780000000 lpm=0 tx=856704 rx=10872592 tot=780000000
+780815000 n6 [INFO: BC        ] EN id=6 t=780 cpu=780000000 lpm=0 tx=355456 rx=46081732 tot=780000000
+780907000 n8 [INFO: BC        ] EN id=8 t=780 cpu=780000000 lpm=0 tx=325120 rx=250074496 tot=780000000
+780971000 n4 [INFO: BC        ] EN id=4 t=780 cpu=780000000 lpm=0 tx=880928 rx=65959712 tot=780000000
+780999000 n12 [INFO: BC        ] EN id=12 t=780 cpu=780000000 lpm=0 tx=134624 rx=379251088 tot=780000000
+781939000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+781939000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+783627000 n11 [WARN: RPL       ] local repair (DAO max rtx)
+783627000 n11 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+794825064 n1 [INFO: BC        ] REG i=2 s=3 k=A e=1 t=6.1 hops=1 mid=48012 n=56
+804894128 n7 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+804894128 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+804894128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+804894128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+809313000 n9 [WARN: coap      ] Server not responding giving up...
+809313000 n9 [INFO: BC        ] TIMEOUT id=9 seq=2
+810241000 n9 [INFO: BC        ] TX id=9 seq=3 k=N e=2 'i=9 s=3 k=N e=2 p=0'
+824611000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+824611000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+825047000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+825047000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+827544000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+827544000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+833089000 n11 [WARN: RPL       ] local repair (DAO max rtx)
+833089000 n11 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+838624136 n2 [INFO: BC        ] RX id=2 seq=3 code=2.04
+840065000 n5 [INFO: BC        ] EN id=5 t=840 cpu=840000000 lpm=0 tx=317568 rx=50971628 tot=840000000
+840137000 n11 [INFO: BC        ] EN id=11 t=840 cpu=840000000 lpm=0 tx=125312 rx=276415352 tot=840000000
+840240000 n9 [INFO: BC        ] EN id=9 t=840 cpu=840000000 lpm=0 tx=567808 rx=98387816 tot=840000000
+840302000 n10 [INFO: BC        ] EN id=10 t=840 cpu=840000000 lpm=0 tx=104992 rx=289351236 tot=840000000
+840505000 n7 [INFO: BC        ] EN id=7 t=840 cpu=840000000 lpm=0 tx=395776 rx=125611304 tot=840000000
+840541000 n13 [INFO: BC        ] EN id=13 t=840 cpu=840000000 lpm=0 tx=131104 rx=87182372 tot=840000000
+840549000 n1 [INFO: BC        ] EN id=1 t=840 cpu=840000000 lpm=0 tx=525696 rx=2749108 tot=840000000
+840642000 n3 [INFO: BC        ] EN id=3 t=840 cpu=840000000 lpm=0 tx=356608 rx=10873624 tot=840000000
+840692000 n14 [INFO: BC        ] EN id=14 t=840 cpu=840000000 lpm=0 tx=110272 rx=331234924 tot=840000000
+840765000 n2 [INFO: BC        ] EN id=2 t=840 cpu=840000000 lpm=0 tx=985632 rx=11132884 tot=840000000
+840815000 n6 [INFO: BC        ] EN id=6 t=840 cpu=840000000 lpm=0 tx=362656 rx=46299440 tot=840000000
+840907000 n8 [INFO: BC        ] EN id=8 t=840 cpu=840000000 lpm=0 tx=392672 rx=250308784 tot=840000000
+840971000 n4 [INFO: BC        ] EN id=4 t=840 cpu=840000000 lpm=0 tx=971808 rx=66211764 tot=840000000
+840999000 n12 [INFO: BC        ] EN id=12 t=840 cpu=840000000 lpm=0 tx=143232 rx=379444808 tot=840000000
+860154128 n7 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+860154128 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+860154128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+860154128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+874913432 n7 [WARN: 6LoWPAN   ] input: empty packet
+882406000 n11 [WARN: RPL       ] local repair (DAO max rtx)
+882406000 n11 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+883565000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+883565000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+884604000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+884604000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+887781888 n10 [WARN: RPL       ] dis_input: not in an instance yet, discard
+889551000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+889551000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+900065000 n5 [INFO: BC        ] EN id=5 t=900 cpu=900000000 lpm=0 tx=326880 rx=51200816 tot=900000000
+900137000 n11 [INFO: BC        ] EN id=11 t=900 cpu=900000000 lpm=0 tx=138368 rx=276606336 tot=900000000
+900240000 n9 [INFO: BC        ] EN id=9 t=900 cpu=900000000 lpm=0 tx=664544 rx=98650640 tot=900000000
+900302000 n10 [INFO: BC        ] EN id=10 t=900 cpu=900000000 lpm=0 tx=107200 rx=289564804 tot=900000000
+900505000 n7 [INFO: BC        ] EN id=7 t=900 cpu=900000000 lpm=0 tx=412768 rx=125807312 tot=900000000
+900541000 n13 [INFO: BC        ] EN id=13 t=900 cpu=900000000 lpm=0 tx=135584 rx=87402096 tot=900000000
+900549000 n1 [INFO: BC        ] EN id=1 t=900 cpu=900000000 lpm=0 tx=573504 rx=2941352 tot=900000000
+900642000 n3 [INFO: BC        ] EN id=3 t=900 cpu=900000000 lpm=0 tx=364096 rx=11092700 tot=900000000
+900692000 n14 [INFO: BC        ] EN id=14 t=900 cpu=900000000 lpm=0 tx=131296 rx=331434008 tot=900000000
+900765000 n2 [INFO: BC        ] EN id=2 t=900 cpu=900000000 lpm=0 tx=1078208 rx=11381536 tot=900000000
+900815000 n6 [INFO: BC        ] EN id=6 t=900 cpu=900000000 lpm=0 tx=370336 rx=46522512 tot=900000000
+900907000 n8 [INFO: BC        ] EN id=8 t=900 cpu=900000000 lpm=0 tx=478240 rx=250559104 tot=900000000
+900971000 n4 [INFO: BC        ] EN id=4 t=900 cpu=900000000 lpm=0 tx=1055072 rx=66474344 tot=900000000
+900999000 n12 [INFO: BC        ] EVT id=12 ev=1 tipo=APERTURA val=1
+900999000 n12 [INFO: BC        ] GEN id=12 seq=1 k=A e=1
+900999000 n12 [INFO: BC        ] EN id=12 t=900 cpu=900000000 lpm=0 tx=149472 rx=379642360 tot=900000000
+902642000 n3 [INFO: BC        ] GEN id=3 seq=4 k=H e=1
+902643000 n3 [INFO: BC        ] TX id=3 seq=4 k=H e=1 'i=3 s=4 k=H e=1 t=8.7'
+903134128 n7 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+903134128 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+903134128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+903134128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+903545064 n1 [INFO: BC        ] REG i=3 s=4 k=H e=1 t=8.7 hops=1 mid=24589 n=57
+903564136 n3 [INFO: BC        ] RX id=3 seq=4 code=2.04
+907718000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+907718000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+908155960 n9 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+909240000 n9 [INFO: BC        ] GEN id=9 seq=4 k=H e=2
+910765000 n2 [INFO: BC        ] GEN id=2 seq=4 k=H e=1
+910766000 n2 [INFO: BC        ] TX id=2 seq=4 k=H e=1 'i=2 s=4 k=H e=1 t=8.6'
+911095064 n1 [INFO: BC        ] REG i=2 s=4 k=H e=1 t=8.6 hops=1 mid=48013 n=58
+911104136 n2 [INFO: BC        ] RX id=2 seq=4 code=2.04
+912645960 n8 [WARN: RPL       ] significant rank update 1206->690
+915907000 n8 [INFO: BC        ] GEN id=8 seq=2 k=H e=0
+915908000 n8 [INFO: BC        ] TX id=8 seq=2 k=H e=0 'i=8 s=2 k=H e=0 t=3.3'
+916541000 n13 [INFO: BC        ] GEN id=13 seq=4 k=H e=2
+916542000 n13 [INFO: BC        ] TX id=13 seq=4 k=H e=2 'i=13 s=4 k=H e=2 p=0'
+919505000 n7 [INFO: BC        ] GEN id=7 seq=3 k=H e=0
+919971000 n4 [INFO: BC        ] GEN id=4 seq=3 k=H e=0
+919972000 n4 [INFO: BC        ] TX id=4 seq=3 k=H e=0 'i=4 s=3 k=H e=0 t=3.4'
+921665352 n1 [INFO: BC        ] REG i=4 s=3 k=H e=0 t=3.4 hops=2 mid=56458 n=59
+921694680 n4 [INFO: BC        ] RX id=4 seq=3 code=2.04
+921815000 n6 [INFO: BC        ] GEN id=6 seq=4 k=H e=2
+921816000 n6 [INFO: BC        ] TX id=6 seq=4 k=H e=2 'i=6 s=4 k=H e=2 p=0'
+925741000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+925741000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+927505000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+927505000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+928065000 n5 [INFO: BC        ] GEN id=5 seq=2 k=H e=0
+928066000 n5 [INFO: BC        ] TX id=5 seq=2 k=H e=0 'i=5 s=2 k=H e=0 t=1.9'
+929614020 n9 [WARN: RPL       ] local repair (DAO max rtx)
+929614020 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+930792000 n11 [WARN: RPL       ] local repair (DAO max rtx)
+930792000 n11 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+933672000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+933672000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+938275288 n1 [INFO: BC        ] REG i=6 s=4 k=H e=2 p=0 hops=2 mid=54094 n=60
+938324680 n6 [INFO: BC        ] RX id=6 seq=4 code=2.04
+939785288 n1 [INFO: BC        ] REG i=6 s=4 k=H e=2 p=0 hops=2 mid=54094 n=61
+940941000 n9 [WARN: coap      ] Server not responding giving up...
+940941000 n9 [INFO: BC        ] TIMEOUT id=9 seq=3
+941295288 n1 [INFO: BC        ] REG i=6 s=4 k=H e=2 p=0 hops=2 mid=54094 n=62
+942805320 n1 [INFO: BC        ] REG i=13 s=4 k=H e=2 p=0 hops=3 mid=36881 n=63
+944315320 n1 [INFO: BC        ] REG i=13 s=4 k=H e=2 p=0 hops=3 mid=36881 n=64
+945825352 n1 [INFO: BC        ] REG i=5 s=2 k=H e=0 t=1.9 hops=2 mid=32626 n=65
+947335352 n1 [INFO: BC        ] REG i=5 s=2 k=H e=0 t=1.9 hops=2 mid=32626 n=66
+948845320 n1 [INFO: BC        ] REG i=13 s=4 k=H e=2 p=0 hops=3 mid=36881 n=67
+950355352 n1 [INFO: BC        ] REG i=8 s=2 k=H e=0 t=3.3 hops=3 mid=14862 n=68
+951903432 n5 [WARN: 6LoWPAN   ] input: empty packet
+952251888 n10 [WARN: RPL       ] dis_input: not in an instance yet, discard
+953375352 n1 [INFO: BC        ] REG i=5 s=2 k=H e=0 t=1.9 hops=2 mid=32626 n=69
+954885352 n1 [INFO: BC        ] REG i=8 s=2 k=H e=0 t=3.3 hops=3 mid=14862 n=70
+957955960 n9 [WARN: RPL       ] found parent: fe80::206:6:6:6, staying in DAG
+958391888 n10 [WARN: RPL       ] dis_input: not in an instance yet, discard
+959415352 n1 [INFO: BC        ] REG i=8 s=2 k=H e=0 t=3.3 hops=3 mid=14862 n=71
+960065000 n5 [INFO: BC        ] EN id=5 t=960 cpu=960000000 lpm=0 tx=407744 rx=51454976 tot=960000000
+960137000 n11 [INFO: BC        ] EN id=11 t=960 cpu=960000000 lpm=0 tx=164672 rx=276807024 tot=960000000
+960240000 n9 [INFO: BC        ] EN id=9 t=960 cpu=960000000 lpm=0 tx=723520 rx=98872368 tot=960000000
+960302000 n10 [INFO: BC        ] EN id=10 t=960 cpu=960000000 lpm=0 tx=108736 rx=289773848 tot=960000000
+960505000 n7 [INFO: BC        ] EN id=7 t=960 cpu=960000000 lpm=0 tx=427424 rx=126006768 tot=960000000
+960541000 n13 [INFO: BC        ] EN id=13 t=960 cpu=960000000 lpm=0 tx=166944 rx=87621776 tot=960000000
+960549000 n1 [INFO: BC        ] EN id=1 t=960 cpu=960000000 lpm=0 tx=606976 rx=3140352 tot=960000000
+960642000 n3 [INFO: BC        ] EN id=3 t=960 cpu=960000000 lpm=0 tx=440704 rx=11347244 tot=960000000
+960692000 n14 [INFO: BC        ] EN id=14 t=960 cpu=960000000 lpm=0 tx=143904 rx=331629504 tot=960000000
+960765000 n2 [INFO: BC        ] EN id=2 t=960 cpu=960000000 lpm=0 tx=1132384 rx=11616956 tot=960000000
+960815000 n6 [INFO: BC        ] EN id=6 t=960 cpu=960000000 lpm=0 tx=389696 rx=46739224 tot=960000000
+960907000 n8 [INFO: BC        ] EN id=8 t=960 cpu=960000000 lpm=0 tx=594496 rx=250797464 tot=960000000
+960971000 n4 [INFO: BC        ] EN id=4 t=960 cpu=960000000 lpm=0 tx=1084224 rx=66698120 tot=960000000
+960999000 n12 [INFO: BC        ] EVT id=12 ev=2 tipo=CIERRE val=0
+960999000 n12 [INFO: BC        ] GEN id=12 seq=2 k=N e=2
+960999000 n12 [INFO: BC        ] EN id=12 t=960 cpu=960000000 lpm=0 tx=163360 rx=379833684 tot=960000000
+963945352 n1 [INFO: BC        ] REG i=5 s=2 k=H e=0 t=1.9 hops=2 mid=32626 n=72
+964531888 n10 [WARN: RPL       ] dis_input: not in an instance yet, discard
+970104936 n13 [INFO: BC        ] RX id=13 seq=4 code=2.04
+973005352 n1 [INFO: BC        ] REG i=8 s=2 k=H e=0 t=3.3 hops=3 mid=14862 n=73
+973044680 n5 [INFO: BC        ] RX id=5 seq=2 code=2.04
+976025320 n1 [INFO: BC        ] REG i=13 s=4 k=H e=2 p=0 hops=3 mid=36881 n=74
+977535352 n1 [INFO: BC        ] REG i=8 s=2 k=H e=0 t=3.3 hops=3 mid=14862 n=75
+977604936 n8 [INFO: BC        ] RX id=8 seq=2 code=2.04
+984792000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+984792000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+989094128 n7 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+989094128 n9 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+989094128 n11 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+989094128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+989094128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+990137000 n11 [INFO: BC        ] UNION id=11 t=990
+990241000 n9 [INFO: BC        ] TX id=9 seq=4 k=H e=2 'i=9 s=4 k=H e=2 p=0'
+1001695288 n1 [INFO: BC        ] REG i=9 s=4 k=H e=2 p=0 hops=4 mid=49302 n=76
+1001774936 n9 [INFO: BC        ] RX id=9 seq=4 code=2.04
+1004444128 n10 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+1010069000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+1010069000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1011633000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+1011633000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1013875960 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1015692000 n14 [INFO: BC        ] UNION id=14 t=1015
+1016724128 n7 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1016724128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1020065000 n5 [INFO: BC        ] EN id=5 t=1020 cpu=1020000000 lpm=0 tx=502304 rx=51714532 tot=1020000000
+1020137000 n11 [INFO: BC        ] EN id=11 t=1020 cpu=1020000000 lpm=0 tx=182496 rx=277005344 tot=1020000000
+1020240000 n9 [INFO: BC        ] EN id=9 t=1020 cpu=1020000000 lpm=0 tx=762752 rx=99091752 tot=1020000000
+1020302000 n10 [INFO: BC        ] EN id=10 t=1020 cpu=1020000000 lpm=0 tx=125984 rx=289995828 tot=1020000000
+1020505000 n7 [INFO: BC        ] EN id=7 t=1020 cpu=1020000000 lpm=0 tx=444992 rx=126211072 tot=1020000000
+1020541000 n13 [INFO: BC        ] EN id=13 t=1020 cpu=1020000000 lpm=0 tx=173600 rx=87845604 tot=1020000000
+1020549000 n1 [INFO: BC        ] EN id=1 t=1020 cpu=1020000000 lpm=0 tx=671424 rx=3358940 tot=1020000000
+1020642000 n3 [INFO: BC        ] EN id=3 t=1020 cpu=1020000000 lpm=0 tx=559072 rx=11604356 tot=1020000000
+1020692000 n14 [INFO: BC        ] EN id=14 t=1020 cpu=1020000000 lpm=0 tx=174048 rx=331833804 tot=1020000000
+1020765000 n2 [INFO: BC        ] EN id=2 t=1020 cpu=1020000000 lpm=0 tx=1179424 rx=11856908 tot=1020000000
+1020815000 n6 [INFO: BC        ] EN id=6 t=1020 cpu=1020000000 lpm=0 tx=426240 rx=46975788 tot=1020000000
+1020907000 n8 [INFO: BC        ] EN id=8 t=1020 cpu=1020000000 lpm=0 tx=659264 rx=251031188 tot=1020000000
+1020971000 n4 [INFO: BC        ] EN id=4 t=1020 cpu=1020000000 lpm=0 tx=1106176 rx=66911672 tot=1020000000
+1020999000 n12 [INFO: BC        ] EN id=12 t=1020 cpu=1020000000 lpm=0 tx=182336 rx=380039096 tot=1020000000
+1036217000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+1036217000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1041043020 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1041043020 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1045128000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+1045128000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1056634128 n7 [WARN: RPL       ] found parent: fe80::204:4:4:4, staying in DAG
+1059143432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1062095288 n1 [INFO: BC        ] REG i=9 s=4 k=H e=2 p=0 hops=4 mid=49302 n=77
+1063673432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1065183432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1068506000 n7 [INFO: BC        ] TX id=7 seq=2 k=H e=0 'i=7 s=2 k=H e=0 t=2.1'
+1075054128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1077263432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1080065000 n5 [INFO: BC        ] EN id=5 t=1080 cpu=1080000000 lpm=0 tx=569440 rx=51961640 tot=1080000000
+1080137000 n11 [INFO: BC        ] EN id=11 t=1080 cpu=1080000000 lpm=0 tx=247168 rx=277231036 tot=1080000000
+1080240000 n9 [INFO: BC        ] EN id=9 t=1080 cpu=1080000000 lpm=0 tx=782752 rx=99308472 tot=1080000000
+1080303020 n10 [INFO: BC        ] EN id=10 t=1080 cpu=1080001020 lpm=0 tx=143584 rx=290192796 tot=1080001020
+1080505000 n7 [INFO: BC        ] EN id=7 t=1080 cpu=1080000000 lpm=0 tx=486912 rx=126431836 tot=1080000000
+1080541000 n13 [INFO: BC        ] EN id=13 t=1080 cpu=1080000000 lpm=0 tx=179744 rx=88068004 tot=1080000000
+1080549000 n1 [INFO: BC        ] EN id=1 t=1080 cpu=1080000000 lpm=0 tx=708192 rx=3555136 tot=1080000000
+1080642000 n3 [INFO: BC        ] EN id=3 t=1080 cpu=1080000000 lpm=0 tx=597568 rx=11842360 tot=1080000000
+1080692000 n14 [INFO: BC        ] EN id=14 t=1080 cpu=1080000000 lpm=0 tx=203232 rx=332049076 tot=1080000000
+1080765000 n2 [INFO: BC        ] EN id=2 t=1080 cpu=1080000000 lpm=0 tx=1203488 rx=12083300 tot=1080000000
+1080815000 n6 [INFO: BC        ] EN id=6 t=1080 cpu=1080000000 lpm=0 tx=436640 rx=47198384 tot=1080000000
+1080907000 n8 [INFO: BC        ] EN id=8 t=1080 cpu=1080000000 lpm=0 tx=701568 rx=251269108 tot=1080000000
+1080971000 n4 [INFO: BC        ] EN id=4 t=1080 cpu=1080000000 lpm=0 tx=1140032 rx=67138120 tot=1080000000
+1080999000 n12 [INFO: BC        ] EN id=12 t=1080 cpu=1080000000 lpm=0 tx=190592 rx=380226028 tot=1080000000
+1083235352 n1 [INFO: BC        ] REG i=7 s=2 k=H e=0 t=2.1 hops=3 mid=51377 n=78
+1087334128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1089275352 n1 [INFO: BC        ] REG i=7 s=2 k=H e=0 t=2.1 hops=3 mid=51377 n=79
+1090642000 n3 [INFO: BC        ] EVT id=3 ev=2 tipo=TEMP_OK val=54
+1090642000 n3 [INFO: BC        ] GEN id=3 seq=5 k=N e=2
+1090643000 n3 [INFO: BC        ] TX id=3 seq=5 k=N e=2 'i=3 s=5 k=N e=2 t=5.4'
+1090765000 n2 [INFO: BC        ] EVT id=2 ev=2 tipo=TEMP_OK val=54
+1090765000 n2 [INFO: BC        ] GEN id=2 seq=5 k=N e=2
+1090766000 n2 [INFO: BC        ] TX id=2 seq=5 k=N e=2 'i=2 s=5 k=N e=2 t=5.4'
+1092295352 n1 [INFO: BC        ] REG i=7 s=2 k=H e=0 t=2.1 hops=3 mid=51377 n=80
+1093805064 n1 [INFO: BC        ] REG i=2 s=5 k=N e=2 t=5.4 hops=1 mid=48014 n=81
+1095315064 n1 [INFO: BC        ] REG i=2 s=5 k=N e=2 t=5.4 hops=1 mid=48014 n=82
+1097191000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1097191000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1099845064 n1 [INFO: BC        ] REG i=3 s=5 k=N e=2 t=5.4 hops=1 mid=24590 n=83
+1099854136 n2 [INFO: BC        ] RX id=2 seq=5 code=2.04
+1099904936 n7 [INFO: BC        ] RX id=7 seq=2 code=2.04
+1100506000 n7 [INFO: BC        ] TX id=7 seq=3 k=H e=0 'i=7 s=3 k=H e=0 t=2.4'
+1102865064 n1 [INFO: BC        ] REG i=3 s=5 k=N e=2 t=5.4 hops=1 mid=24590 n=84
+1102884136 n3 [INFO: BC        ] RX id=3 seq=5 code=2.04
+1108905352 n1 [INFO: BC        ] REG i=7 s=2 k=H e=0 t=2.1 hops=3 mid=51377 n=85
+1110716000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+1110716000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1111925352 n1 [INFO: BC        ] REG i=7 s=3 k=H e=0 t=2.4 hops=3 mid=51378 n=86
+1114945352 n1 [INFO: BC        ] REG i=7 s=3 k=H e=0 t=2.4 hops=3 mid=51378 n=87
+1114964128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1120985352 n1 [INFO: BC        ] REG i=7 s=3 k=H e=0 t=2.4 hops=3 mid=51378 n=88
+1128563432 n4 [WARN: 6LoWPAN   ] input: empty packet
+1133165960 n12 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1134575352 n1 [INFO: BC        ] REG i=7 s=3 k=H e=0 t=2.4 hops=3 mid=51378 n=89
+1135385000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1135385000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1136144936 n7 [INFO: BC        ] RX id=7 seq=3 code=2.04
+1140065000 n5 [INFO: BC        ] EN id=5 t=1140 cpu=1140000000 lpm=0 tx=628192 rx=52224336 tot=1140000000
+1140137000 n11 [INFO: BC        ] EN id=11 t=1140 cpu=1140000000 lpm=0 tx=325472 rx=277470280 tot=1140000000
+1140240000 n9 [INFO: BC        ] EN id=9 t=1140 cpu=1140000000 lpm=0 tx=807712 rx=99519704 tot=1140000000
+1140302000 n10 [INFO: BC        ] EN id=10 t=1140 cpu=1140000000 lpm=0 tx=180608 rx=290409112 tot=1140000000
+1140505000 n7 [INFO: BC        ] EN id=7 t=1140 cpu=1140000000 lpm=0 tx=540288 rx=126645684 tot=1140000000
+1140541000 n13 [INFO: BC        ] EN id=13 t=1140 cpu=1140000000 lpm=0 tx=184224 rx=88283104 tot=1140000000
+1140549000 n1 [INFO: BC        ] EN id=1 t=1140 cpu=1140000000 lpm=0 tx=766400 rx=3767448 tot=1140000000
+1140642000 n3 [INFO: BC        ] EN id=3 t=1140 cpu=1140000000 lpm=0 tx=683392 rx=12092504 tot=1140000000
+1140692000 n14 [INFO: BC        ] EVT id=14 ev=1 tipo=APERTURA val=1
+1140692000 n14 [INFO: BC        ] GEN id=14 seq=1 k=A e=1
+1140693000 n14 [INFO: BC        ] TX id=14 seq=1 k=A e=1 'i=14 s=1 k=A e=1 p=1'
+1140693000 n14 [INFO: BC        ] EN id=14 t=1140 cpu=1140001000 lpm=0 tx=241248 rx=332280260 tot=1140001000
+1140765000 n2 [INFO: BC        ] EN id=2 t=1140 cpu=1140000000 lpm=0 tx=1281120 rx=12332632 tot=1140000000
+1140815000 n6 [INFO: BC        ] EN id=6 t=1140 cpu=1140000000 lpm=0 tx=457664 rx=47426372 tot=1140000000
+1140907000 n8 [INFO: BC        ] EN id=8 t=1140 cpu=1140000000 lpm=0 tx=812448 rx=251523944 tot=1140000000
+1140971000 n4 [INFO: BC        ] EN id=4 t=1140 cpu=1140000000 lpm=0 tx=1206368 rx=67382292 tot=1140000000
+1140999000 n12 [INFO: BC        ] EN id=12 t=1140 cpu=1140000000 lpm=0 tx=235456 rx=380444964 tot=1140000000
+1154926000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+1154926000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1160245320 n1 [INFO: BC        ] REG i=14 s=1 k=A e=1 p=1 hops=4 mid=34493 n=90
+1163265320 n1 [INFO: BC        ] REG i=14 s=1 k=A e=1 p=1 hops=4 mid=34493 n=91
+1165907000 n8 [INFO: BC        ] EVT id=8 ev=1 tipo=TEMP_ALTA val=62
+1165907000 n8 [INFO: BC        ] GEN id=8 seq=3 k=A e=1
+1165908000 n8 [INFO: BC        ] TX id=8 seq=3 k=A e=1 'i=8 s=3 k=A e=1 t=6.2'
+1167795320 n1 [INFO: BC        ] REG i=14 s=1 k=A e=1 p=1 hops=4 mid=34493 n=92
+1172325320 n1 [INFO: BC        ] REG i=14 s=1 k=A e=1 p=1 hops=4 mid=34493 n=93
+1173835352 n1 [INFO: BC        ] REG i=8 s=3 k=A e=1 t=6.2 hops=3 mid=14863 n=94
+1176855352 n1 [INFO: BC        ] REG i=8 s=3 k=A e=1 t=6.2 hops=3 mid=14863 n=95
+1181385352 n1 [INFO: BC        ] REG i=8 s=3 k=A e=1 t=6.2 hops=3 mid=14863 n=96
+1191714128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1191714128 n12 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1200065000 n5 [INFO: BC        ] EN id=5 t=1200 cpu=1200000000 lpm=0 tx=743456 rx=52502352 tot=1200000000
+1200137000 n11 [INFO: BC        ] EN id=11 t=1200 cpu=1200000000 lpm=0 tx=369152 rx=277678896 tot=1200000000
+1200240000 n9 [INFO: BC        ] EN id=9 t=1200 cpu=1200000000 lpm=0 tx=821408 rx=99737692 tot=1200000000
+1200302000 n10 [INFO: BC        ] EN id=10 t=1200 cpu=1200000000 lpm=0 tx=189632 rx=290586136 tot=1200000000
+1200505000 n7 [INFO: BC        ] EN id=7 t=1200 cpu=1200000000 lpm=0 tx=563136 rx=126848288 tot=1200000000
+1200541000 n13 [INFO: BC        ] EN id=13 t=1200 cpu=1200000000 lpm=0 tx=188704 rx=88501984 tot=1200000000
+1200549000 n1 [INFO: BC        ] EN id=1 t=1200 cpu=1200000000 lpm=0 tx=823712 rx=3977172 tot=1200000000
+1200642000 n3 [INFO: BC        ] EN id=3 t=1200 cpu=1200000000 lpm=0 tx=791840 rx=12358788 tot=1200000000
+1200692000 n14 [INFO: BC        ] EN id=14 t=1200 cpu=1200000000 lpm=0 tx=268160 rx=332507140 tot=1200000000
+1200765000 n2 [INFO: BC        ] EN id=2 t=1200 cpu=1200000000 lpm=0 tx=1286144 rx=12550920 tot=1200000000
+1200815000 n6 [INFO: BC        ] EN id=6 t=1200 cpu=1200000000 lpm=0 tx=463264 rx=47642180 tot=1200000000
+1200907000 n8 [INFO: BC        ] EN id=8 t=1200 cpu=1200000000 lpm=0 tx=909824 rx=251771756 tot=1200000000
+1200971000 n4 [INFO: BC        ] EN id=4 t=1200 cpu=1200000000 lpm=0 tx=1214976 rx=67599208 tot=1200000000
+1200999000 n12 [INFO: BC        ] EN id=12 t=1200 cpu=1200000000 lpm=0 tx=250656 rx=380641924 tot=1200000000
+1201692000 n14 [INFO: BC        ] GEN id=14 seq=2 k=H e=1
+1202642000 n3 [INFO: BC        ] GEN id=3 seq=6 k=H e=2
+1202643000 n3 [INFO: BC        ] TX id=3 seq=6 k=H e=2 'i=3 s=6 k=H e=2 t=4.0'
+1204035064 n1 [INFO: BC        ] REG i=3 s=6 k=H e=2 t=4.0 hops=1 mid=24591 n=97
+1207055064 n1 [INFO: BC        ] REG i=3 s=6 k=H e=2 t=4.0 hops=1 mid=24591 n=98
+1208565352 n1 [INFO: BC        ] REG i=8 s=3 k=A e=1 t=6.2 hops=3 mid=14863 n=99
+1209240000 n9 [INFO: BC        ] GEN id=9 seq=5 k=H e=2
+1209241000 n9 [INFO: BC        ] TX id=9 seq=5 k=H e=2 'i=9 s=5 k=H e=2 p=0'
+1210765000 n2 [INFO: BC        ] GEN id=2 seq=6 k=H e=2
+1210766000 n2 [INFO: BC        ] TX id=2 seq=6 k=H e=2 'i=2 s=6 k=H e=2 t=4.0'
+1211137000 n11 [INFO: BC        ] GEN id=11 seq=1 k=H e=0
+1211138000 n11 [INFO: BC        ] TX id=11 seq=1 k=H e=0 'i=11 s=1 k=H e=0 t=3.5'
+1211585064 n1 [INFO: BC        ] REG i=2 s=6 k=H e=2 t=4.0 hops=1 mid=48015 n=100
+1211594136 n2 [INFO: BC        ] RX id=2 seq=6 code=2.04
+1211604136 n3 [INFO: BC        ] RX id=3 seq=6 code=2.04
+1213374000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1213374000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1215907000 n8 [INFO: BC        ] GEN id=8 seq=4 k=H e=1
+1216274128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1216541000 n13 [INFO: BC        ] GEN id=13 seq=5 k=H e=2
+1216542000 n13 [INFO: BC        ] TX id=13 seq=5 k=H e=2 'i=13 s=5 k=H e=2 p=0'
+1219505000 n7 [INFO: BC        ] GEN id=7 seq=4 k=H e=0
+1219506000 n7 [INFO: BC        ] TX id=7 seq=4 k=H e=0 'i=7 s=4 k=H e=0 t=6.0'
+1219641000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+1219641000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1219971000 n4 [INFO: BC        ] GEN id=4 seq=4 k=H e=0
+1219972000 n4 [INFO: BC        ] TX id=4 seq=4 k=H e=0 'i=4 s=4 k=H e=0 t=3.5'
+1221815000 n6 [INFO: BC        ] GEN id=6 seq=5 k=H e=2
+1221816000 n6 [INFO: BC        ] TX id=6 seq=5 k=H e=2 'i=6 s=5 k=H e=2 p=0'
+1222155352 n1 [INFO: BC        ] REG i=4 s=4 k=H e=0 t=3.5 hops=2 mid=56459 n=101
+1222414128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1225175288 n1 [INFO: BC        ] REG i=9 s=5 k=H e=2 p=0 hops=4 mid=49303 n=102
+1228065000 n5 [INFO: BC        ] GEN id=5 seq=3 k=H e=0
+1228066000 n5 [INFO: BC        ] TX id=5 seq=3 k=H e=0 'i=5 s=3 k=H e=0 t=2.3'
+1232725352 n1 [INFO: BC        ] REG i=7 s=4 k=H e=0 t=6.0 hops=3 mid=51379 n=103
+1232855192 n14 [INFO: BC        ] RX id=14 seq=1 code=2.04
+1233693000 n14 [INFO: BC        ] TX id=14 seq=2 k=H e=1 'i=14 s=2 k=H e=1 p=1'
+1235505000 n7 [INFO: BC        ] EVT id=7 ev=1 tipo=TEMP_ALTA val=62
+1235505000 n7 [INFO: BC        ] GEN id=7 seq=5 k=A e=1
+1235745352 n1 [INFO: BC        ] REG i=4 s=4 k=H e=0 t=3.5 hops=2 mid=56459 n=104
+1237255352 n1 [INFO: BC        ] REG i=7 s=4 k=H e=0 t=6.0 hops=3 mid=51379 n=105
+1241785352 n1 [INFO: BC        ] REG i=4 s=4 k=H e=0 t=3.5 hops=2 mid=56459 n=106
+1242396000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1242396000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1244805352 n1 [INFO: BC        ] REG i=7 s=4 k=H e=0 t=6.0 hops=3 mid=51379 n=107
+1246315288 n1 [INFO: BC        ] REG i=6 s=5 k=H e=2 p=0 hops=2 mid=54095 n=108
+1247825288 n1 [INFO: BC        ] REG i=6 s=5 k=H e=2 p=0 hops=2 mid=54095 n=109
+1247854680 n4 [INFO: BC        ] RX id=4 seq=4 code=2.04
+1248469000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+1248469000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1249335288 n1 [INFO: BC        ] REG i=6 s=5 k=H e=2 p=0 hops=2 mid=54095 n=110
+1253934936 n8 [INFO: BC        ] RX id=8 seq=3 code=2.04
+1254908000 n8 [INFO: BC        ] TX id=8 seq=4 k=H e=1 'i=8 s=4 k=H e=1 t=7.1'
+1255454936 n9 [INFO: BC        ] RX id=9 seq=5 code=2.04
+1256944936 n7 [INFO: BC        ] RX id=7 seq=4 code=2.04
+1257506000 n7 [INFO: BC        ] TX id=7 seq=5 k=A e=1 'i=7 s=5 k=A e=1 t=6.2'
+1258395352 n1 [INFO: BC        ] REG i=8 s=3 k=A e=1 t=6.2 hops=3 mid=14863 n=111
+1260065000 n5 [INFO: BC        ] EN id=5 t=1260 cpu=1260000000 lpm=0 tx=876416 rx=52782428 tot=1260000000
+1260137000 n11 [INFO: BC        ] EN id=11 t=1260 cpu=1260000000 lpm=0 tx=457984 rx=277932708 tot=1260000000
+1260240000 n9 [INFO: BC        ] EN id=9 t=1260 cpu=1260000000 lpm=0 tx=855104 rx=99969660 tot=1260000000
+1260302000 n10 [INFO: BC        ] EN id=10 t=1260 cpu=1260000000 lpm=0 tx=200448 rx=290799400 tot=1260000000
+1260505000 n7 [INFO: BC        ] EN id=7 t=1260 cpu=1260000000 lpm=0 tx=590080 rx=127069936 tot=1260000000
+1260541000 n13 [INFO: BC        ] EN id=13 t=1260 cpu=1260000000 lpm=0 tx=204416 rx=88727084 tot=1260000000
+1260549000 n1 [INFO: BC        ] EN id=1 t=1260 cpu=1260000000 lpm=0 tx=879776 rx=4194228 tot=1260000000
+1260642000 n3 [INFO: BC        ] EN id=3 t=1260 cpu=1260000000 lpm=0 tx=891328 rx=12620268 tot=1260000000
+1260692000 n14 [INFO: BC        ] EVT id=14 ev=2 tipo=CIERRE val=0
+1260692000 n14 [INFO: BC        ] GEN id=14 seq=3 k=N e=2
+1260692000 n14 [INFO: BC        ] EN id=14 t=1260 cpu=1260000000 lpm=0 tx=304800 rx=332741492 tot=1260000000
+1260765000 n2 [INFO: BC        ] EN id=2 t=1260 cpu=1260000000 lpm=0 tx=1361888 rx=12798508 tot=1260000000
+1260815000 n6 [INFO: BC        ] EN id=6 t=1260 cpu=1260000000 lpm=0 tx=497920 rx=47876164 tot=1260000000
+1260907000 n8 [INFO: BC        ] EN id=8 t=1260 cpu=1260000000 lpm=0 tx=1013792 rx=252044764 tot=1260000000
+1260971000 n4 [INFO: BC        ] EN id=4 t=1260 cpu=1260000000 lpm=0 tx=1257632 rx=67835084 tot=1260000000
+1260999000 n12 [INFO: BC        ] EN id=12 t=1260 cpu=1260000000 lpm=0 tx=275456 rx=380861764 tot=1260000000
+1261415384 n1 [INFO: BC        ] REG i=11 s=1 k=H e=0 t=3.5 hops=4 mid=55198 n=112
+1262925352 n1 [INFO: BC        ] REG i=5 s=3 k=H e=0 t=2.3 hops=2 mid=32627 n=113
+1264435384 n1 [INFO: BC        ] REG i=11 s=1 k=H e=0 t=3.5 hops=4 mid=55198 n=114
+1265394128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1265394128 n12 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1265945352 n1 [INFO: BC        ] REG i=5 s=3 k=H e=0 t=2.3 hops=2 mid=32627 n=115
+1268965384 n1 [INFO: BC        ] REG i=11 s=1 k=H e=0 t=3.5 hops=4 mid=55198 n=116
+1269657000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+1269657000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1270475352 n1 [INFO: BC        ] REG i=5 s=3 k=H e=0 t=2.3 hops=2 mid=32627 n=117
+1270524680 n6 [INFO: BC        ] RX id=6 seq=5 code=2.04
+1271985352 n1 [INFO: BC        ] REG i=8 s=4 k=H e=1 t=7.1 hops=3 mid=14864 n=118
+1275005352 n1 [INFO: BC        ] REG i=8 s=4 k=H e=1 t=7.1 hops=3 mid=14864 n=119
+1278025320 n1 [INFO: BC        ] REG i=13 s=5 k=H e=2 p=0 hops=3 mid=36882 n=120
+1279535320 n1 [INFO: BC        ] REG i=13 s=5 k=H e=2 p=0 hops=3 mid=36882 n=121
+1281045384 n1 [INFO: BC        ] REG i=11 s=1 k=H e=0 t=3.5 hops=4 mid=55198 n=122
+1284065320 n1 [INFO: BC        ] REG i=14 s=2 k=H e=1 p=1 hops=5 mid=34494 n=123
+1285705960 n14 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1286631000 n14 [WARN: coap-uip  ] endpoint coap://[fd00::201:1:1:1]:5683 not connected - dropping packet
+1287085352 n1 [INFO: BC        ] REG i=8 s=4 k=H e=1 t=7.1 hops=3 mid=14864 n=124
+1290254000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1290254000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1291615320 n1 [INFO: BC        ] REG i=14 s=2 k=H e=1 p=1 hops=5 mid=34494 n=125
+1294635384 n1 [INFO: BC        ] REG i=11 s=1 k=H e=0 t=3.5 hops=4 mid=55198 n=126
+1295630000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+1295630000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1297655352 n1 [INFO: BC        ] REG i=5 s=3 k=H e=0 t=2.3 hops=2 mid=32627 n=127
+1309735352 n1 [INFO: BC        ] REG i=8 s=4 k=H e=1 t=7.1 hops=3 mid=14864 n=128
+1311131000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+1311131000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1315080000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+1315080000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1319187000 n13 [WARN: coap      ] Server not responding giving up...
+1319187000 n13 [INFO: BC        ] TIMEOUT id=13 seq=5
+1320065000 n5 [INFO: BC        ] EN id=5 t=1320 cpu=1320000000 lpm=0 tx=1000320 rx=53058236 tot=1320000000
+1320137000 n11 [INFO: BC        ] EN id=11 t=1320 cpu=1320000000 lpm=0 tx=549952 rx=278164516 tot=1320000000
+1320240000 n9 [INFO: BC        ] EN id=9 t=1320 cpu=1320000000 lpm=0 tx=879424 rx=100189212 tot=1320000000
+1320302000 n10 [INFO: BC        ] EN id=10 t=1320 cpu=1320000000 lpm=0 tx=218016 rx=290994116 tot=1320000000
+1320505000 n7 [INFO: BC        ] EN id=7 t=1320 cpu=1320000000 lpm=0 tx=638720 rx=127291424 tot=1320000000
+1320541000 n13 [INFO: BC        ] EN id=13 t=1320 cpu=1320000000 lpm=0 tx=234720 rx=88954860 tot=1320000000
+1320549000 n1 [INFO: BC        ] EN id=1 t=1320 cpu=1320000000 lpm=0 tx=928128 rx=4412396 tot=1320000000
+1320634000 n11 [WARN: coap      ] Server not responding giving up...
+1320634000 n11 [INFO: BC        ] TIMEOUT id=11 seq=1
+1320642000 n3 [INFO: BC        ] EN id=3 t=1320 cpu=1320000000 lpm=0 tx=1022144 rx=12898756 tot=1320000000
+1320654128 n9 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+1320692000 n14 [INFO: BC        ] EN id=14 t=1320 cpu=1320000000 lpm=0 tx=329088 rx=332956232 tot=1320000000
+1320765000 n2 [INFO: BC        ] EN id=2 t=1320 cpu=1320000000 lpm=0 tx=1434560 rx=13055336 tot=1320000000
+1320815000 n6 [INFO: BC        ] EN id=6 t=1320 cpu=1320000000 lpm=0 tx=526336 rx=48100192 tot=1320000000
+1320907000 n8 [INFO: BC        ] EN id=8 t=1320 cpu=1320000000 lpm=0 tx=1121408 rx=252317688 tot=1320000000
+1320971000 n4 [INFO: BC        ] EN id=4 t=1320 cpu=1320000000 lpm=0 tx=1297888 rx=68074520 tot=1320000000
+1320999000 n12 [INFO: BC        ] EN id=12 t=1320 cpu=1320000000 lpm=0 tx=295936 rx=381070064 tot=1320000000
+1324835352 n1 [INFO: BC        ] REG i=8 s=4 k=H e=1 t=7.1 hops=3 mid=14864 n=129
+1326384680 n5 [INFO: BC        ] RX id=5 seq=3 code=2.04
+1329365288 n1 [INFO: BC        ] REG i=6 s=5 k=H e=2 p=0 hops=2 mid=54095 n=130
+1330875352 n1 [INFO: BC        ] REG i=7 s=4 k=H e=0 t=6.0 hops=3 mid=51379 n=131
+1332385352 n1 [INFO: BC        ] REG i=7 s=5 k=A e=1 t=6.2 hops=3 mid=51380 n=132
+1333895352 n1 [INFO: BC        ] REG i=7 s=5 k=A e=1 t=6.2 hops=3 mid=51380 n=133
+1333964936 n8 [INFO: BC        ] RX id=8 seq=4 code=2.04
+1335405352 n1 [INFO: BC        ] REG i=7 s=5 k=A e=1 t=6.2 hops=3 mid=51380 n=134
+1336915352 n1 [INFO: BC        ] REG i=7 s=5 k=A e=1 t=6.2 hops=3 mid=51380 n=135
+1342955352 n1 [INFO: BC        ] REG i=7 s=5 k=A e=1 t=6.2 hops=3 mid=51380 n=136
+1343085192 n14 [INFO: BC        ] RX id=14 seq=2 code=2.04
+1344524936 n7 [INFO: BC        ] RX id=7 seq=5 code=2.04
+1345653000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+1345653000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1348284128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1348284128 n12 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1348284128 n14 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1370233432 n11 [WARN: 6LoWPAN   ] input: empty packet
+1373424000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1373424000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1373457000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+1373457000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1373590000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+1373590000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1378984128 n9 [WARN: RPL       ] found parent: fe80::207:7:7:7, staying in DAG
+1380065000 n5 [INFO: BC        ] EN id=5 t=1380 cpu=1380000000 lpm=0 tx=1110176 rx=53316544 tot=1380000000
+1380137000 n11 [INFO: BC        ] EN id=11 t=1380 cpu=1380000000 lpm=0 tx=607680 rx=278399616 tot=1380000000
+1380240000 n9 [INFO: BC        ] EN id=9 t=1380 cpu=1380000000 lpm=0 tx=898816 rx=100391872 tot=1380000000
+1380302000 n10 [INFO: BC        ] EN id=10 t=1380 cpu=1380000000 lpm=0 tx=230304 rx=291190184 tot=1380000000
+1380505000 n7 [INFO: BC        ] EN id=7 t=1380 cpu=1380000000 lpm=0 tx=677376 rx=127493876 tot=1380000000
+1380541000 n13 [INFO: BC        ] EN id=13 t=1380 cpu=1380000000 lpm=0 tx=247872 rx=89175332 tot=1380000000
+1380549000 n1 [INFO: BC        ] EN id=1 t=1380 cpu=1380000000 lpm=0 tx=1044096 rx=4642992 tot=1380000000
+1380642000 n3 [INFO: BC        ] EN id=3 t=1380 cpu=1380000000 lpm=0 tx=1149568 rx=13159196 tot=1380000000
+1380692000 n14 [INFO: BC        ] EN id=14 t=1380 cpu=1380000000 lpm=0 tx=347008 rx=333153576 tot=1380000000
+1380765000 n2 [INFO: BC        ] EN id=2 t=1380 cpu=1380000000 lpm=0 tx=1520032 rx=13297152 tot=1380000000
+1380815000 n6 [INFO: BC        ] EVT id=6 ev=3 tipo=APERTURA val=1
+1380815000 n6 [INFO: BC        ] GEN id=6 seq=6 k=A e=3
+1380816000 n6 [INFO: BC        ] TX id=6 seq=6 k=A e=3 'i=6 s=6 k=A e=3 p=1'
+1380816000 n6 [INFO: BC        ] EN id=6 t=1380 cpu=1380001000 lpm=0 tx=548000 rx=48316472 tot=1380001000
+1380907000 n8 [INFO: BC        ] EN id=8 t=1380 cpu=1380000000 lpm=0 tx=1206624 rx=252561520 tot=1380000000
+1380971000 n4 [INFO: BC        ] EN id=4 t=1380 cpu=1380000000 lpm=0 tx=1356544 rx=68308060 tot=1380000000
+1380999000 n12 [INFO: BC        ] EN id=12 t=1380 cpu=1380000000 lpm=0 tx=324000 rx=381269576 tot=1380000000
+1383725288 n1 [INFO: BC        ] REG i=6 s=6 k=A e=3 p=1 hops=2 mid=54096 n=137
+1386745288 n1 [INFO: BC        ] REG i=6 s=6 k=A e=3 p=1 hops=2 mid=54096 n=138
+1394334128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1394334128 n12 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1394334128 n14 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1395805288 n1 [INFO: BC        ] REG i=6 s=6 k=A e=3 p=1 hops=2 mid=54096 n=139
+1401894680 n6 [INFO: BC        ] RX id=6 seq=6 code=2.04
+1408672000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+1408672000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1410505000 n7 [INFO: BC        ] EVT id=7 ev=2 tipo=TEMP_OK val=54
+1410505000 n7 [INFO: BC        ] GEN id=7 seq=6 k=N e=2
+1410506000 n7 [INFO: BC        ] TX id=7 seq=6 k=N e=2 'i=7 s=6 k=N e=2 t=5.4'
+1412737000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+1412737000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1418743000 n12 [WARN: RPL       ] local repair (DAO max rtx)
+1418743000 n12 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1419341000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1419341000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1425034128 n9 [WARN: RPL       ] found parent: fe80::206:6:6:6, staying in DAG
+1430535320 n1 [INFO: BC        ] REG i=13 s=5 k=H e=2 p=0 hops=3 mid=36882 n=140
+1435065320 n1 [INFO: BC        ] REG i=13 s=5 k=H e=2 p=0 hops=3 mid=36882 n=141
+1436575352 n1 [INFO: BC        ] REG i=7 s=6 k=N e=2 t=5.4 hops=3 mid=51381 n=142
+1436634936 n7 [INFO: BC        ] RX id=7 seq=6 code=2.04
+1438085352 n1 [INFO: BC        ] REG i=7 s=6 k=N e=2 t=5.4 hops=3 mid=51381 n=143
+1439595352 n1 [INFO: BC        ] REG i=7 s=6 k=N e=2 t=5.4 hops=3 mid=51381 n=144
+1440065000 n5 [INFO: BC        ] EN id=5 t=1440 cpu=1440000000 lpm=0 tx=1210720 rx=53564916 tot=1440000000
+1440137000 n11 [INFO: BC        ] EN id=11 t=1440 cpu=1440000000 lpm=0 tx=698432 rx=278646704 tot=1440000000
+1440240000 n9 [INFO: BC        ] EN id=9 t=1440 cpu=1440000000 lpm=0 tx=936608 rx=100611196 tot=1440000000
+1440302000 n10 [INFO: BC        ] EN id=10 t=1440 cpu=1440000000 lpm=0 tx=249504 rx=291387612 tot=1440000000
+1440384128 n12 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1440505000 n7 [INFO: BC        ] EN id=7 t=1440 cpu=1440000000 lpm=0 tx=705600 rx=127713080 tot=1440000000
+1440541000 n13 [INFO: BC        ] EN id=13 t=1440 cpu=1440000000 lpm=0 tx=268000 rx=89398544 tot=1440000000
+1440549000 n1 [INFO: BC        ] EN id=1 t=1440 cpu=1440000000 lpm=0 tx=1104256 rx=4867812 tot=1440000000
+1440642000 n3 [INFO: BC        ] EN id=3 t=1440 cpu=1440000000 lpm=0 tx=1241856 rx=13428616 tot=1440000000
+1440692000 n14 [INFO: BC        ] EN id=14 t=1440 cpu=1440000000 lpm=0 tx=353984 rx=333346644 tot=1440000000
+1440765000 n2 [INFO: BC        ] EN id=2 t=1440 cpu=1440000000 lpm=0 tx=1616896 rx=13560952 tot=1440000000
+1440815000 n6 [INFO: BC        ] EVT id=6 ev=4 tipo=CIERRE val=0
+1440815000 n6 [INFO: BC        ] GEN id=6 seq=7 k=N e=4
+1440816000 n6 [INFO: BC        ] TX id=6 seq=7 k=N e=4 'i=6 s=7 k=N e=4 p=0'
+1440816000 n6 [INFO: BC        ] EN id=6 t=1440 cpu=1440001000 lpm=0 tx=612128 rx=48542456 tot=1440001000
+1440907000 n8 [INFO: BC        ] EN id=8 t=1440 cpu=1440000000 lpm=0 tx=1306464 rx=252797956 tot=1440000000
+1440971000 n4 [INFO: BC        ] EN id=4 t=1440 cpu=1440000000 lpm=0 tx=1405568 rx=68531612 tot=1440000000
+1440999000 n12 [INFO: BC        ] EN id=12 t=1440 cpu=1440000000 lpm=0 tx=345344 rx=381475088 tot=1440000000
+1444999000 n12 [INFO: BC        ] UNION id=12 t=1444
+1445000000 n12 [INFO: BC        ] TX id=12 seq=2 k=N e=2 'i=12 s=2 k=N e=2 p=0'
+1449256000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+1449256000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1453185288 n1 [INFO: BC        ] REG i=6 s=7 k=N e=4 p=0 hops=2 mid=54097 n=145
+1457715288 n1 [INFO: BC        ] REG i=6 s=7 k=N e=4 p=0 hops=2 mid=54097 n=146
+1459225288 n1 [INFO: BC        ] REG i=6 s=7 k=N e=4 p=0 hops=2 mid=54097 n=147
+1461874128 n9 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1465265320 n1 [INFO: BC        ] REG i=12 s=2 k=N e=2 p=0 hops=4 mid=50128 n=148
+1465907000 n8 [INFO: BC        ] EVT id=8 ev=2 tipo=TEMP_OK val=54
+1465907000 n8 [INFO: BC        ] GEN id=8 seq=5 k=N e=2
+1465908000 n8 [INFO: BC        ] TX id=8 seq=5 k=N e=2 'i=8 s=5 k=N e=2 t=5.4'
+1466824680 n6 [INFO: BC        ] RX id=6 seq=7 code=2.04
+1469795320 n1 [INFO: BC        ] REG i=12 s=2 k=N e=2 p=0 hops=4 mid=50128 n=149
+1469905960 n10 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+1471305320 n1 [INFO: BC        ] REG i=12 s=2 k=N e=2 p=0 hops=4 mid=50128 n=150
+1474325352 n1 [INFO: BC        ] REG i=8 s=5 k=N e=2 t=5.4 hops=3 mid=14865 n=151
+1474393432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1477345320 n1 [INFO: BC        ] REG i=12 s=2 k=N e=2 p=0 hops=4 mid=50128 n=152
+1478855352 n1 [INFO: BC        ] REG i=8 s=5 k=N e=2 t=5.4 hops=3 mid=14865 n=153
+1480365352 n1 [INFO: BC        ] REG i=8 s=5 k=N e=2 t=5.4 hops=3 mid=14865 n=154
+1489493432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1495373000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1495373000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1500065000 n5 [INFO: BC        ] EN id=5 t=1500 cpu=1500000000 lpm=0 tx=1319072 rx=53835560 tot=1500000000
+1500137000 n11 [INFO: BC        ] EN id=11 t=1500 cpu=1500000000 lpm=0 tx=761600 rx=278882652 tot=1500000000
+1500240000 n9 [INFO: BC        ] EN id=9 t=1500 cpu=1500000000 lpm=0 tx=975744 rx=100825952 tot=1500000000
+1500302000 n10 [INFO: BC        ] EN id=10 t=1500 cpu=1500000000 lpm=0 tx=288992 rx=291598880 tot=1500000000
+1500505000 n7 [INFO: BC        ] EN id=7 t=1500 cpu=1500000000 lpm=0 tx=713088 rx=127933212 tot=1500000000
+1500541000 n13 [INFO: BC        ] EN id=13 t=1500 cpu=1500000000 lpm=0 tx=274688 rx=89618820 tot=1500000000
+1500549000 n1 [INFO: BC        ] EN id=1 t=1500 cpu=1500000000 lpm=0 tx=1195232 rx=5085468 tot=1500000000
+1500642000 n3 [INFO: BC        ] EN id=3 t=1500 cpu=1500000000 lpm=0 tx=1340320 rx=13690088 tot=1500000000
+1500692000 n14 [INFO: BC        ] EN id=14 t=1500 cpu=1500000000 lpm=0 tx=355520 rx=333516728 tot=1500000000
+1500765000 n2 [INFO: BC        ] EN id=2 t=1500 cpu=1500000000 lpm=0 tx=1661472 rx=13790552 tot=1500000000
+1500815000 n6 [INFO: BC        ] EN id=6 t=1500 cpu=1500000000 lpm=0 tx=660192 rx=48771664 tot=1500000000
+1500907000 n8 [INFO: BC        ] EN id=8 t=1500 cpu=1500000000 lpm=0 tx=1418208 rx=253052692 tot=1500000000
+1500971000 n4 [INFO: BC        ] EN id=4 t=1500 cpu=1500000000 lpm=0 tx=1413056 rx=68745444 tot=1500000000
+1500999000 n12 [INFO: BC        ] EN id=12 t=1500 cpu=1500000000 lpm=0 tx=410080 rx=381718856 tot=1500000000
+1501692000 n14 [INFO: BC        ] GEN id=14 seq=4 k=H e=2
+1502642000 n3 [INFO: BC        ] GEN id=3 seq=7 k=H e=2
+1502643000 n3 [INFO: BC        ] TX id=3 seq=7 k=H e=2 'i=3 s=7 k=H e=2 t=3.8'
+1503015064 n1 [INFO: BC        ] REG i=3 s=7 k=H e=2 t=3.8 hops=1 mid=24592 n=155
+1503034136 n3 [INFO: BC        ] RX id=3 seq=7 code=2.04
+1504593432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1509240000 n9 [INFO: BC        ] GEN id=9 seq=6 k=H e=2
+1509241000 n9 [INFO: BC        ] TX id=9 seq=6 k=H e=2 'i=9 s=6 k=H e=2 p=0'
+1510765000 n2 [INFO: BC        ] GEN id=2 seq=7 k=H e=2
+1510766000 n2 [INFO: BC        ] TX id=2 seq=7 k=H e=2 'i=2 s=7 k=H e=2 t=3.6'
+1511137000 n11 [INFO: BC        ] GEN id=11 seq=2 k=H e=0
+1511138000 n11 [INFO: BC        ] TX id=11 seq=2 k=H e=0 'i=11 s=2 k=H e=0 t=4.2'
+1512075064 n1 [INFO: BC        ] REG i=2 s=7 k=H e=2 t=3.6 hops=1 mid=48016 n=156
+1512084136 n2 [INFO: BC        ] RX id=2 seq=7 code=2.04
+1515907000 n8 [INFO: BC        ] GEN id=8 seq=6 k=H e=2
+1516541000 n13 [INFO: BC        ] GEN id=13 seq=6 k=H e=2
+1516542000 n13 [INFO: BC        ] TX id=13 seq=6 k=H e=2 'i=13 s=6 k=H e=2 p=0'
+1518115352 n1 [INFO: BC        ] REG i=8 s=5 k=N e=2 t=5.4 hops=3 mid=14865 n=157
+1519505000 n7 [INFO: BC        ] GEN id=7 seq=7 k=H e=2
+1519506000 n7 [INFO: BC        ] TX id=7 seq=7 k=H e=2 'i=7 s=7 k=H e=2 t=3.8'
+1519971000 n4 [INFO: BC        ] GEN id=4 seq=5 k=H e=0
+1519972000 n4 [INFO: BC        ] TX id=4 seq=5 k=H e=0 'i=4 s=5 k=H e=0 t=3.7'
+1519999000 n12 [INFO: BC        ] GEN id=12 seq=3 k=H e=2
+1521135288 n1 [INFO: BC        ] REG i=9 s=6 k=H e=2 p=0 hops=4 mid=49304 n=158
+1521815000 n6 [INFO: BC        ] GEN id=6 seq=8 k=H e=4
+1521816000 n6 [INFO: BC        ] TX id=6 seq=8 k=H e=4 'i=6 s=8 k=H e=4 p=0'
+1528065000 n5 [INFO: BC        ] GEN id=5 seq=4 k=H e=0
+1528066000 n5 [INFO: BC        ] TX id=5 seq=4 k=H e=0 'i=5 s=4 k=H e=0 t=2.0'
+1528685288 n1 [INFO: BC        ] REG i=6 s=8 k=H e=4 p=0 hops=2 mid=54098 n=159
+1530323020 n14 [WARN: RPL       ] local repair (TSCH leaving)
+1531705384 n1 [INFO: BC        ] REG i=11 s=2 k=H e=0 t=4.2 hops=4 mid=55199 n=160
+1539027000 n12 [WARN: coap      ] Server not responding giving up...
+1539027000 n12 [INFO: BC        ] TIMEOUT id=12 seq=2
+1539334936 n9 [INFO: BC        ] RX id=9 seq=6 code=2.04
+1540000000 n12 [INFO: BC        ] TX id=12 seq=1 k=A e=1 'i=12 s=1 k=A e=1 p=1'
+1540765352 n1 [INFO: BC        ] REG i=8 s=5 k=N e=2 t=5.4 hops=3 mid=14865 n=161
+1540814680 n6 [INFO: BC        ] RX id=6 seq=8 code=2.04
+1542275384 n1 [INFO: BC        ] REG i=11 s=2 k=H e=0 t=4.2 hops=4 mid=55199 n=162
+1543785384 n1 [INFO: BC        ] REG i=11 s=2 k=H e=0 t=4.2 hops=4 mid=55199 n=163
+1543854936 n8 [INFO: BC        ] RX id=8 seq=5 code=2.04
+1543908000 n8 [INFO: BC        ] TX id=8 seq=6 k=H e=2 'i=8 s=6 k=H e=2 t=5.0'
+1544764128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1545295320 n1 [INFO: BC        ] REG i=13 s=6 k=H e=2 p=0 hops=3 mid=36883 n=164
+1546805352 n1 [INFO: BC        ] REG i=5 s=4 k=H e=0 t=2.0 hops=2 mid=32628 n=165
+1549825320 n1 [INFO: BC        ] REG i=13 s=6 k=H e=2 p=0 hops=3 mid=36883 n=166
+1551335320 n1 [INFO: BC        ] REG i=13 s=6 k=H e=2 p=0 hops=3 mid=36883 n=167
+1552845352 n1 [INFO: BC        ] REG i=5 s=4 k=H e=0 t=2.0 hops=2 mid=32628 n=168
+1557375352 n1 [INFO: BC        ] REG i=5 s=4 k=H e=0 t=2.0 hops=2 mid=32628 n=169
+1558885384 n1 [INFO: BC        ] REG i=11 s=2 k=H e=0 t=4.2 hops=4 mid=55199 n=170
+1560065000 n5 [INFO: BC        ] EN id=5 t=1560 cpu=1560000000 lpm=0 tx=1460160 rx=54115436 tot=1560000000
+1560137000 n11 [INFO: BC        ] EN id=11 t=1560 cpu=1560000000 lpm=0 tx=824096 rx=279105400 tot=1560000000
+1560240000 n9 [INFO: BC        ] EN id=9 t=1560 cpu=1560000000 lpm=0 tx=1002464 rx=101052240 tot=1560000000
+1560302000 n10 [INFO: BC        ] EN id=10 t=1560 cpu=1560000000 lpm=0 tx=299616 rx=291785152 tot=1560000000
+1560395320 n1 [INFO: BC        ] REG i=13 s=6 k=H e=2 p=0 hops=3 mid=36883 n=171
+1560505000 n7 [INFO: BC        ] EN id=7 t=1560 cpu=1560000000 lpm=0 tx=731008 rx=128159824 tot=1560000000
+1560541000 n13 [INFO: BC        ] EN id=13 t=1560 cpu=1560000000 lpm=0 tx=294336 rx=89844500 tot=1560000000
+1560549000 n1 [INFO: BC        ] EN id=1 t=1560 cpu=1560000000 lpm=0 tx=1235872 rx=5294136 tot=1560000000
+1560642000 n3 [INFO: BC        ] EN id=3 t=1560 cpu=1560000000 lpm=0 tx=1428800 rx=13959036 tot=1560000000
+1560692000 n14 [INFO: BC        ] EN id=14 t=1560 cpu=1560000000 lpm=0 tx=367424 rx=340391360 tot=1560000000
+1560765000 n2 [INFO: BC        ] EN id=2 t=1560 cpu=1560000000 lpm=0 tx=1702784 rx=14028444 tot=1560000000
+1560815000 n6 [INFO: BC        ] EN id=6 t=1560 cpu=1560000000 lpm=0 tx=690944 rx=49006916 tot=1560000000
+1560907000 n8 [INFO: BC        ] EN id=8 t=1560 cpu=1560000000 lpm=0 tx=1507296 rx=253297976 tot=1560000000
+1560971000 n4 [INFO: BC        ] EN id=4 t=1560 cpu=1560000000 lpm=0 tx=1465088 rx=68984996 tot=1560000000
+1560999000 n12 [INFO: BC        ] EN id=12 t=1560 cpu=1560000000 lpm=0 tx=437376 rx=381952072 tot=1560000000
+1561550000 n4 [WARN: RPL       ] local repair (DAO max rtx)
+1561550000 n4 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1564925352 n1 [INFO: BC        ] REG i=8 s=6 k=H e=2 t=5.0 hops=3 mid=14866 n=172
+1566435352 n1 [INFO: BC        ] REG i=5 s=4 k=H e=0 t=2.0 hops=2 mid=32628 n=173
+1567025000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1567025000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1569324128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1569455352 n1 [INFO: BC        ] REG i=8 s=6 k=H e=2 t=5.0 hops=3 mid=14866 n=174
+1570705000 n4 [WARN: coap-uip  ] endpoint coap://[fd00::201:1:1:1]:5683 not connected - dropping packet
+1570965352 n1 [INFO: BC        ] REG i=8 s=6 k=H e=2 t=5.0 hops=3 mid=14866 n=175
+1572475320 n1 [INFO: BC        ] REG i=13 s=6 k=H e=2 p=0 hops=3 mid=36883 n=176
+1575495352 n1 [INFO: BC        ] REG i=8 s=6 k=H e=2 t=5.0 hops=3 mid=14866 n=177
+1578545320 n4 [ERR : TCP/IP    ] output: destination off-link and no default route
+1578545320 n4 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1583045352 n1 [INFO: BC        ] REG i=5 s=4 k=H e=0 t=2.0 hops=2 mid=32628 n=178
+1583095960 n4 [WARN: RPL       ] found parent: fe80::206:6:6:6, staying in DAG
+1586065384 n1 [INFO: BC        ] REG i=11 s=2 k=H e=0 t=4.2 hops=4 mid=55199 n=179
+1586133432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1587643432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1589085288 n1 [INFO: BC        ] REG i=9 s=6 k=H e=2 p=0 hops=4 mid=49304 n=180
+1590595288 n1 [INFO: BC        ] REG i=9 s=6 k=H e=2 p=0 hops=4 mid=49304 n=181
+1592105288 n1 [INFO: BC        ] REG i=9 s=6 k=H e=2 p=0 hops=4 mid=49304 n=182
+1595302000 n10 [INFO: BC        ] EVT id=10 ev=1 tipo=TEMP_ALTA val=61
+1595302000 n10 [INFO: BC        ] GEN id=10 seq=1 k=A e=1
+1596268000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1596268000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1598145320 n1 [INFO: BC        ] REG i=12 s=1 k=A e=1 p=1 hops=4 mid=50129 n=183
+1599655352 n1 [INFO: BC        ] REG i=8 s=6 k=H e=2 t=5.0 hops=3 mid=14866 n=184
+1600137000 n11 [INFO: BC        ] EVT id=11 ev=1 tipo=TEMP_ALTA val=61
+1600137000 n11 [INFO: BC        ] GEN id=11 seq=3 k=A e=1
+1602675320 n1 [INFO: BC        ] REG i=12 s=1 k=A e=1 p=1 hops=4 mid=50129 n=185
+1604185320 n1 [INFO: BC        ] REG i=12 s=1 k=A e=1 p=1 hops=4 mid=50129 n=186
+1605695320 n1 [INFO: BC        ] REG i=12 s=1 k=A e=1 p=1 hops=4 mid=50129 n=187
+1607173000 n4 [WARN: RPL       ] local repair (DAO max rtx)
+1607173000 n4 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1609234128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1611735320 n1 [INFO: BC        ] REG i=12 s=1 k=A e=1 p=1 hops=4 mid=50129 n=188
+1612615000 n13 [WARN: coap      ] Server not responding giving up...
+1612615000 n13 [INFO: BC        ] TIMEOUT id=13 seq=6
+1614755288 n1 [INFO: BC        ] REG i=6 s=8 k=H e=4 p=0 hops=2 mid=54098 n=189
+1616265352 n1 [INFO: BC        ] REG i=7 s=7 k=H e=2 t=3.8 hops=3 mid=51382 n=190
+1620065000 n5 [INFO: BC        ] EN id=5 t=1620 cpu=1620000000 lpm=0 tx=1575488 rx=54385560 tot=1620000000
+1620137000 n11 [INFO: BC        ] EN id=11 t=1620 cpu=1620000000 lpm=0 tx=905024 rx=279331496 tot=1620000000
+1620240000 n9 [INFO: BC        ] EVT id=9 ev=3 tipo=APERTURA val=1
+1620240000 n9 [INFO: BC        ] GEN id=9 seq=7 k=A e=3
+1620241000 n9 [INFO: BC        ] TX id=9 seq=7 k=A e=3 'i=9 s=7 k=A e=3 p=1'
+1620241000 n9 [INFO: BC        ] EN id=9 t=1620 cpu=1620001000 lpm=0 tx=1021568 rx=101271788 tot=1620001000
+1620302000 n10 [INFO: BC        ] EN id=10 t=1620 cpu=1620000000 lpm=0 tx=324448 rx=292001476 tot=1620000000
+1620505000 n7 [INFO: BC        ] EN id=7 t=1620 cpu=1620000000 lpm=0 tx=742176 rx=128381396 tot=1620000000
+1620541000 n13 [INFO: BC        ] EN id=13 t=1620 cpu=1620000000 lpm=0 tx=301344 rx=90060860 tot=1620000000
+1620549000 n1 [INFO: BC        ] EN id=1 t=1620 cpu=1620000000 lpm=0 tx=1275936 rx=5503588 tot=1620000000
+1620642000 n3 [INFO: BC        ] EN id=3 t=1620 cpu=1620000000 lpm=0 tx=1542016 rx=14230056 tot=1620000000
+1620692000 n14 [INFO: BC        ] EN id=14 t=1620 cpu=1620000000 lpm=0 tx=378560 rx=340613436 tot=1620000000
+1620765000 n2 [INFO: BC        ] EN id=2 t=1620 cpu=1620000000 lpm=0 tx=1752704 rx=14263812 tot=1620000000
+1620815000 n6 [INFO: BC        ] EN id=6 t=1620 cpu=1620000000 lpm=0 tx=707680 rx=49223400 tot=1620000000
+1620907000 n8 [INFO: BC        ] EN id=8 t=1620 cpu=1620000000 lpm=0 tx=1612928 rx=253543352 tot=1620000000
+1620971000 n4 [INFO: BC        ] EN id=4 t=1620 cpu=1620000000 lpm=0 tx=1485632 rx=69188680 tot=1620000000
+1620999000 n12 [INFO: BC        ] EN id=12 t=1620 cpu=1620000000 lpm=0 tx=474144 rx=382189280 tot=1620000000
+1621781000 n11 [WARN: coap      ] Server not responding giving up...
+1621781000 n11 [INFO: BC        ] TIMEOUT id=11 seq=2
+1622138000 n11 [INFO: BC        ] TX id=11 seq=3 k=A e=1 'i=11 s=3 k=A e=1 t=6.1'
+1624817000 n4 [WARN: coap      ] Server not responding giving up...
+1624817000 n4 [INFO: BC        ] TIMEOUT id=4 seq=5
+1625325288 n1 [INFO: BC        ] REG i=9 s=7 k=A e=3 p=1 hops=4 mid=49305 n=191
+1625404936 n9 [INFO: BC        ] RX id=9 seq=7 code=2.04
+1626867000 n5 [WARN: coap      ] Server not responding giving up...
+1626867000 n5 [INFO: BC        ] TIMEOUT id=5 seq=4
+1628292000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1628292000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1628345384 n1 [INFO: BC        ] REG i=11 s=3 k=A e=1 t=6.1 hops=4 mid=55200 n=192
+1640720000 n7 [WARN: coap      ] Server not responding giving up...
+1640720000 n7 [INFO: BC        ] TIMEOUT id=7 seq=7
+1644755000 n8 [WARN: coap      ] Server not responding giving up...
+1644755000 n8 [INFO: BC        ] TIMEOUT id=8 seq=6
+1651065960 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1655284128 n10 [WARN: RPL       ] found parent: fe80::20b:b:b:b, staying in DAG
+1667673432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1673713432 n8 [WARN: 6LoWPAN   ] input: empty packet
+1674823000 n12 [WARN: coap      ] Server not responding giving up...
+1674823000 n12 [INFO: BC        ] TIMEOUT id=12 seq=1
+1675000000 n12 [INFO: BC        ] TX id=12 seq=3 k=H e=2 'i=12 s=3 k=H e=2 p=0'
+1677784000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1677784000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1678712000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+1678712000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1680065000 n5 [INFO: BC        ] EN id=5 t=1680 cpu=1680000000 lpm=0 tx=1676160 rx=54638256 tot=1680000000
+1680137000 n11 [INFO: BC        ] EN id=11 t=1680 cpu=1680000000 lpm=0 tx=980896 rx=279559644 tot=1680000000
+1680240000 n9 [INFO: BC        ] EVT id=9 ev=4 tipo=CIERRE val=0
+1680240000 n9 [INFO: BC        ] GEN id=9 seq=8 k=N e=4
+1680241000 n9 [INFO: BC        ] TX id=9 seq=8 k=N e=4 'i=9 s=8 k=N e=4 p=0'
+1680241000 n9 [INFO: BC        ] EN id=9 t=1680 cpu=1680001000 lpm=0 tx=1058336 rx=101494420 tot=1680001000
+1680302000 n10 [INFO: BC        ] EN id=10 t=1680 cpu=1680000000 lpm=0 tx=346240 rx=292210040 tot=1680000000
+1680505000 n7 [INFO: BC        ] EN id=7 t=1680 cpu=1680000000 lpm=0 tx=765056 rx=128587168 tot=1680000000
+1680541000 n13 [INFO: BC        ] EN id=13 t=1680 cpu=1680000000 lpm=0 tx=309664 rx=90284708 tot=1680000000
+1680549000 n1 [INFO: BC        ] EN id=1 t=1680 cpu=1680000000 lpm=0 tx=1358848 rx=5712828 tot=1680000000
+1680642000 n3 [INFO: BC        ] EN id=3 t=1680 cpu=1680000000 lpm=0 tx=1651232 rx=14494356 tot=1680000000
+1680692000 n14 [INFO: BC        ] EN id=14 t=1680 cpu=1680000000 lpm=0 tx=397216 rx=340842588 tot=1680000000
+1680765000 n2 [INFO: BC        ] EN id=2 t=1680 cpu=1680000000 lpm=0 tx=1776064 rx=14468376 tot=1680000000
+1680815000 n6 [INFO: BC        ] EN id=6 t=1680 cpu=1680000000 lpm=0 tx=729152 rx=49433076 tot=1680000000
+1680907000 n8 [INFO: BC        ] EN id=8 t=1680 cpu=1680000000 lpm=0 tx=1671936 rx=253769736 tot=1680000000
+1680971000 n4 [INFO: BC        ] EN id=4 t=1680 cpu=1680000000 lpm=0 tx=1487168 rx=69367040 tot=1680000000
+1680999000 n12 [INFO: BC        ] EN id=12 t=1680 cpu=1680000000 lpm=0 tx=498240 rx=382401132 tot=1680000000
+1682914128 n10 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+1703794000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1703794000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1714415320 n1 [INFO: BC        ] REG i=12 s=3 k=H e=2 p=0 hops=4 mid=50130 n=193
+1716682888 n4 [WARN: RPL       ] local repair (TSCH leaving)
+1718079000 n11 [WARN: RPL       ] local repair (DAO max rtx)
+1718079000 n11 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1718945320 n1 [INFO: BC        ] REG i=12 s=3 k=H e=2 p=0 hops=4 mid=50130 n=194
+1723475320 n1 [INFO: BC        ] REG i=12 s=3 k=H e=2 p=0 hops=4 mid=50130 n=195
+1737065320 n1 [INFO: BC        ] REG i=12 s=3 k=H e=2 p=0 hops=4 mid=50130 n=196
+1737896000 n11 [WARN: coap      ] Server not responding giving up...
+1737896000 n11 [INFO: BC        ] TIMEOUT id=11 seq=3
+1740065000 n5 [INFO: BC        ] EN id=5 t=1740 cpu=1740000000 lpm=0 tx=1808832 rx=54897544 tot=1740000000
+1740123432 n5 [WARN: 6LoWPAN   ] input: empty packet
+1740137000 n11 [INFO: BC        ] EN id=11 t=1740 cpu=1740000000 lpm=0 tx=1029952 rx=279761032 tot=1740000000
+1740240000 n9 [INFO: BC        ] EN id=9 t=1740 cpu=1740000000 lpm=0 tx=1095936 rx=101714552 tot=1740000000
+1740302000 n10 [INFO: BC        ] EN id=10 t=1740 cpu=1740000000 lpm=0 tx=362496 rx=292408768 tot=1740000000
+1740505000 n7 [INFO: BC        ] EN id=7 t=1740 cpu=1740000000 lpm=0 tx=785696 rx=128793856 tot=1740000000
+1740541000 n13 [INFO: BC        ] EN id=13 t=1740 cpu=1740000000 lpm=0 tx=314144 rx=90504300 tot=1740000000
+1740549000 n1 [INFO: BC        ] EN id=1 t=1740 cpu=1740000000 lpm=0 tx=1397952 rx=5913368 tot=1740000000
+1740642000 n3 [INFO: BC        ] EN id=3 t=1740 cpu=1740000000 lpm=0 tx=1748864 rx=14759284 tot=1740000000
+1740692000 n14 [INFO: BC        ] EN id=14 t=1740 cpu=1740000000 lpm=0 tx=398752 rx=341012324 tot=1740000000
+1740765000 n2 [INFO: BC        ] EN id=2 t=1740 cpu=1740000000 lpm=0 tx=1794816 rx=14674124 tot=1740000000
+1740815000 n6 [INFO: BC        ] EN id=6 t=1740 cpu=1740000000 lpm=0 tx=746784 rx=49638108 tot=1740000000
+1740907000 n8 [INFO: BC        ] EN id=8 t=1740 cpu=1740000000 lpm=0 tx=1764480 rx=254030052 tot=1740000000
+1740971000 n4 [INFO: BC        ] EN id=4 t=1740 cpu=1740000000 lpm=0 tx=1488608 rx=80399388 tot=1740000000
+1740999000 n12 [INFO: BC        ] EN id=12 t=1740 cpu=1740000000 lpm=0 tx=585696 rx=382635200 tot=1740000000
+1753703432 n4 [WARN: 6LoWPAN   ] input: empty packet
+1770323432 n5 [WARN: 6LoWPAN   ] input: empty packet
+1781154128 n10 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+1781154128 n11 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+1784224128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1787294128 n4 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+1794493432 n6 [WARN: 6LoWPAN   ] input: empty packet
+1798354000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1798354000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1799085448 n12 [INFO: BC        ] RX id=12 seq=3 code=2.04
+1800065000 n5 [INFO: BC        ] EN id=5 t=1800 cpu=1800000000 lpm=0 tx=1926272 rx=55139572 tot=1800000000
+1800137000 n11 [INFO: BC        ] EN id=11 t=1800 cpu=1800000000 lpm=0 tx=1095008 rx=279972556 tot=1800000000
+1800240000 n9 [INFO: BC        ] EN id=9 t=1800 cpu=1800000000 lpm=0 tx=1126016 rx=101927792 tot=1800000000
+1800302000 n10 [INFO: BC        ] EN id=10 t=1800 cpu=1800000000 lpm=0 tx=376928 rx=292603304 tot=1800000000
+1800505000 n7 [INFO: BC        ] EN id=7 t=1800 cpu=1800000000 lpm=0 tx=804000 rx=129002596 tot=1800000000
+1800541000 n13 [INFO: BC        ] EN id=13 t=1800 cpu=1800000000 lpm=0 tx=318624 rx=90722332 tot=1800000000
+1800549000 n1 [INFO: BC        ] EN id=1 t=1800 cpu=1800000000 lpm=0 tx=1443424 rx=6104528 tot=1800000000
+1800642000 n3 [INFO: BC        ] EN id=3 t=1800 cpu=1800000000 lpm=0 tx=1822912 rx=15008188 tot=1800000000
+1800692000 n14 [INFO: BC        ] EN id=14 t=1800 cpu=1800000000 lpm=0 tx=415200 rx=341199552 tot=1800000000
+1800765000 n2 [INFO: BC        ] EN id=2 t=1800 cpu=1800000000 lpm=0 tx=1812192 rx=14895676 tot=1800000000
+1800815000 n6 [INFO: BC        ] EN id=6 t=1800 cpu=1800000000 lpm=0 tx=772480 rx=49842272 tot=1800000000
+1800907000 n8 [INFO: BC        ] EN id=8 t=1800 cpu=1800000000 lpm=0 tx=1888704 rx=254285856 tot=1800000000
+1800971000 n4 [INFO: BC        ] EN id=4 t=1800 cpu=1800000000 lpm=0 tx=1502560 rx=80619944 tot=1800000000
+1800999000 n12 [INFO: BC        ] EN id=12 t=1800 cpu=1800000000 lpm=0 tx=633312 rx=382868616 tot=1800000000
+1801692000 n14 [INFO: BC        ] GEN id=14 seq=5 k=H e=2
+1802643020 n3 [INFO: BC        ] GEN id=3 seq=8 k=H e=2
+1802644020 n3 [INFO: BC        ] TX id=3 seq=8 k=H e=2 'i=3 s=8 k=H e=2 t=3.8'
+1803274000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+1803274000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1803505064 n1 [INFO: BC        ] REG i=3 s=8 k=H e=2 t=3.8 hops=1 mid=24593 n=197
+1805714128 n10 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+1806525320 n1 [INFO: BC        ] REG i=12 s=3 k=H e=2 p=0 hops=4 mid=50130 n=198
+1808035064 n1 [INFO: BC        ] REG i=3 s=8 k=H e=2 t=3.8 hops=1 mid=24593 n=199
+1809240000 n9 [INFO: BC        ] GEN id=9 seq=9 k=H e=4
+1810765000 n2 [INFO: BC        ] GEN id=2 seq=8 k=H e=2
+1810766000 n2 [INFO: BC        ] TX id=2 seq=8 k=H e=2 'i=2 s=8 k=H e=2 t=3.7'
+1811055064 n1 [INFO: BC        ] REG i=2 s=8 k=H e=2 t=3.7 hops=1 mid=48017 n=200
+1811064136 n2 [INFO: BC        ] RX id=2 seq=8 code=2.04
+1811137000 n11 [INFO: BC        ] GEN id=11 seq=4 k=H e=1
+1811138000 n11 [INFO: BC        ] TX id=11 seq=4 k=H e=1 'i=11 s=4 k=H e=1 t=7.3'
+1813366000 n4 [WARN: RPL       ] local repair (DAO max rtx)
+1813366000 n4 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1814971000 n9 [WARN: coap      ] Server not responding giving up...
+1814971000 n9 [INFO: BC        ] TIMEOUT id=9 seq=8
+1815241000 n9 [INFO: BC        ] TX id=9 seq=9 k=H e=4 'i=9 s=9 k=H e=4 p=0'
+1815585288 n1 [INFO: BC        ] REG i=9 s=8 k=N e=4 p=0 hops=5 mid=49306 n=201
+1815907000 n8 [INFO: BC        ] GEN id=8 seq=7 k=H e=2
+1815908000 n8 [INFO: BC        ] TX id=8 seq=7 k=H e=2 'i=8 s=7 k=H e=2 t=3.3'
+1816541000 n13 [INFO: BC        ] GEN id=13 seq=7 k=H e=2
+1816542000 n13 [INFO: BC        ] TX id=13 seq=7 k=H e=2 'i=13 s=7 k=H e=2 p=0'
+1817095064 n1 [INFO: BC        ] REG i=3 s=8 k=H e=2 t=3.8 hops=1 mid=24593 n=202
+1819505000 n7 [INFO: BC        ] GEN id=7 seq=8 k=H e=2
+1819506000 n7 [INFO: BC        ] TX id=7 seq=8 k=H e=2 'i=7 s=8 k=H e=2 t=2.1'
+1819971000 n4 [INFO: BC        ] GEN id=4 seq=6 k=H e=0
+1819999000 n12 [INFO: BC        ] GEN id=12 seq=4 k=H e=2
+1820000000 n12 [INFO: BC        ] TX id=12 seq=4 k=H e=2 'i=12 s=4 k=H e=2 p=0'
+1820145320 n4 [ERR : TCP/IP    ] output: destination off-link and no default route
+1820145320 n4 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1821644136 n3 [INFO: BC        ] RX id=3 seq=8 code=2.04
+1821815000 n6 [INFO: BC        ] GEN id=6 seq=9 k=H e=4
+1821816000 n6 [INFO: BC        ] TX id=6 seq=9 k=H e=4 'i=6 s=9 k=H e=4 p=0'
+1823165320 n4 [ERR : TCP/IP    ] output: destination off-link and no default route
+1823165320 n4 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1827665384 n1 [INFO: BC        ] REG i=11 s=4 k=H e=1 t=7.3 hops=5 mid=55201 n=203
+1828065000 n5 [INFO: BC        ] GEN id=5 seq=5 k=H e=0
+1828066000 n5 [INFO: BC        ] TX id=5 seq=5 k=H e=0 'i=5 s=5 k=H e=0 t=2.3'
+1829175352 n1 [INFO: BC        ] REG i=8 s=7 k=H e=2 t=3.3 hops=3 mid=14867 n=204
+1830342000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1830342000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1830685384 n1 [INFO: BC        ] REG i=11 s=4 k=H e=1 t=7.3 hops=5 mid=55201 n=205
+1830715320 n4 [ERR : TCP/IP    ] output: destination off-link and no default route
+1830715320 n4 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1832195352 n1 [INFO: BC        ] REG i=8 s=7 k=H e=2 t=3.3 hops=3 mid=14867 n=206
+1833705288 n1 [INFO: BC        ] REG i=9 s=9 k=H e=4 p=0 hops=3 mid=49307 n=207
+1838235352 n1 [INFO: BC        ] REG i=5 s=5 k=H e=0 t=2.3 hops=2 mid=32629 n=208
+1841255352 n1 [INFO: BC        ] REG i=5 s=5 k=H e=0 t=2.3 hops=2 mid=32629 n=209
+1842765320 n1 [INFO: BC        ] REG i=12 s=4 k=H e=2 p=0 hops=4 mid=50131 n=210
+1844275320 n1 [INFO: BC        ] REG i=12 s=4 k=H e=2 p=0 hops=4 mid=50131 n=211
+1844305320 n4 [ERR : TCP/IP    ] output: destination off-link and no default route
+1844305320 n4 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1845624128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1847295384 n1 [INFO: BC        ] REG i=11 s=4 k=H e=1 t=7.3 hops=5 mid=55201 n=212
+1848805352 n1 [INFO: BC        ] REG i=5 s=5 k=H e=0 t=2.3 hops=2 mid=32629 n=213
+1854845352 n1 [INFO: BC        ] REG i=8 s=7 k=H e=2 t=3.3 hops=3 mid=14867 n=214
+1856355320 n1 [INFO: BC        ] REG i=12 s=4 k=H e=2 p=0 hops=4 mid=50131 n=215
+1857865352 n1 [INFO: BC        ] REG i=8 s=7 k=H e=2 t=3.3 hops=3 mid=14867 n=216
+1860065000 n5 [INFO: BC        ] EN id=5 t=1860 cpu=1860000000 lpm=0 tx=2054880 rx=55409112 tot=1860000000
+1860137000 n11 [INFO: BC        ] EN id=11 t=1860 cpu=1860000000 lpm=0 tx=1144448 rx=280203788 tot=1860000000
+1860240000 n9 [INFO: BC        ] EN id=9 t=1860 cpu=1860000000 lpm=0 tx=1146496 rx=102147924 tot=1860000000
+1860302000 n10 [INFO: BC        ] EN id=10 t=1860 cpu=1860000000 lpm=0 tx=384256 rx=292803616 tot=1860000000
+1860505000 n7 [INFO: BC        ] EN id=7 t=1860 cpu=1860000000 lpm=0 tx=824736 rx=129223960 tot=1860000000
+1860541000 n13 [INFO: BC        ] EN id=13 t=1860 cpu=1860000000 lpm=0 tx=337408 rx=90948356 tot=1860000000
+1860549000 n1 [INFO: BC        ] EN id=1 t=1860 cpu=1860000000 lpm=0 tx=1491872 rx=6316836 tot=1860000000
+1860642000 n3 [INFO: BC        ] EN id=3 t=1860 cpu=1860000000 lpm=0 tx=1955904 rx=15287168 tot=1860000000
+1860692000 n14 [INFO: BC        ] EN id=14 t=1860 cpu=1860000000 lpm=0 tx=426368 rx=341389812 tot=1860000000
+1860765000 n2 [INFO: BC        ] EN id=2 t=1860 cpu=1860000000 lpm=0 tx=1861344 rx=15123416 tot=1860000000
+1860815000 n6 [INFO: BC        ] EN id=6 t=1860 cpu=1860000000 lpm=0 tx=806272 rx=50060660 tot=1860000000
+1860885384 n1 [INFO: BC        ] REG i=11 s=4 k=H e=1 t=7.3 hops=5 mid=55201 n=217
+1860907000 n8 [INFO: BC        ] EN id=8 t=1860 cpu=1860000000 lpm=0 tx=2007136 rx=254534624 tot=1860000000
+1860974128 n4 [INFO: BC        ] EN id=4 t=1860 cpu=1860003128 lpm=0 tx=1512448 rx=80815212 tot=1860003128
+1860999000 n12 [INFO: BC        ] EVT id=12 ev=3 tipo=APERTURA val=1
+1860999000 n12 [INFO: BC        ] GEN id=12 seq=5 k=A e=3
+1860999000 n12 [INFO: BC        ] EN id=12 t=1860 cpu=1860000000 lpm=0 tx=685600 rx=383103608 tot=1860000000
+1862395320 n1 [INFO: BC        ] REG i=12 s=4 k=H e=2 p=0 hops=4 mid=50131 n=218
+1866522000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+1866522000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1866925352 n1 [INFO: BC        ] REG i=5 s=5 k=H e=0 t=2.3 hops=2 mid=32629 n=219
+1872965352 n1 [INFO: BC        ] REG i=8 s=7 k=H e=2 t=3.3 hops=3 mid=14867 n=220
+1872995672 n4 [ERR : TCP/IP    ] output: destination off-link and no default route
+1872995672 n4 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1874505320 n4 [ERR : TCP/IP    ] output: destination off-link and no default route
+1874505320 n4 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1875985320 n1 [INFO: BC        ] REG i=12 s=4 k=H e=2 p=0 hops=4 mid=50131 n=221
+1877525672 n4 [ERR : TCP/IP    ] output: destination off-link and no default route
+1877525672 n4 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1879005384 n1 [INFO: BC        ] REG i=11 s=4 k=H e=1 t=7.3 hops=5 mid=55201 n=222
+1882025288 n1 [INFO: BC        ] REG i=6 s=9 k=H e=4 p=0 hops=3 mid=54099 n=223
+1882074680 n6 [INFO: BC        ] RX id=6 seq=9 code=2.04
+1889575288 n1 [INFO: BC        ] REG i=9 s=9 k=H e=4 p=0 hops=4 mid=49307 n=224
+1891674128 n10 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+1895615352 n1 [INFO: BC        ] REG i=5 s=5 k=H e=0 t=2.3 hops=2 mid=32629 n=225
+1897814128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1898239000 n2 [WARN: RPL       ] local repair (DAO max rtx)
+1898243020 n2 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1901655320 n1 [INFO: BC        ] REG i=13 s=7 k=H e=2 p=0 hops=3 mid=36884 n=226
+1903954128 n2 [WARN: RPL       ] found parent: fe80::206:6:6:6, staying in DAG
+1904675320 n1 [INFO: BC        ] REG i=13 s=7 k=H e=2 p=0 hops=3 mid=36884 n=227
+1910715320 n1 [INFO: BC        ] REG i=13 s=7 k=H e=2 p=0 hops=3 mid=36884 n=228
+1913779000 n8 [WARN: coap      ] Server not responding giving up...
+1913779000 n8 [INFO: BC        ] TIMEOUT id=8 seq=7
+1913810000 n12 [WARN: coap      ] Server not responding giving up...
+1913810000 n12 [INFO: BC        ] TIMEOUT id=12 seq=4
+1914000000 n12 [INFO: BC        ] TX id=12 seq=5 k=A e=3 'i=12 s=5 k=A e=3 p=1'
+1915398000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1915398000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1919805960 n4 [ERR : TCP/IP    ] output: destination off-link and no default route
+1919805960 n4 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1920065000 n5 [INFO: BC        ] EN id=5 t=1920 cpu=1920000000 lpm=0 tx=2164928 rx=55665784 tot=1920000000
+1920137000 n11 [INFO: BC        ] EVT id=11 ev=2 tipo=TEMP_OK val=54
+1920137000 n11 [INFO: BC        ] GEN id=11 seq=5 k=N e=2
+1920137000 n11 [INFO: BC        ] EN id=11 t=1920 cpu=1920000000 lpm=0 tx=1163840 rx=280428316 tot=1920000000
+1920240000 n9 [INFO: BC        ] EN id=9 t=1920 cpu=1920000000 lpm=0 tx=1175776 rx=102369772 tot=1920000000
+1920302000 n10 [INFO: BC        ] EVT id=10 ev=2 tipo=TEMP_OK val=54
+1920302000 n10 [INFO: BC        ] GEN id=10 seq=2 k=N e=2
+1920302000 n10 [INFO: BC        ] EN id=10 t=1920 cpu=1920000000 lpm=0 tx=397792 rx=292996960 tot=1920000000
+1920505000 n7 [INFO: BC        ] EN id=7 t=1920 cpu=1920000000 lpm=0 tx=857248 rx=129435844 tot=1920000000
+1920541000 n13 [INFO: BC        ] EN id=13 t=1920 cpu=1920000000 lpm=0 tx=362112 rx=91177400 tot=1920000000
+1920549000 n1 [INFO: BC        ] EN id=1 t=1920 cpu=1920000000 lpm=0 tx=1523808 rx=6527324 tot=1920000000
+1920642000 n3 [INFO: BC        ] EN id=3 t=1920 cpu=1920000000 lpm=0 tx=2044640 rx=15558860 tot=1920000000
+1920692000 n14 [INFO: BC        ] EN id=14 t=1920 cpu=1920000000 lpm=0 tx=459616 rx=341594900 tot=1920000000
+1920765000 n2 [INFO: BC        ] EN id=2 t=1920 cpu=1920000000 lpm=0 tx=1948096 rx=15361412 tot=1920000000
+1920815000 n6 [INFO: BC        ] EN id=6 t=1920 cpu=1920000000 lpm=0 tx=854400 rx=50283156 tot=1920000000
+1920907000 n8 [INFO: BC        ] EN id=8 t=1920 cpu=1920000000 lpm=0 tx=2090368 rx=254779940 tot=1920000000
+1920971000 n4 [INFO: BC        ] EN id=4 t=1920 cpu=1920000000 lpm=0 tx=1519360 rx=80995240 tot=1920000000
+1920999000 n12 [INFO: BC        ] EVT id=12 ev=4 tipo=CIERRE val=0
+1920999000 n12 [INFO: BC        ] GEN id=12 seq=6 k=N e=4
+1920999000 n12 [INFO: BC        ] EN id=12 t=1920 cpu=1920000000 lpm=0 tx=737216 rx=383328800 tot=1920000000
+1921285320 n1 [INFO: BC        ] REG i=12 s=5 k=A e=3 p=1 hops=4 mid=50132 n=229
+1923844000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+1923844000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1924674000 n13 [WARN: coap      ] Server not responding giving up...
+1924674000 n13 [INFO: BC        ] TIMEOUT id=13 seq=7
+1925313000 n7 [WARN: coap      ] Server not responding giving up...
+1925313000 n7 [INFO: BC        ] TIMEOUT id=7 seq=8
+1927353020 n4 [WARN: RPL       ] local repair (TSCH leaving)
+1929099000 n2 [WARN: RPL       ] local repair (DAO max rtx)
+1929099000 n2 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1930585000 n11 [WARN: coap      ] Server not responding giving up...
+1930585000 n11 [INFO: BC        ] TIMEOUT id=11 seq=4
+1931138000 n11 [INFO: BC        ] TX id=11 seq=5 k=N e=2 'i=11 s=5 k=N e=2 t=5.4'
+1931855320 n1 [INFO: BC        ] REG i=13 s=7 k=H e=2 p=0 hops=3 mid=36884 n=230
+1931977000 n4 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+1934875320 n1 [INFO: BC        ] REG i=13 s=7 k=H e=2 p=0 hops=3 mid=36884 n=231
+1935072000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+1935072000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1939485672 n9 [ERR : TCP/IP    ] output: destination off-link and no default route
+1939485672 n9 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+1942542000 n6 [WARN: RPL       ] local repair (DAO max rtx)
+1942542000 n6 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1944035000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+1944035000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1945445320 n1 [INFO: BC        ] REG i=12 s=5 k=A e=3 p=1 hops=4 mid=50132 n=232
+1946955320 n1 [INFO: BC        ] REG i=12 s=5 k=A e=3 p=1 hops=4 mid=50132 n=233
+1949975384 n1 [INFO: BC        ] REG i=11 s=5 k=N e=2 t=5.4 hops=5 mid=55202 n=234
+1953381000 n9 [WARN: coap      ] Server not responding giving up...
+1953381000 n9 [INFO: BC        ] TIMEOUT id=9 seq=9
+1960843000 n5 [WARN: coap      ] Server not responding giving up...
+1960843000 n5 [INFO: BC        ] TIMEOUT id=5 seq=5
+1962055384 n1 [INFO: BC        ] REG i=11 s=5 k=N e=2 t=5.4 hops=5 mid=55202 n=235
+1965115960 n6 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+1965354128 n2 [WARN: RPL       ] found parent: fe80::203:3:3:3, staying in DAG
+1968095320 n1 [INFO: BC        ] REG i=12 s=5 k=A e=3 p=1 hops=4 mid=50132 n=236
+1969605384 n1 [INFO: BC        ] REG i=11 s=5 k=N e=2 t=5.4 hops=5 mid=55202 n=237
+1974564128 n9 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+1974564128 n10 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+1980065000 n5 [INFO: BC        ] EN id=5 t=1980 cpu=1980000000 lpm=0 tx=2263104 rx=55908616 tot=1980000000
+1980137000 n11 [INFO: BC        ] EN id=11 t=1980 cpu=1980000000 lpm=0 tx=1201888 rx=280652760 tot=1980000000
+1980240000 n9 [INFO: BC        ] EN id=9 t=1980 cpu=1980000000 lpm=0 tx=1211040 rx=102563964 tot=1980000000
+1980302000 n10 [INFO: BC        ] EN id=10 t=1980 cpu=1980000000 lpm=0 tx=401472 rx=293176656 tot=1980000000
+1980505000 n7 [INFO: BC        ] EN id=7 t=1980 cpu=1980000000 lpm=0 tx=896736 rx=129647176 tot=1980000000
+1980541000 n13 [INFO: BC        ] EN id=13 t=1980 cpu=1980000000 lpm=0 tx=372192 rx=91399192 tot=1980000000
+1980549000 n1 [INFO: BC        ] EN id=1 t=1980 cpu=1980000000 lpm=0 tx=1591424 rx=6718224 tot=1980000000
+1980642000 n3 [INFO: BC        ] EN id=3 t=1980 cpu=1980000000 lpm=0 tx=2160384 rx=15806944 tot=1980000000
+1980692000 n14 [INFO: BC        ] EN id=14 t=1980 cpu=1980000000 lpm=0 tx=461696 rx=341766236 tot=1980000000
+1980765000 n2 [INFO: BC        ] EN id=2 t=1980 cpu=1980000000 lpm=0 tx=1966720 rx=15557164 tot=1980000000
+1980815000 n6 [INFO: BC        ] EN id=6 t=1980 cpu=1980000000 lpm=0 tx=890720 rx=50496928 tot=1980000000
+1980907000 n8 [INFO: BC        ] EN id=8 t=1980 cpu=1980000000 lpm=0 tx=2176736 rx=255039692 tot=1980000000
+1980971000 n4 [INFO: BC        ] EN id=4 t=1980 cpu=1980000000 lpm=0 tx=1528032 rx=87829120 tot=1980000000
+1980999000 n12 [INFO: BC        ] EN id=12 t=1980 cpu=1980000000 lpm=0 tx=794912 rx=383566376 tot=1980000000
+1983233688 n4 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+1983305960 n7 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+1988957000 n2 [WARN: RPL       ] local repair (DAO max rtx)
+1988957000 n2 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1989177000 n6 [WARN: RPL       ] local repair (DAO max rtx)
+1989177000 n6 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+1989273432 n5 [WARN: 6LoWPAN   ] input: empty packet
+1989914128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+1999834000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+1999834000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2002898000 n4 [WARN: RPL       ] local repair (DAO max rtx)
+2002898000 n4 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2005264128 n4 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+2005264128 n6 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+2006065000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+2006065000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2006075000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+2006075000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2012676000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+2012676000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2023684128 n7 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+2023684128 n9 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+2023684128 n10 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+2025475320 n1 [INFO: BC        ] REG i=12 s=5 k=A e=3 p=1 hops=4 mid=50132 n=238
+2025576000 n4 [WARN: RPL       ] local repair (DAO max rtx)
+2025576000 n4 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2026596000 n12 [WARN: coap      ] Server not responding giving up...
+2026596000 n12 [INFO: BC        ] TIMEOUT id=12 seq=5
+2027000000 n12 [INFO: BC        ] TX id=12 seq=6 k=N e=4 'i=12 s=6 k=N e=4 p=0'
+2029824128 n14 [WARN: RPL       ] found parent: fe80::208:8:8:8, staying in DAG
+2032028000 n6 [WARN: RPL       ] local repair (DAO max rtx)
+2032028000 n6 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2040065000 n5 [INFO: BC        ] EN id=5 t=2040 cpu=2040000000 lpm=0 tx=2352672 rx=56170268 tot=2040000000
+2040137000 n11 [INFO: BC        ] EN id=11 t=2040 cpu=2040000000 lpm=0 tx=1242240 rx=280888604 tot=2040000000
+2040240000 n9 [INFO: BC        ] EN id=9 t=2040 cpu=2040000000 lpm=0 tx=1240608 rx=102787992 tot=2040000000
+2040302000 n10 [INFO: BC        ] EN id=10 t=2040 cpu=2040000000 lpm=0 tx=428320 rx=293385800 tot=2040000000
+2040505000 n7 [INFO: BC        ] EN id=7 t=2040 cpu=2040000000 lpm=0 tx=937408 rx=129867108 tot=2040000000
+2040541000 n13 [INFO: BC        ] EN id=13 t=2040 cpu=2040000000 lpm=0 tx=376672 rx=91619760 tot=2040000000
+2040549000 n1 [INFO: BC        ] EN id=1 t=2040 cpu=2040000000 lpm=0 tx=1672768 rx=6913288 tot=2040000000
+2040642000 n3 [INFO: BC        ] EN id=3 t=2040 cpu=2040000000 lpm=0 tx=2284672 rx=16061964 tot=2040000000
+2040692000 n14 [INFO: BC        ] EN id=14 t=2040 cpu=2040000000 lpm=0 tx=491680 rx=341968500 tot=2040000000
+2040765000 n2 [INFO: BC        ] EN id=2 t=2040 cpu=2040000000 lpm=0 tx=1972256 rx=15740616 tot=2040000000
+2040815000 n6 [INFO: BC        ] EN id=6 t=2040 cpu=2040000000 lpm=0 tx=905728 rx=50699924 tot=2040000000
+2040907000 n8 [INFO: BC        ] EN id=8 t=2040 cpu=2040000000 lpm=0 tx=2261312 rx=255283540 tot=2040000000
+2040971000 n4 [INFO: BC        ] EN id=4 t=2040 cpu=2040000000 lpm=0 tx=1568640 rx=88051436 tot=2040000000
+2040999000 n12 [INFO: BC        ] EN id=12 t=2040 cpu=2040000000 lpm=0 tx=867968 rx=383821756 tot=2040000000
+2045914000 n9 [WARN: RPL       ] local repair (DAO max rtx)
+2045914000 n9 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2046832000 n7 [WARN: RPL       ] local repair (DAO max rtx)
+2046832000 n7 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2050424000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+2050424000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2051683000 n14 [WARN: RPL       ] local repair (DAO max rtx)
+2051683000 n14 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2069216000 n11 [WARN: coap      ] Server not responding giving up...
+2069216000 n11 [INFO: BC        ] TIMEOUT id=11 seq=5
+2072804128 n10 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+2087412000 n8 [WARN: RPL       ] local repair (DAO max rtx)
+2087412000 n8 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2094291888 n2 [WARN: RPL       ] local repair (TSCH leaving)
+2095213000 n10 [WARN: RPL       ] local repair (DAO max rtx)
+2095213000 n10 [WARN: RPL       ] no parent, scheduling periodic DIS, will leave if no parent is found
+2100065000 n5 [INFO: BC        ] EN id=5 t=2100 cpu=2100000000 lpm=0 tx=2494912 rx=56425528 tot=2100000000
+2100137000 n11 [INFO: BC        ] EN id=11 t=2100 cpu=2100000000 lpm=0 tx=1313472 rx=281134748 tot=2100000000
+2100240000 n9 [INFO: BC        ] EN id=9 t=2100 cpu=2100000000 lpm=0 tx=1246176 rx=102960612 tot=2100000000
+2100302000 n10 [INFO: BC        ] EN id=10 t=2100 cpu=2100000000 lpm=0 tx=435648 rx=293592672 tot=2100000000
+2100505000 n7 [INFO: BC        ] EN id=7 t=2100 cpu=2100000000 lpm=0 tx=947680 rx=130045232 tot=2100000000
+2100541000 n13 [INFO: BC        ] EN id=13 t=2100 cpu=2100000000 lpm=0 tx=383872 rx=91838160 tot=2100000000
+2100549000 n1 [INFO: BC        ] EN id=1 t=2100 cpu=2100000000 lpm=0 tx=1755808 rx=7092700 tot=2100000000
+2100642000 n3 [INFO: BC        ] EN id=3 t=2100 cpu=2100000000 lpm=0 tx=2414752 rx=16301708 tot=2100000000
+2100692000 n14 [INFO: BC        ] EN id=14 t=2100 cpu=2100000000 lpm=0 tx=503200 rx=342159180 tot=2100000000
+2100765000 n2 [INFO: BC        ] EN id=2 t=2100 cpu=2100000000 lpm=0 tx=1974336 rx=22362976 tot=2100000000
+2100815000 n6 [INFO: BC        ] EN id=6 t=2100 cpu=2100000000 lpm=0 tx=907808 rx=50868276 tot=2100000000
+2100907000 n8 [INFO: BC        ] EN id=8 t=2100 cpu=2100000000 lpm=0 tx=2360192 rx=255513696 tot=2100000000
+2100971000 n4 [INFO: BC        ] EN id=4 t=2100 cpu=2100000000 lpm=0 tx=1570176 rx=88216488 tot=2100000000
+2100999000 n12 [INFO: BC        ] EN id=12 t=2100 cpu=2100000000 lpm=0 tx=921920 rx=384051236 tot=2100000000
+2101692000 n14 [INFO: BC        ] GEN id=14 seq=6 k=H e=2
+2102642000 n3 [INFO: BC        ] GEN id=3 seq=9 k=H e=2
+2102643000 n3 [INFO: BC        ] TX id=3 seq=9 k=H e=2 'i=3 s=9 k=H e=2 t=3.8'
+2103504128 n4 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+2103504128 n6 [WARN: RPL       ] found parent: fe80::205:5:5:5, staying in DAG
+2103995064 n1 [INFO: BC        ] REG i=3 s=9 k=H e=2 t=3.8 hops=1 mid=24594 n=239
+2104014136 n3 [INFO: BC        ] RX id=3 seq=9 code=2.04
+2104065960 n8 [ERR : TCP/IP    ] output: destination off-link and no default route
+2104065960 n8 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+2104236000 n2 [WARN: 6LoWPAN   ] output: failed to calculate payload size - dropping packet
+2105575288 n8 [ERR : TCP/IP    ] output: destination off-link and no default route
+2105575288 n8 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+2107085960 n8 [ERR : TCP/IP    ] output: destination off-link and no default route
+2107085960 n8 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+2108595960 n8 [ERR : TCP/IP    ] output: destination off-link and no default route
+2108595960 n8 [WARN: TCP/IP    ] output: No next-hop found, dropping packet
+2109240000 n9 [INFO: BC        ] GEN id=9 seq=10 k=H e=4
+2109644128 n7 [WARN: RPL       ] significant rank update 892->1520
+2109644128 n7 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+2109644128 n8 [WARN: RPL       ] significant rank update 938->1540
+2109644128 n8 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+2109644128 n9 [WARN: RPL       ] significant rank update 1052->1627
+2109644128 n9 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+2109644128 n10 [WARN: RPL       ] found parent: fe80::20c:c:c:c, staying in DAG
+2110765000 n2 [INFO: BC        ] GEN id=2 seq=9 k=H e=2
+--- fin: tiempo simulado 2110765000 us
+TEST OK
+Test ended at simulation time: 2110765000

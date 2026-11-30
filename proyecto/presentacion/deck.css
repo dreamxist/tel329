@@ -1,0 +1,240 @@
+/* deck.css · estilos propios del deck. Se carga después de marca.css (la paleta y la fuente del proyecto) y base.css
+   (las clases comunes a las plantillas); ninguno de los dos se edita desde acá.
+   Ningún color ni fuente escrito a mano: todo sale de las variables de marca.css; los tonos intermedios se mezclan
+   con color-mix sobre ellas. Tonos de lámina: lamina--oscura (portada y cierre, sobre --deep), lamina--gris (alterna
+   con blanco, sobre --soft) y lamina--marca (sobre --brand, para una lámina que lo pida).
+   Escritorio: una lámina por pantalla. Teléfono (≤760 px): se lee de corrido. Impresión: una lámina por página apaisada.
+   Regla dura: ningún texto bajo 15 px, sin degradados, sin mayúsculas espaciadas, un acento por lámina. */
+
+html{scroll-snap-type:y proximity}
+body{counter-reset:lamina}
+
+/* ── Lámina ─────────────────────────────────────────────── */
+.lamina{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:64px 0 80px;scroll-snap-align:start;counter-increment:lamina}
+.lamina>.wrap{width:100%;padding:0 56px}
+.lamina::after{content:counter(lamina);position:absolute;right:28px;bottom:22px;font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.lamina[data-num]::after{content:attr(data-num)}
+.lamina--gris{background:var(--soft)}
+.lamina--marca{background:var(--brand);color:var(--on-deep)}
+.lamina--oscura{background:var(--deep);color:var(--on-deep)}
+.lamina--marca::after,.lamina--oscura::after{color:var(--on-deep-muted)}
+
+.kicker{font-size:16px;font-weight:700;color:var(--brand);margin:0 0 14px}
+.lamina h1,.lamina h2{text-wrap:balance}
+.lamina h2{font-size:clamp(30px,3.3vw,46px);max-width:32ch;margin-bottom:16px}
+.bajada{font-size:clamp(18px,1.6vw,21px);line-height:1.5;color:var(--muted);max-width:62ch;margin:0}
+.lamina h2+.bajada{margin-top:4px}
+.pieza{margin-top:40px}
+.fuente{font-size:15px;color:var(--muted);margin:20px 0 0;max-width:80ch}
+.lamina--oscura .kicker{color:var(--accent)}
+.lamina--oscura .bajada,.lamina--oscura .fuente{color:var(--on-deep-muted)}
+
+/* ── 1 · Portada ────────────────────────────────────────── */
+/* La marca sobre el fondo oscuro, sin la píldora: la lámina ya es oscura. */
+.lamina .marca{padding:0;border-radius:0;background:none}
+.portada__marca{margin-bottom:56px}
+.portada__marca img{width:36px;height:36px}
+.portada__marca b{font-size:21px}
+.portada__marca i{font-size:10px}
+.lamina--marca h1,.lamina--oscura h1{font-size:clamp(38px,4.6vw,64px);font-weight:800;max-width:22ch}
+.portada__cifras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:56px}
+.portada__cifras>div{border-top:1px solid color-mix(in srgb,var(--on-deep) 40%,transparent);padding-top:18px}
+.portada__v{font:700 clamp(36px,3.8vw,54px)/1 var(--fuente);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.portada__l{margin-top:12px;font-size:16px;line-height:1.45}
+.portada__l b{display:block}
+.portada__l span{color:var(--on-deep-muted)}
+.portada__meta{display:flex;flex-wrap:wrap;gap:6px 28px;margin:48px 0 0;font-size:16px;color:var(--on-deep-muted)}
+
+/* ── 2 · La respuesta primero ───────────────────────────── */
+.mensajes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.mensaje{display:flex;flex-direction:column;gap:18px;padding:28px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);color:var(--ink);text-decoration:none;transition:border-color .15s}
+.mensaje:hover,.mensaje:focus-visible{border-color:var(--brand)}
+.mensaje:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.mensaje__n{width:36px;height:36px;border-radius:50%;background:var(--brand);color:var(--on-deep);display:grid;place-items:center;font-weight:700;font-size:16px}
+.mensaje__t{font:600 clamp(21px,1.8vw,25px)/1.3 var(--fuente);letter-spacing:-.01em;margin:0;flex:1}
+.mensaje__ir{font-size:16px;font-weight:700;color:var(--brand)}
+
+/* ── Columnas: texto + pieza ────────────────────────────── */
+.duo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.duo--grafico{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:48px;align-items:start}
+.lista{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+.lista li{position:relative;padding-left:24px}
+.lista li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:color-mix(in srgb,var(--muted) 45%,var(--paper))}
+.lista b{display:block}
+
+/* ── 3 · Pantalla (marco de captura) ────────────────────── */
+.pantalla{margin:0}
+.pantalla__marco{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper);box-shadow:0 18px 40px -22px color-mix(in srgb,var(--deep) 35%,transparent)}
+.pantalla__barra{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--soft);border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}
+.pantalla__barra i{width:10px;height:10px;border-radius:50%;background:color-mix(in srgb,var(--muted) 30%,var(--paper))}
+.pantalla__barra span{margin-left:8px}
+.pantalla img{display:block;width:100%;height:auto}
+.pantalla figcaption{margin-top:12px;font-size:15px;color:var(--muted)}
+.pantalla figcaption b{color:var(--ink)}
+/* Maqueta dibujada en CSS: se reemplaza por <img src="captura.jpg" alt="…"> con datos cambiados. */
+.maqueta{display:flex;flex-direction:column;gap:14px;padding:22px 24px 28px;background:var(--soft);min-height:340px}
+.maqueta i{display:block;height:12px;border-radius:6px;background:color-mix(in srgb,var(--muted) 30%,var(--paper));width:var(--w,100%)}
+.maqueta__cab{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.maqueta__cab .maqueta__avatar{width:36px;height:36px;border-radius:50%;flex:none}
+.maqueta__cab i:last-child{width:34%}
+.maqueta__burbuja{display:grid;gap:9px;max-width:74%;padding:14px 16px;border-radius:12px;border-top-left-radius:2px;background:var(--paper);align-self:flex-start}
+.maqueta__burbuja--yo{align-self:flex-end;border-top-left-radius:12px;border-top-right-radius:2px;background:var(--brand-soft)}
+.maqueta__boton{justify-self:start;margin-top:6px;padding:8px 18px;border-radius:999px;background:var(--brand);color:var(--on-deep);font-size:15px;font-weight:700}
+
+/* ── 4 · Cifra con contexto ─────────────────────────────── */
+.cifra-grande{display:grid;grid-template-columns:auto minmax(0,1fr);gap:72px;align-items:center}
+.cifra-grande__v{font:800 clamp(120px,14vw,210px)/.9 var(--fuente);color:var(--brand);font-variant-numeric:tabular-nums;letter-spacing:-.04em;white-space:nowrap}
+.cifra-grande__v small{font-size:.45em;letter-spacing:0}
+.comparar{display:grid;gap:14px;margin:0 0 28px}
+.comparar__fila{display:grid;grid-template-columns:120px minmax(0,1fr) 64px;gap:16px;align-items:center;font-size:16px}
+.comparar__fila b{text-align:right;font-variant-numeric:tabular-nums}
+.comparar__pista{height:14px;border-radius:7px;background:var(--line);overflow:hidden}
+.comparar__pista i{display:block;height:100%;width:var(--v);border-radius:7px;background:color-mix(in srgb,var(--brand) 35%,var(--paper))}
+.comparar__fila--foco .comparar__pista i{background:var(--brand)}
+.cifra-grande .nota{border-color:var(--line);margin:0}
+.cifra-grande .nota b{display:block;margin-bottom:4px}
+
+/* ── 5 · Gráfico con explicación ────────────────────────── */
+.grafico{padding:24px 24px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.grafico h3{font-size:19px;margin-bottom:4px}
+.grafico p{font-size:16px;color:var(--muted);margin:0 0 12px}
+.grafico__lienzo{position:relative;height:340px}
+.explica{list-style:none;padding:0;margin:0;display:grid;gap:22px}
+.explica li{padding-left:18px;border-left:3px solid var(--line)}
+.explica b{display:block;font-size:18px;margin-bottom:4px}
+.explica span{color:var(--muted)}
+
+/* ── 6 · Línea de tiempo ────────────────────────────────── */
+.hitos{list-style:none;padding:0;margin-bottom:0;display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));gap:24px;position:relative}
+.hitos::before{content:"";position:absolute;left:11px;right:11px;top:10px;height:2px;background:var(--line)}
+.hito{position:relative;padding-top:44px;display:flex;flex-direction:column;align-items:flex-start}
+.hito::before{content:"";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:var(--paper);border:2px solid color-mix(in srgb,var(--muted) 45%,var(--paper))}
+.hito--listo::before{background:var(--ok);border-color:var(--ok)}
+.hito--curso::before{background:var(--brand);border-color:var(--brand);box-shadow:0 0 0 6px var(--brand-soft)}
+.hito__fecha{font-size:16px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.hito h3{font-size:20px;margin:6px 0 8px}
+.hito p{font-size:16px;color:var(--muted);margin:0 0 14px;flex:1}
+
+/* ── 7 · Tabla agrupada ─────────────────────────────────── */
+.tabla--grupos{font-size:17px}
+.tabla--grupos th{padding:10px 12px}
+.tabla--grupos td{padding:10px 12px;line-height:1.45}
+.tabla--grupos tr.grupo td{padding:18px 12px 6px;border-bottom:2px solid var(--ink);font:700 19px/1.3 var(--fuente);color:var(--ink);text-align:left;white-space:normal}
+.tabla--grupos tbody tr.grupo:first-child td{padding-top:6px}
+.tabla--grupos td:first-child{white-space:nowrap;color:var(--muted);font-size:16px;font-weight:700}
+.tabla--grupos td small{display:block;color:var(--muted);font-size:16px}
+.tabla--grupos td:last-child,.tabla--grupos th:last-child{text-align:right;white-space:nowrap}
+.lamina--gris .tabla td,.lamina--gris .tabla th{border-color:var(--line)}
+
+/* ── 8 · Antes y después ────────────────────────────────── */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.vs>div{border-radius:var(--r);padding:36px}
+.vs__antes{background:var(--soft)}
+.vs__ahora{background:var(--brand);color:var(--on-deep)}
+.vs__tag{display:block;font-size:16px;font-weight:700;color:var(--muted);margin-bottom:14px}
+.vs__ahora .vs__tag{color:var(--on-deep)}
+.vs__frase{font:600 clamp(22px,2.1vw,28px)/1.3 var(--fuente);letter-spacing:-.01em;margin:0 0 28px}
+.vs__datos{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px;align-items:baseline;margin:0}
+.vs__datos dt{font:700 30px/1 var(--fuente);font-variant-numeric:tabular-nums}
+.vs__datos dd{margin:0;font-size:16px}
+
+/* ── 9 · Decisiones que se piden ────────────────────────── */
+.decisiones{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.decision{padding:28px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.decision h3{font-size:22px;margin-bottom:18px}
+.decision dl{margin:0;display:grid;gap:14px}
+.decision dt{font-size:15px;font-weight:700;color:var(--muted)}
+.decision dd{margin:2px 0 0;line-height:1.5}
+.decision__reco{border-left:3px solid var(--brand);padding-left:14px}
+.decision__reco dt{color:var(--brand)}
+
+/* ── 10 · Cierre ────────────────────────────────────────── */
+.lamina--oscura h2{max-width:28ch}
+.siguientes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.siguientes>div{border-top:1px solid color-mix(in srgb,var(--on-deep) 28%,transparent);padding-top:18px}
+.siguientes>.foco{border-top:3px solid var(--accent);padding-top:16px}
+.siguientes h3{color:var(--on-deep);font-size:20px}
+.siguientes p{color:var(--on-deep-muted);margin:0}
+.cierre__pie{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:64px;padding-top:22px;border-top:1px solid color-mix(in srgb,var(--on-deep) 18%,transparent);color:var(--on-deep-muted);font-size:16px}
+
+/* ── Navegación (la crea deck.js) ───────────────────────── */
+.barra{position:fixed;left:0;top:0;height:4px;width:0;background:var(--accent);z-index:20;transition:width .25s}
+.puntos{position:fixed;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:4px;z-index:20}
+.puntos a{position:relative;display:grid;place-items:center;width:26px;height:26px;border-radius:50%}
+.puntos a::before{content:"";width:10px;height:10px;border-radius:50%;background:color-mix(in srgb,var(--muted) 40%,transparent);transition:transform .2s,background .2s}
+.puntos a[aria-current="true"]::before{background:var(--brand);transform:scale(1.3)}
+.puntos a:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.puntos span{position:absolute;right:34px;top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--deep);color:var(--on-deep);font-size:15px;line-height:1.3;padding:6px 12px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .15s}
+.puntos a:hover span,.puntos a:focus-visible span{opacity:1}
+.puntos--oscuro a::before{background:color-mix(in srgb,var(--on-deep) 45%,transparent)}
+.puntos--oscuro a[aria-current="true"]::before{background:var(--on-deep)}
+.puntos--oscuro span{background:var(--paper);color:var(--ink)}
+
+/* Guion (abrir con ?guion): solo kicker y títulos, para leer la historia de corrido. */
+.guion{scroll-snap-type:none}
+.guion .lamina{min-height:0;padding:28px 0;border-bottom:1px solid var(--line)}
+.guion .lamina>.wrap>:not(.kicker):not(h1):not(h2){display:none}
+.guion .puntos{display:none}
+
+/* Entrada: el estado base es visible; deck.js agrega .anima y .entrando y la animación solo corre una vez. */
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.anima .lamina.entrando>.wrap>*{animation:entra .55s cubic-bezier(.2,.7,.2,1) both}
+.anima .lamina.entrando>.wrap>:nth-child(2){animation-delay:.06s}
+.anima .lamina.entrando>.wrap>:nth-child(3){animation-delay:.12s}
+.anima .lamina.entrando>.wrap>:nth-child(n+4){animation-delay:.18s}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .anima .lamina.entrando>.wrap>*{animation:none}
+}
+
+/* ── Teléfono ───────────────────────────────────────────── */
+@media screen and (max-width:760px){
+  html{scroll-snap-type:none}
+  .lamina{min-height:0;display:block;padding:56px 0 68px;scroll-snap-align:none}
+  .lamina>.wrap{padding:0 20px}
+  .lamina::after{right:20px;bottom:22px}
+  .puntos{display:none}
+  .pieza{margin-top:28px}
+  .portada__marca{margin-bottom:40px}
+  .portada__cifras{grid-template-columns:1fr 1fr;gap:24px 20px;margin-top:40px}
+  .mensajes,.duo,.duo--grafico,.cifra-grande,.vs,.decisiones,.siguientes{grid-template-columns:minmax(0,1fr)}
+  .duo,.duo--grafico{gap:32px}
+  .cifra-grande{gap:24px}
+  .cifra-grande__v{font-size:112px}
+  .comparar__fila{grid-template-columns:96px minmax(0,1fr) 52px;gap:12px}
+  .maqueta{min-height:0}
+  .grafico{padding:18px 16px 12px}
+  .grafico__lienzo{height:280px}
+  .hitos{grid-template-columns:minmax(0,1fr);gap:0}
+  .hitos::before{left:10px;right:auto;top:12px;bottom:12px;width:2px;height:auto}
+  .hito{padding:0 0 26px 44px}
+  .vs>div,.decision,.mensaje{padding:24px}
+  .cierre__pie{flex-direction:column;align-items:flex-start;margin-top:44px}
+  /* Tabla → tarjetas: cada td lleva data-label */
+  .lamina .tabla thead{display:none}
+  .lamina .tabla,.lamina .tabla tbody,.lamina .tabla tr,.lamina .tabla td{display:block;width:100%}
+  .lamina .tabla tr{padding:14px 0;border-bottom:1px solid var(--line)}
+  .lamina .tabla td{border:0;padding:2px 0;text-align:left;white-space:normal}
+  .lamina .tabla td[data-label]::before{content:attr(data-label);display:block;color:var(--muted);font-size:15px;font-weight:400}
+  .lamina .tabla td:first-child[data-label]::before{content:none}
+  .lamina .tabla td:last-child{text-align:left;padding-top:8px}
+  .lamina .tabla--grupos tr.grupo{padding:26px 0 8px;border-bottom:2px solid var(--ink)}
+  .lamina .tabla--grupos tbody tr.grupo:first-child{padding-top:0}
+  .lamina .tabla--grupos tr.grupo td{padding:0;border:0;color:var(--ink)}
+}
+
+/* ── Imprimir / PDF: una lámina por página de 13,333 × 7,5 in (16:9) ──
+   Cada lámina se compone a 1600 × 900 y se escala a .8 para que la página se vea igual que la pantalla. */
+@page{size:13.333in 7.5in;margin:0}
+@media print{
+  html{scroll-snap-type:none;scroll-behavior:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .barra,.puntos{display:none!important}
+  .lamina{zoom:.8;height:899px;min-height:0;display:flex;padding:48px 0 64px;break-after:page;break-inside:avoid;overflow:hidden}
+  .lamina:last-of-type{break-after:auto}
+  .lamina>.wrap>*{animation:none!important;opacity:1!important;transform:none!important}
+  .pantalla__marco{box-shadow:none}
+  /* deck.js redibuja el gráfico antes de imprimir; el lienzo se estira al ancho de su caja, que el zoom achica. */
+  .grafico__lienzo canvas{width:100%!important;height:100%!important}
+  .mensaje{transition:none}
+}

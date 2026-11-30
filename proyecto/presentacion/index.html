@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!--
+  Presentación final del proyecto TEL329 · Bajo Cero (máximo 15 minutos, según la rúbrica de la Lección 0):
+    Introducción, 3 a 5 min ........ láminas 1 a 7
+    Video demostrativo, 5 min ...... lámina 8 (assets/demo.mp4 si existe; si no, un marcador)
+    Conclusiones y preguntas, 7 min  láminas 9 a 18, y los anexos A1 a A4 para responder
+  Por defecto el deck es un recorrido: la bodega en 3D va fija detrás (#escenario) y cada lámina es una toma de
+  cámara. data-capa dice cómo va el contenido encima: «lado» (texto a la izquierda, bodega a la derecha), «franja»
+  (título arriba, datos abajo, bodega al medio) o «pizarra» (la cámara vuela hasta un objeto de la bodega, como el
+  camión o el monitor del sink, y sobre él aparece la lámina). La demo es una simulación que se maneja en vivo.
+  Con ?scroll vuelve el deck de scroll y con ?estatico uno sin movimiento, para el PDF.
+  Plantilla «deck» del estándar ZUPAL con la paleta Altiplano, a todo el ancho (proyecto.css).
+  Las cifras salen de datos.js (copia de ../resultados/resumen.json más lo de ../evidencia/resumen.md); cada
+  <span data-r="…"> lo llena resultados.js y, si falta el dato, dice «pendiente». diagramas.js dibuja la topología,
+  la línea de tiempo y el mapa de radio encendida. Las cifras de los títulos van en spans data-r; lo que está escrito
+  a mano (estados del veredicto, «7 veces») sale de las corridas del 30-nov: si se vuelve a correr, revisarlo.
+  Los casos de la lámina de valor salen de ../caso-bodega.md, con sus fuentes. ?guion muestra solo los títulos.
+-->
+<title>Bajo Cero · Red de sensores para la cadena de frío · TEL329</title>
+<meta charset="utf-8">
+<script>(function(){var q=location.search,r=document.documentElement,m=window.matchMedia;if(/[?&](scroll|guion)(=|&|$)/.test(q)||!m('(min-width:761px)').matches)return;r.classList.add('escena');if(!/[?&](estatico|grabar)(=|&|$)/.test(q)&&!m('(prefers-reduced-motion: reduce)').matches)r.classList.add('historia');})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="marca.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="deck.css">
+<link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+<!-- El escenario del recorrido: bodega3d.js monta acá la bodega en 3D, fija detrás de todas las láminas. -->
+<div id="escenario" aria-hidden="true"></div>
+
+<!-- 1 · Portada: el producto -->
+<section class="lamina lamina--oscura" id="portada" data-capa="lado" data-titulo="Bajo Cero">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <p class="hero__kicker">Proyecto final · TEL329 Redes de Sensores Inalámbricas</p>
+        <h1 class="hero__nombre"><img src="logo.svg" alt="">Bajo Cero</h1>
+        <p class="hero__tagline">Sensores a batería que avisan en menos de un segundo cuando una cámara de frío pasa los 6 °C.</p>
+        <p class="hero__pie"><span><b>Francisco Zúñiga · Francisco Castillo · Ignacio Muñoz</b></span><span>USM · diciembre de 2026</span></p>
+      </div>
+      <figure class="hero__red">
+        <div class="topologia__lienzo" data-topologia="oscuro" data-flujo role="img" aria-label="Los 14 nodos de la bodega simulada; los avisos viajan salto a salto hasta el sink"></div>
+        <figcaption>Cada punto que viaja es un aviso que salta de nodo en nodo hasta el sink.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · El problema -->
+<section class="lamina" id="problema" data-capa="lado" data-titulo="El problema">
+  <div class="wrap">
+    <p class="kicker">Introducción · El problema</p>
+    <h2>En una bodega de frío, enterarse tarde de una cámara caliente es perder la mercadería.</h2>
+    <div class="cifras cifras--fila pieza" style="--n:3">
+      <div class="cifra foco"><span class="cifra__v"><span data-contar="6" data-fmt="grados">6 °C</span></span><span class="cifra__l"><b>Sobre eso el perecible pierde vida útil</b> y el lote no se despacha hasta que calidad lo revise.</span></div>
+      <div class="cifra"><span class="cifra__v"><span data-contar="2880" data-fmt="num0">2.880</span></span><span class="cifra__l"><b>Lecturas al día por sensor</b> si reporta cada 30 s, y casi todas dicen lo mismo: 3 °C.</span></div>
+      <div class="cifra"><span class="cifra__v"><span data-contar="14" data-fmt="num0">14</span></span><span class="cifra__l"><b>Puntos a batería tras paredes metálicas.</b> La señal no atraviesa la cámara: hay que saltar de nodo en nodo.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · Hipótesis y objetivos -->
+<section class="lamina lamina--gris" id="hipotesis-inicial" data-capa="franja" data-titulo="Hipótesis y objetivos">
+  <div class="wrap">
+    <p class="kicker">Introducción · Hipótesis y objetivos</p>
+    <h2>Nuestra apuesta: reportar solo ante un evento ahorra más de 80&nbsp;% de energía sin retrasar la alerta.</h2>
+    <div class="split pieza">
+      <ul class="cortos escalonar">
+        <li class="foco"><b>Objetivo general</b><span>Medir si el reporte por evento alarga la vida de una red de cadena de frío sin perder el aviso a tiempo.</span></li>
+        <li><b>Qué es un evento</b><span>La temperatura cruza 6 °C o se abre una puerta. Además, un latido cada 5 minutos para saber que el nodo sigue vivo.</span></li>
+      </ul>
+      <ol class="objetivos escalonar">
+        <li class="objetivo"><span class="objetivo__v">&gt; 80 %</span><div><b>Bajar la energía por nodo</b><span>Energest y corrientes del CC2420 a 3 V</span></div></li>
+        <li class="objetivo"><span class="objetivo__v">&lt; 5 s</span><div><b>Alerta a tiempo</b><span>Del evento en el nodo a la llegada al sink</span></div></li>
+        <li class="objetivo"><span class="objetivo__v">PDR ≥</span><div><b>Sin perder entrega</b><span>Igual o mejor que reportar cada 30 s</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · El producto: arquitectura -->
+<section class="lamina" id="red" data-capa="lado" data-titulo="Arquitectura">
+  <div class="wrap">
+    <p class="kicker">Introducción · El producto</p>
+    <h2>13 sensores y un sink: con CSMA los del fondo llegan en <span data-r="red.saltos">4</span> saltos, con TSCH a veces en 5 o 6.</h2>
+    <div class="split pieza">
+      <div class="pila escalonar">
+        <div class="capa"><span class="capa__n">Aplicación</span><div><b>CoAP confirmable</b><span>POST al sink con reintentos</span></div></div>
+        <div class="capa"><span class="capa__n">Red</span><div><b>RPL Lite</b><span>Árbol hacia el sink, multisalto</span></div></div>
+        <div class="capa"><span class="capa__n">Adaptación</span><div><b>6LoWPAN</b><span>IPv6 comprimido en tramas cortas</span></div></div>
+        <div class="capa capa--foco"><span class="capa__n">Enlace</span><div><b>CSMA o TSCH con Orchestra</b><span>La variable que terminó decidiendo</span></div></div>
+        <div class="capa"><span class="capa__n">Física</span><div><b>IEEE 802.15.4</b><span>2,4 GHz, radio CC2420</span></div></div>
+      </div>
+      <figure class="topologia">
+        <div class="topologia__lienzo" data-topologia="claro" data-flujo data-leyenda role="img" aria-label="Mapa de nodos de la bodega simulada con sus enlaces de radio y saltos hasta el sink"><p class="muted">Topología pendiente de la corrida.</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · La bodega en 3D: recorrido por escenarios (bodega3d.js) -->
+<section class="lamina lamina--bodega" id="bodega" data-capa="lado" data-titulo="La bodega en 3D">
+  <div class="wrap">
+    <div class="bodega">
+      <div class="bodega__info escalonar">
+        <p class="kicker">Introducción · El producto en la bodega</p>
+        <h2 data-b3="titulo">Bajo Cero en la bodega.</h2>
+        <p class="bodega__texto" data-b3="texto">Recorrido en 3D por la bodega simulada.</p>
+        <div class="bodega__metricas" data-b3="metricas"></div>
+        <div class="bodega__escenas" data-b3="escenas" role="tablist" aria-label="Escenarios"></div>
+        <p class="bodega__nota">Esquema animado con la topología y las cifras de las corridas. El tiempo va acelerado.</p>
+      </div>
+      <div class="bodega__lienzo" id="bodega3d" role="img" aria-label="Modelo 3D de la bodega con sus cámaras de frío, puertas, andén y sensores, recorriendo los escenarios del experimento"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Marco teórico -->
+<section class="lamina lamina--gris" id="marco" data-capa="pizarra" data-titulo="Estado del arte">
+  <div class="wrap">
+    <p class="kicker">Introducción · Estado del arte</p>
+    <h2>La literatura ya advertía que un nodo gasta más escuchando que transmitiendo.</h2>
+    <div class="split pieza">
+      <ol class="antecedentes escalonar">
+        <li><span class="n">1</span><div><b>La escucha ociosa es el mayor gasto de la radio</b><span>Por eso S-MAC duerme la radio entre mensajes (Ye et al., 2002; Dargie y Poellabauer, 2011).</span></div></li>
+        <li><span class="n">2</span><div><b>TSCH reparte el tiempo en ranuras y apaga la radio entre ellas</b><span>Estándar IEEE 802.15.4 (IEEE, 2016); Orchestra arma el horario sin coordinador (Duquennoy et al., 2015).</span></div></li>
+        <li><span class="n">3</span><div><b>6LoWPAN, RPL y CoAP llevan IPv6 a nodos de pocos kB</b><span>Hui y Thubert (2011); Winter et al. (2012); Shelby et al. (2014).</span></div></li>
+        <li><span class="n">4</span><div><b>La cadena de frío pide registro continuo y alarma automática</b><span>Con puertas y cortes registrados (World Health Organization, 2015). Sin frío se pierde el 12 % de los alimentos (UNEP y FAO, 2022).</span></div></li>
+      </ol>
+      <div class="refs">
+        <h3>Referencias</h3>
+        <ol>
+          <li>Dargie, W., y Poellabauer, C. (2011). <i>Fundamentals of wireless sensor networks: Theory and practice</i>. Wiley.</li>
+          <li>Dunkels, A., Österlind, F., Tsiftes, N., y He, Z. (2007). Software-based on-line energy estimation for sensor nodes. En <i>Proceedings of the 4th Workshop on Embedded Networked Sensors</i>. ACM.</li>
+          <li>Duquennoy, S., Al Nahas, B., Landsiedel, O., y Watteyne, T. (2015). Orchestra: Robust mesh networks through autonomously scheduled TSCH. En <i>Proceedings of ACM SenSys 2015</i>. ACM.</li>
+          <li>Hui, J., y Thubert, P. (2011). <i>Compression format for IPv6 datagrams over IEEE 802.15.4-based networks</i> (RFC 6282). IETF.</li>
+          <li>IEEE. (2016). <i>IEEE standard for low-rate wireless networks</i> (IEEE Std 802.15.4-2015).</li>
+          <li>Oikonomou, G., Duquennoy, S., Elsts, A., Eriksson, J., Tanaka, Y., y Tsiftes, N. (2022). The Contiki-NG open source operating system for next generation IoT devices. <i>SoftwareX, 18</i>, 101089.</li>
+          <li>Österlind, F., Dunkels, A., Eriksson, J., Finne, N., y Voigt, T. (2006). Cross-level sensor network simulation with COOJA. En <i>Proceedings of IEEE LCN 2006</i>. IEEE.</li>
+          <li>Shelby, Z., Hartke, K., y Bormann, C. (2014). <i>The Constrained Application Protocol (CoAP)</i> (RFC 7252). IETF.</li>
+          <li>UNEP y FAO. (2022). <i>Sustainable food cold chains: Opportunities, challenges and the way forward</i>. United Nations Environment Programme.</li>
+          <li>Winter, T., Thubert, P., Brandt, A., Hui, J., Kelsey, R., Levis, P., Pister, K., Struik, R., Vasseur, J. P., y Alexander, R. (2012). <i>RPL: IPv6 routing protocol for low-power and lossy networks</i> (RFC 6550). IETF.</li>
+          <li>World Health Organization. (2015). <i>Temperature and humidity monitoring systems for fixed storage areas</i> (Technical supplement 6 to WHO Technical Report Series No. 961, Annex 9). WHO.</li>
+          <li>Ye, W., Heidemann, J., y Estrin, D. (2002). An energy-efficient MAC protocol for wireless sensor networks. En <i>Proceedings of IEEE INFOCOM 2002</i>. IEEE.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Metodología en fases -->
+<section class="lamina" id="metodo" data-capa="pizarra" data-titulo="Metodología">
+  <div class="wrap">
+    <p class="kicker">Introducción · Metodología</p>
+    <h2>Cinco fases, del firmware al análisis crítico, con los mismos eventos en cada escenario.</h2>
+    <ol class="fases pieza">
+      <li class="fase"><span class="fase__n">1</span><h3>Firmware</h3><p>Sink y nodo en C sobre Contiki-NG. El mismo código compila en modo periódico o por evento.</p><span class="fase__dato">sink.c · nodo.c · modelo.h</span></li>
+      <li class="fase"><span class="fase__n">2</span><h3>Escenario</h3><p>Bodega en Cooja con 14 Cooja motes, radio UDGM de 30 m y eventos fijos por semilla.</p><span class="fase__dato">bodega.csc</span></li>
+      <li class="fase"><span class="fase__n">3</span><h3>Corridas</h3><p>2 modos × 2 capas MAC × 3 semillas, con canal ideal y con pérdidas. El nodo reporta desde que se une a la red; se miden 30 minutos.</p><span class="fase__dato"><span data-r="corridas.total" data-fmt="num0">pendiente</span> corridas</span></li>
+      <li class="fase"><span class="fase__n">4</span><h3>Medición</h3><p>Energest por nodo, latencia del evento al sink y entrega por número de secuencia.</p><span class="fase__dato">analizar.py</span></li>
+      <li class="fase fase--foco"><span class="fase__n">5</span><h3>Análisis crítico</h3><p>La primera ronda no cumplía en energía. Probamos un canal que pierde tramas y horarios TSCH más ralos.</p><span class="fase__dato">canal · horario · CoAP</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 7 · Los dos modos -->
+<section class="lamina lamina--gris" id="modos" data-capa="franja" data-titulo="Periódico y evento">
+  <div class="wrap">
+    <p class="kicker">Introducción · Qué comparamos</p>
+    <h2>El mismo firmware en dos modos: uno reporta cada 30&nbsp;s, el otro calla hasta que la temperatura cruza los 6 °C.</h2>
+    <figure class="linea pieza">
+      <div class="linea__lienzo" id="linea-tiempo" role="img" aria-label="Esquema de cinco minutos de un nodo: la temperatura cruza 6 °C; en modo periódico la alerta espera el próximo reporte, en modo evento sale al instante"></div>
+      <figcaption class="linea__pie">
+        <span>Esquema de 5 minutos de un nodo. En la corrida, 30 minutos y 13 nodos:</span>
+        <span class="linea__total"><b data-r="env.periodico" data-contar data-fmt="num0">pendiente</b> mensajes en periódico</span>
+        <span class="linea__total linea__total--foco"><b data-r="env.evento" data-contar data-fmt="num0">pendiente</b> por evento, 7 veces menos</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 8 · Demo: simulación interactiva sobre la bodega 3D (acto «sim» de bodega3d.js). Solo en el recorrido. -->
+<section class="lamina lamina--bodega" id="demo" data-capa="lado" data-solo="historia" data-titulo="Demo">
+  <div class="wrap">
+    <div class="bodega">
+      <div class="bodega__info sim escalonar">
+        <p class="kicker">Demo · Simulación en vivo</p>
+        <h2>Elige el caso, dale play y provoca el evento.</h2>
+        <div class="sim__barra">
+          <button type="button" class="sim__play" data-sim-accion="play">▶ Play</button>
+          <button type="button" class="b3-chip" data-sim-accion="reiniciar">Reiniciar</button>
+          <span class="sim__reloj" data-sim="reloj"></span>
+        </div>
+        <div class="sim__grupo"><span>Modo de reporte</span>
+          <div class="sim__opciones" data-sim="modo"><button type="button" class="b3-chip" data-v="periodico">Periódico, cada 30 s</button><button type="button" class="b3-chip" data-v="evento">Por evento</button></div>
+        </div>
+        <div class="sim__grupo"><span>Capa MAC</span>
+          <div class="sim__opciones" data-sim="mac"><button type="button" class="b3-chip" data-v="csma">CSMA</button><button type="button" class="b3-chip" data-v="tsch">TSCH</button><button type="button" class="b3-chip" data-v="ralo">TSCH, horario ralo (101/199)</button></div>
+        </div>
+        <div class="sim__grupo"><span>Canal</span>
+          <div class="sim__opciones" data-sim="canal"><button type="button" class="b3-chip" data-v="ideal">Ideal</button><button type="button" class="b3-chip" data-v="perdidas">Con pérdidas, 70 % en el borde</button></div>
+        </div>
+        <div class="sim__grupo"><span>Provocar un evento</span>
+          <div class="sim__opciones"><button type="button" class="b3-chip b3-chip--accion" data-sim-accion="calentar">Calentar una cámara</button><button type="button" class="b3-chip b3-chip--accion" data-sim-accion="puerta">Abrir una puerta</button></div>
+        </div>
+        <div class="bodega__metricas" data-b3="metricas"></div>
+        <p class="bodega__nota">Un clic en una cámara o una puerta también la provoca. La animación va acelerada; las cifras son las medidas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · Video demostrativo: el respaldo de la demo para ?scroll, ?estatico y el PDF -->
+<section class="lamina lamina--oscura" id="demo-video" data-solo="respaldo" data-titulo="Video demo">
+  <div class="wrap">
+    <p class="kicker">Demo · Recorrido por la bodega</p>
+    <h2>La bodega en cinco escenarios, con las cifras de las corridas.</h2>
+    <div class="video pieza" id="video" data-src="assets/demo.mp4" data-youtube="">
+      <video controls preload="metadata" playsinline></video>
+      <div class="video__vacio"><span class="video__play"></span><b>Video demostrativo</b><span>Se carga solo desde assets/demo.mp4, o con el id de YouTube en data-youtube</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · Energía -->
+<section class="lamina" id="energia" data-capa="pizarra" data-titulo="Energía">
+  <div class="wrap">
+    <p class="kicker">Conclusiones · Energía</p>
+    <h2>Con un canal ideal, mandar 7 veces menos mensajes casi no movió la energía: <span data-r="reduccion.tsch" data-fmt="pct1">pendiente</span> menos con TSCH, nada con CSMA.</h2>
+    <div class="split split--ancho pieza">
+      <ul class="cortos escalonar">
+        <li><b>CSMA no podía ahorrar</b><span>Sin ciclo de sueño, su radio está encendida el 100 % del tiempo.</span></li>
+        <li class="foco"><b>TSCH sí, pero poco</b><span>Sin pérdidas, cada mensaje sale al primer intento: lo que gasta es escuchar las ranuras vacías.</span></li>
+        <li><b>Medimos la radio</b><span>En Cooja motes el CPU no duerme nunca: es un piso igual en todo.</span></li>
+      </ul>
+      <figure class="grafico" style="margin:0">
+        <h3>Energía de radio promedio por nodo, en mJ</h3>
+        <p>Cada capa MAC con su propia escala: CSMA gasta 36 veces más que TSCH</p>
+        <div class="multiples">
+          <div><h4>CSMA</h4><div class="grafico__lienzo"><canvas id="g-energia-csma" role="img" aria-label="Energía de radio por nodo con CSMA, periódico y por evento"></canvas></div></div>
+          <div><h4>TSCH</h4><div class="grafico__lienzo"><canvas id="g-energia-tsch" role="img" aria-label="Energía de radio por nodo con TSCH, periódico y por evento"></canvas></div></div>
+        </div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Solo en el recorrido: la radio de cada nodo, primero con CSMA y después con TSCH (acto «La radio» de bodega3d.js) -->
+<section class="lamina lamina--bodega" id="radio" data-capa="lado" data-solo="historia" data-titulo="La radio">
+  <div class="wrap">
+    <div class="bodega">
+      <div class="bodega__info escalonar">
+        <p class="kicker">Conclusiones · La radio</p>
+        <h2 data-b3="titulo">Lo que gasta es la radio escuchando, no los mensajes.</h2>
+        <p class="bodega__texto" data-b3="texto">Con CSMA la radio de cada nodo queda encendida todo el tiempo, transmita o no. TSCH la despierta solo en sus ranuras.</p>
+        <div class="bodega__metricas" data-b3="metricas"></div>
+        <p class="bodega__nota">Cada halo es una radio encendida. El tiempo va acelerado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Solo en el recorrido: el mismo canal con pérdidas, primero en periódico y después por evento (acto «canal» de bodega3d.js) -->
+<section class="lamina lamina--bodega" id="canal" data-capa="lado" data-solo="historia" data-titulo="Un canal real">
+  <div class="wrap">
+    <div class="bodega">
+      <div class="bodega__info escalonar">
+        <p class="kicker">Conclusiones · Un canal real</p>
+        <h2>Cuando el canal pierde tramas, reportar cada 30&nbsp;s tumba la red.</h2>
+        <p class="bodega__texto">Cada trama perdida se reintenta. Los reintentos llenan la cola del nodo que hace de relevo, los de atrás pierden a su padre y se quedan escaneando con la radio encendida. Por evento hay poco que reintentar y la red sigue en pie.</p>
+        <div class="bodega__metricas" data-b3="metricas"></div>
+        <p class="bodega__nota">Primero periódico, después por evento, con el mismo canal. Las cifras del panel son las medidas en 3 semillas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Energía y entrega según la calidad del canal (pizarra en el rack de red) -->
+<section class="lamina lamina--gris" id="perdidas" data-capa="pizarra" data-titulo="Con pérdidas">
+  <div class="wrap">
+    <p class="kicker">Conclusiones · Con pérdidas</p>
+    <h2>Con un canal real la hipótesis de energía se cumple: el evento gasta <span data-r="v.tsch.p70.reduccion" data-fmt="pct0">pendiente</span> menos y entrega <span data-r="v.tsch.p70.evento.pdr" data-fmt="pct0">pendiente</span>, contra <span data-r="v.tsch.p70.periodico.pdr" data-fmt="pct0">pendiente</span>.</h2>
+    <figure class="grafico pieza" style="margin:0">
+      <div class="multiples">
+        <div><h4>Energía de radio por nodo, TSCH</h4><div class="grafico__lienzo"><canvas id="g-canal-energia" role="img" aria-label="Energía de radio por nodo con TSCH según la calidad del canal, periódico y por evento"></canvas></div></div>
+        <div><h4>Entrega de mensajes, TSCH</h4><div class="grafico__lienzo"><canvas id="g-canal-pdr" role="img" aria-label="Entrega de mensajes con TSCH según la calidad del canal, periódico y por evento"></canvas></div></div>
+      </div>
+    </figure>
+    <p class="fuente">UDGM con 85 o 70 % de éxito en el borde de los 30 m; la pérdida crece con la distancia. 3 semillas por punto. Con CSMA la radio ya estaba encendida siempre: con pérdidas entrega en los dos modos y no ahorra (anexo A3).</p>
+  </div>
+</section>
+
+<!-- 11 · La alerta -->
+<section class="lamina" id="latencia" data-capa="pizarra" data-titulo="La alerta">
+  <div class="wrap">
+    <p class="kicker">Conclusiones · La alerta</p>
+    <h2>Donde el modo evento sí gana es en la alerta: <span data-r="lat.tsch.mediana" data-fmt="ms">pendiente</span> con TSCH, contra <span data-r="latp.tsch.mediana" data-fmt="ms">pendiente</span> reportando cada 30 s.</h2>
+    <div class="split split--ancho pieza">
+      <div class="cifras escalonar">
+        <div class="cifra"><span class="cifra__v"><span data-r="latp.tsch.mediana" data-fmt="ms" data-contar>–</span></span><span class="cifra__l"><b>Periódico:</b> la alerta espera el próximo reporte</span></div>
+        <div class="cifra foco"><span class="cifra__v"><span data-r="lat.tsch.mediana" data-fmt="ms" data-contar>–</span></span><span class="cifra__l"><b>Evento con TSCH:</b> la peor, <span data-r="lat.tsch.max" data-fmt="ms">–</span></span></div>
+        <div class="cifra"><span class="cifra__v"><span data-r="lat.csma.mediana" data-fmt="ms" data-contar>–</span></span><span class="cifra__l"><b>Evento con CSMA:</b> la peor, <span data-r="lat.csma.max" data-fmt="ms">–</span></span></div>
+      </div>
+      <figure class="grafico" style="margin:0">
+        <h3>Latencia mediana de la alerta en modo evento, por saltos</h3>
+        <p>Cada salto en TSCH espera su ranura: es lo que cuesta dormir la radio</p>
+        <div class="grafico__lienzo"><canvas id="g-latencia" role="img" aria-label="Latencia mediana de la alerta por número de saltos, CSMA y TSCH"></canvas></div>
+      </figure>
+    </div>
+    <p class="fuente">Del evento a la llegada al sink, 42 alertas por escenario. No incluye el muestreo de temperatura, que suma hasta 5 s.</p>
+  </div>
+</section>
+
+<!-- 12 · Veredicto -->
+<section class="lamina lamina--gris" id="hipotesis" data-capa="pizarra" data-titulo="La hipótesis">
+  <div class="wrap">
+    <p class="kicker">Conclusiones · La hipótesis</p>
+    <h2>Con un canal real la hipótesis se cumple en los tres criterios. Con un canal ideal, falla en energía.</h2>
+    <div class="criterios pieza">
+      <div class="criterio"><span class="criterio__estado criterio__estado--si">Se cumple con pérdidas</span><span class="criterio__v" data-r="v.tsch.p70.reduccion" data-fmt="pct1" data-contar>–</span><b>Energía, meta &gt; 80 %</b><div class="medidor" data-medidor="energia"></div><p>TSCH con 70 % de éxito en el borde. Con canal ideal, <span data-r="reduccion.tsch" data-fmt="pct1">–</span>: sin reintentos, lo que gasta es escuchar.</p></div>
+      <div class="criterio"><span class="criterio__estado criterio__estado--si">Se cumple</span><span class="criterio__v" data-r="lat.peor.todas" data-fmt="ms" data-contar>–</span><b>Alerta, meta &lt; 5 s</b><div class="medidor" data-medidor="latencia"></div><p>La más lenta de <span data-r="lat.n.todas" data-fmt="num0">–</span> alertas en modo evento, con y sin pérdidas, horario por defecto.</p></div>
+      <div class="criterio"><span class="criterio__estado criterio__estado--si">Se cumple con pérdidas</span><span class="criterio__v" data-r="v.tsch.p70.evento.pdr" data-fmt="pct0" data-contar>–</span><b>Entrega, meta PDR ≥ periódico</b><div class="medidor" data-medidor="entrega"></div><p>El periódico entregó <span data-r="v.tsch.p70.periodico.pdr" data-fmt="pct0">–</span> y perdió <span data-r="v.tsch.p70.periodico.perdidas" data-fmt="num0">–</span> de <span data-r="v.tsch.p70.periodico.alertas" data-fmt="num0">–</span> alertas. Con canal ideal, los dos entregan todo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Solo en el recorrido: lo que hace el WMS con cada alerta (acto «impacto» de bodega3d.js) -->
+<section class="lamina lamina--bodega" id="impacto" data-capa="lado" data-solo="historia" data-titulo="Impacto">
+  <div class="wrap">
+    <div class="bodega">
+      <div class="bodega__info escalonar">
+        <p class="kicker">Impacto · En la operación</p>
+        <h2>La alerta vale por lo que dispara en el WMS.</h2>
+        <ul class="cortos cortos--panel">
+          <li><b>Cada puerta queda registrada</b><span>Con su hora y el tiempo abierta, como pide la OMS. Un reporte cada 30 s puede no ver una apertura corta.</span></li>
+          <li class="foco"><b>El lote caliente no sale</b><span>La ubicación se bloquea y el lote queda en cuarentena hasta que calidad revisa la curva (MHRA; CDC).</span></li>
+          <li><b>Frente al mercado</b><span>Los registradores comerciales leen cada 5 a 60 minutos.</span></li>
+        </ul>
+        <div class="bodega__metricas" data-b3="metricas"></div>
+        <p class="bodega__nota">Esquema: 1 s de pantalla son 10 s de bodega.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lo que cuesta el sensor frente a lo que protege (pizarra en el contenedor refrigerado del andén) -->
+<section class="lamina" id="valor" data-capa="pizarra" data-titulo="Lo que se juega">
+  <div class="wrap">
+    <p class="kicker">Impacto · Lo que se juega</p>
+    <h2>Lo que cuesta mantener la red se mide en cientos de dólares al año. Lo que protege, en miles a cientos de miles.</h2>
+    <div class="split split--ancho pieza">
+      <ul class="cortos escalonar">
+        <li class="foco"><b>Cámara de vacunas</b><span>Un pallet con una excursión no se libera. Evitar uno en 10 años paga la red 250 veces.</span></li>
+        <li><b>Andén de cerezas</b><span>A 20 °C la cereza respira 6 a 7 veces más rápido que a 0 °C. Perder el 1 % de un contenedor paga 4 años de red.</span></li>
+        <li><b>Puertas y energía</b><span>La refrigeración es el 60 a 70 % del consumo de la bodega. Recortar 1 % con el aviso de puerta paga 10 veces las pilas.</span></li>
+      </ul>
+      <figure class="grafico" style="margin:0">
+        <h3>En dólares, escala logarítmica</h3>
+        <p>Cada marca del eje es 10 veces la anterior</p>
+        <div class="grafico__lienzo"><canvas id="g-valor" role="img" aria-label="Costo anual de la red de sensores frente al valor de un contenedor de cerezas, un pallet de vacunas y el 1 % de la energía de una bodega"></canvas></div>
+      </figure>
+    </div>
+    <p class="fuente">Fuentes: SkyCell en Pharmaceutical Commerce (2020); ODEPA (2025) y Tridge; UC Davis; IIR; Evans et al. (2014); CNE (2025). Bodega de 100 × 50 × 8 m. Pilas y visitas con USD 5 por visita, supuesto. Cálculo en caso-bodega.md.</p>
+  </div>
+</section>
+
+<!-- 13 · Lo que logramos -->
+<section class="lamina" id="producto" data-capa="lado esquina" data-titulo="Lo que logramos">
+  <div class="wrap">
+    <p class="kicker">Conclusiones · Lo que logramos</p>
+    <h2>Bajo Cero va con TSCH y reporte por evento: con un canal real gasta <span data-r="v.tsch.p70.reduccion" data-fmt="pct0">pendiente</span> menos, avisa en <span data-r="v.tsch.p70.evento.lat" data-fmt="ms">pendiente</span> y no pierde alertas.</h2>
+    <div class="cifras cifras--fila pieza" style="--n:3">
+      <div class="cifra foco"><span class="cifra__v"><span data-r="v.tsch.p70.veces" data-fmt="num1" data-contar>–</span><small>×</small></span><span class="cifra__l"><b>Menos energía de radio</b> que reportar cada 30 s, con pérdidas.</span></div>
+      <div class="cifra"><span class="cifra__v"><span data-r="v.tsch.p70.evento.perdidas" data-fmt="num0" data-contar>–</span><small> de <span data-r="v.tsch.p70.evento.alertas" data-fmt="num0">–</span></small></span><span class="cifra__l"><b>Alertas perdidas.</b> El periódico perdió <span data-r="v.tsch.p70.periodico.perdidas" data-fmt="num0">–</span>.</span></div>
+      <div class="cifra"><span class="cifra__v"><span data-r="corridas.total" data-fmt="num0" data-contar>–</span></span><span class="cifra__l"><b>Corridas reproducibles,</b> con firmware en C, escenario y análisis en el repositorio.</span></div>
+    </div>
+    <ul class="cortos cortos--fila pieza">
+      <li class="foco"><b>La batería la decide el MAC</b><span>Elegir TSCH pesa 36 veces más que cuánto reporta cada nodo. El modo de reporte pesa cuando el canal pierde.</span></li>
+      <li><b>El evento compra la alerta</b><span>De 19 s a menos de un segundo, con 7 veces menos tráfico, y es lo que sostiene la red cuando hay pérdidas.</span></li>
+      <li><b>Lo que queda abierto</b><span>Un horario más ralo ahorra más, pero la alerta pasa los 5 s (anexo A2). Falta hardware real y la batería en días.</span></li>
+    </ul>
+    <p class="fuente">Límites: Cooja motes no modelan el sueño del CPU, UDGM pierde tramas por distancia pero no tiene paredes, y cada punto lleva 3 semillas.</p>
+  </div>
+</section>
+
+<!-- 14 · Cierre -->
+<section class="lamina lamina--oscura" id="cierre" data-capa="lado" data-titulo="Preguntas">
+  <div class="wrap">
+    <p class="kicker">Gracias</p>
+    <p class="preguntas">¿Preguntas?</p>
+    <div class="siguientes pieza">
+      <div><h3>El código</h3><p>Repositorio tel329, carpeta proyecto: firmware en C, escenario de Cooja, los logs de cada corrida y el script de análisis.</p></div>
+      <div><h3>Reproducir</h3><p>Una línea de docker por escenario y python3 analizar.py. Cada cifra de estas láminas sale de ahí.</p></div>
+      <div><h3>Anexos</h3><p>A1 por qué gasta escuchar · A2 horario TSCH ralo · A3 entrega en cada canal · A4 resultados completos.</p></div>
+    </div>
+    <div class="cierre__pie"><span class="marca"><img src="logo.svg" alt=""><span><b>Bajo Cero</b><i>TEL329 · Redes de Sensores Inalámbricas</i></span></span><span>Francisco Zúñiga · Francisco Castillo · Ignacio Muñoz · USM 2026</span></div>
+  </div>
+</section>
+
+
+
+
+<!-- A1 · Por qué: escucha y MAC -->
+<section class="lamina lamina--gris" id="mac" data-capa="pizarra" data-titulo="A1 · Por qué">
+  <div class="wrap">
+    <p class="kicker">Anexo A1 · Por qué</p>
+    <h2>La radio gasta escuchando, no transmitiendo: lo que mueve la energía es la capa MAC, no el modo de reporte.</h2>
+    <div class="par pieza">
+      <div class="panel">
+        <p class="panel__cifra"><span data-r="escucha.tsch.periodico" data-fmt="num0" data-contar>–</span><small>% del gasto es escuchar</small></p>
+        <h3>De la energía de radio, cuánto es transmitir</h3>
+        <div class="grafico__lienzo grafico__lienzo--bajo"><canvas id="g-escucha" role="img" aria-label="Parte de la energía de radio que va a transmitir y a escuchar, por escenario"></canvas></div>
+      </div>
+      <div class="panel">
+        <p class="panel__cifra"><span data-r="ratio.mac" data-fmt="num0" data-contar>–</span><small>× menos radio con TSCH</small></p>
+        <h3>Radio encendida en modo periódico: cada cuadro es una milésima del tiempo</h3>
+        <div class="waffles" id="waffle" role="img" aria-label="Fracción del tiempo con la radio encendida: CSMA el 100 %, TSCH cerca del 3 %"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- A2 · Horario TSCH -->
+<section class="lamina lamina--gris" id="ralo" data-capa="pizarra" data-titulo="A2 · Horario">
+  <div class="wrap">
+    <p class="kicker">Anexo A2 · Horario TSCH</p>
+    <h2>Con un horario más ralo el evento gasta <span data-r="horario.vsBase" data-fmt="pct0">pendiente</span> menos que el periódico de base, pero la alerta tarda más: p95 de <span data-r="v.tsch.u101c10.evento.p95" data-fmt="ms">pendiente</span>.</h2>
+    <div class="split split--ancho pieza">
+      <ul class="cortos escalonar">
+        <li><b>El periódico no cabe en 101/199</b><span>Entregó <span data-r="v.tsch.u101c10.periodico.pdr" data-fmt="pct0">pendiente</span>: la cola del relevo no alcanza a vaciarse.</span></li>
+        <li class="foco"><b>El evento sí, al costo de la alerta</b><span>Entregó <span data-r="v.tsch.u101c10.evento.pdr" data-fmt="pct0">pendiente</span> con la radio encendida el <span data-r="v.tsch.u101c10.evento.duty" data-fmt="pct1">pendiente</span> del tiempo. Cada salto espera más su ranura.</span></li>
+        <li><b>CoAP tuvo que esperar más</b><span>Con ranuras ralas, los 3 s por defecto vencían antes del ACK y duplicaban mensajes. Lo subimos a 6 y 10 s (RFC 7252, 4.8.1).</span></li>
+      </ul>
+      <figure class="grafico" style="margin:0">
+        <h3>Energía de radio por nodo según el horario de Orchestra</h3>
+        <p>Canal ideal. Sobre cada barra, la entrega; en gris, los casos bajo 95 %</p>
+        <div class="grafico__lienzo grafico__lienzo--bajo"><canvas id="g-horario" role="img" aria-label="Energía de radio por nodo con TSCH según el slotframe de Orchestra, periódico y por evento, con su entrega"></canvas></div>
+      </figure>
+    </div>
+    <p class="fuente">Slotframes unicast/común de Orchestra; por defecto 17/31. 3 semillas por punto.</p>
+  </div>
+</section>
+
+<!-- A3 · Entrega en cada canal -->
+<section class="lamina" id="entrega" data-capa="pizarra" data-titulo="A3 · Entrega">
+  <div class="wrap">
+    <p class="kicker">Anexo A3 · Entrega en cada canal</p>
+    <h2>Sin pérdidas todos entregan. Con pérdidas, solo TSCH periódico se cae.</h2>
+    <div class="par pieza">
+      <div class="panel">
+        <h3>Entrega de mensajes por escenario y canal</h3>
+        <div class="comparar comparar--denso" id="comparar-pdr"></div>
+      </div>
+      <ul class="cortos escalonar">
+        <li><b>Cómo pierde el canal</b><span>UDGM con éxito de recepción decreciente con la distancia: 85 o 70 % en el borde de los 30 m.</span></li>
+        <li><b>CSMA aguanta</b><span>Su radio siempre encendida reintenta sin esperar ranura. No ahorra, pero entrega.</span></li>
+        <li class="foco"><b>TSCH periódico colapsa</b><span>Reintentos, cola llena en el relevo, nodos sin padre que escanean con la radio encendida.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- A4 · Resultados completos -->
+<section class="lamina lamina--gris" id="tabla" data-capa="pizarra" data-titulo="A4 · Resultados">
+  <div class="wrap">
+    <p class="kicker">Anexo A4 · Resultados completos</p>
+    <h2>Todos los escenarios, promedio de 13 nodos sensores y 3 semillas.</h2>
+    <table class="tabla pieza" id="tabla-escenarios">
+      <thead><tr><th>Escenario</th><th>Energía de radio</th><th>Radio encendida</th><th>Entrega</th><th>Alertas perdidas</th><th>Alerta, mediana</th><th>Alerta, p95</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="fuente" data-r="modelo">Modelo de energía pendiente.</p>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="marca-charts.js"></script>
+<script src="datos.js"></script>
+<script src="resultados.js"></script>
+<script src="diagramas.js"></script>
+<script type="module" src="bodega3d.js"></script>
+<script src="deck.js"></script>
+</body>
+</html>
