@@ -352,6 +352,7 @@ modos por parámetro:
 - `?estatico`: sin movimiento, para exportar a PDF (una lámina por página al
   imprimir).
 - `?guion`: solo los títulos, para ensayar.
+- `?video`: mantiene el recorrido 3D y reemplaza la simulación en vivo por `assets/demo.mp4`.
 - `?grabar#bodega`: el recorrido por escenarios sin barra, el que graba
   `assets/demo.mp4`.
 

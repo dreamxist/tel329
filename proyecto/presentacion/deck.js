@@ -10,9 +10,11 @@
   'use strict';
   var raiz = document.documentElement;
   var historia = raiz.classList.contains('historia');
+  var videoDemo = raiz.classList.contains('video-demo');
   // data-solo="historia": la lámina existe solo en el recorrido con la bodega 3D de fondo; "respaldo": solo fuera de él.
   var laminas = Array.prototype.slice.call(document.querySelectorAll('.lamina')).filter(function (l) {
     var solo = l.getAttribute('data-solo');
+    if (videoDemo && (l.id === 'demo' || l.id === 'demo-video')) return l.id === 'demo-video';
     return !solo || solo === (historia ? 'historia' : 'respaldo');
   });
   var total = laminas.length;

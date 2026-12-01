@@ -331,6 +331,7 @@
    aparece cuando la cámara llega a su letrero). */
 [data-solo="historia"],.historia [data-solo="respaldo"]{display:none}
 .historia [data-solo="historia"]{display:flex}
+.historia.video-demo [data-solo="respaldo"]{display:flex}
 #escenario{display:none}
 @media screen{
   .con-escenario #escenario{display:block;position:fixed;inset:0;z-index:0;overflow:hidden;background:var(--soft)}
