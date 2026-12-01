@@ -26,8 +26,10 @@ proyecto/
 ├── bodega.csc          la bodega en Cooja: 14 motes, UDGM 30 m
 ├── js/volcar-log.js    script headless que vuelca el Mote output con tiempo simulado
 ├── correr.sh           compila y corre UN escenario en Cooja headless (dentro del contenedor)
+├── lote.sh             corre en serie una cola de escenarios (una línea por corrida)
 ├── analizar.py         de los logs a CSV, evidencia/resumen.md y resultados/resumen.json
 ├── evidencia/          logs de cada corrida, CSV por nodo y por alerta, resumen.md
+│   └── v1/             primera medición con canal ideal, reemplazada por la de evidencia/; se guarda como historia
 └── resultados/         resumen.json, el que lee el deck
 ```
 
@@ -145,6 +147,10 @@ docker run --rm -e CCACHE_DISABLE=1 -e MAC=tsch -e MODO=evento    -e SEMILLA=1 -
 # con los logs que haya: CSV, evidencia/resumen.md y resultados/resumen.json
 python3 proyecto/analizar.py
 ```
+
+Para correr muchas sin vigilarlas, se escribe una cola con una corrida por
+línea (`MAC MODO SEMILLA [VAR=valor ...]`, `#` comenta) y se lanza
+`proyecto/lote.sh cola.txt > lote.log 2>&1`; las corre en serie, nunca dos a la vez.
 
 Para otras semillas se cambia `SEMILLA` (es la semilla de Cooja y la del
 modelo). `correr.sh` acepta también `SEGUNDOS` (default 2110) y `LIMITE_S`, el
