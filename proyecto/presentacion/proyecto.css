@@ -293,14 +293,16 @@
 /* ── Modo escena: una lámina a la vez, como una landing que se transforma ──────────────
    deck.js marca .activa (la que entra, encima) y .saliendo (la anterior, debajo mientras dura el fundido).
    El fondo de la nueva funde sobre el de la anterior; el contenido viejo sube y se desenfoca, el nuevo entra
-   escalonado desde abajo. Sin puntos laterales ni número de lámina. */
+   escalonado desde abajo. Sin puntos laterales. */
 @media screen{
   .escena,.escena body{height:100%;overflow:hidden;scroll-snap-type:none}
   .escena .lamina{position:fixed;inset:0;min-height:0;height:100vh;height:100svh;overflow:hidden;opacity:0;visibility:hidden;z-index:0;
     transition:opacity .85s cubic-bezier(.4,0,.2,1),visibility 0s linear .85s}
   .escena .lamina.activa{opacity:1;visibility:visible;z-index:2;transition:opacity .85s cubic-bezier(.4,0,.2,1)}
   .escena .lamina.saliendo{opacity:1;visibility:visible;z-index:1;transition:none}
-  .escena .lamina::after,.escena .puntos{display:none}
+   .escena .puntos{display:none}
+   .escena .lamina::after{top:clamp(20px,3vh,36px);right:clamp(24px,3vw,48px);bottom:auto;z-index:5;padding:6px 11px;border-radius:999px;background:color-mix(in srgb,var(--paper) 88%,transparent);color:var(--ink);font-variant-numeric:tabular-nums}
+   .escena .lamina--oscura::after{background:color-mix(in srgb,var(--deep) 88%,transparent);color:var(--on-deep)}
   .escena .barra{height:3px;top:auto;bottom:0;transition:width .85s cubic-bezier(.4,0,.2,1);z-index:30}
 
   .escena .lamina>.wrap{transition:opacity .55s ease,transform .7s cubic-bezier(.4,0,.2,1),filter .55s ease}
