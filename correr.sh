@@ -11,7 +11,7 @@
 #   docker run --rm -e CCACHE_DISABLE=1 -e MAC=csma -e MODO=evento -e SEMILLA=1 \
 #     -v <repo>/contiki-ng:/home/user/contiki-ng \
 #     -v ~/.gradle-contiker:/home/user/.gradle \
-#     -v <repo>:/work contiker/contiki-ng /work/proyecto/correr.sh
+#     -v <repo>:/work contiker/contiki-ng /work/correr.sh
 #
 # Variables: MAC (csma|tsch), MODO (periodico|evento), SEMILLA (semilla de
 # Cooja y del modelo, default 1), SEGUNDOS (tiempo simulado, default 2110),
@@ -35,7 +35,7 @@ LIMITE_S=${LIMITE_S:-1800}
 NOMBRE="$MAC${VARIANTE:+-$VARIANTE}-$MODO-s$SEMILLA"
 
 if [ -z "${CONTIKI:-}" ]; then
-  for d in "$AQUI/../contiki-ng" /home/user/contiki-ng "$HOME/contiki-ng"; do
+  for d in "$AQUI/contiki-ng" /home/user/contiki-ng "$HOME/contiki-ng"; do
     if [ -f "$d/Makefile.include" ]; then
       CONTIKI=$d
       break

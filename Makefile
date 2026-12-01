@@ -2,9 +2,9 @@ CONTIKI_PROJECT = sink nodo
 all: $(CONTIKI_PROJECT)
 
 # Cooja compila sin $HOME: la ruta a Contiki-NG se resuelve relativa al repo
-# primero (ver README de la raiz). Se busca Makefile.include y no el
+# primero (ver README). Se busca Makefile.include y no el
 # directorio, porque un symlink colgado tambien matchea en $(wildcard).
-CONTIKI_CANDIDATOS = $(CURDIR)/../contiki-ng $(CURDIR)/../../contiki-ng $(HOME)/contiki-ng
+CONTIKI_CANDIDATOS = $(CURDIR)/contiki-ng $(CURDIR)/../contiki-ng $(HOME)/contiki-ng
 CONTIKI ?= $(patsubst %/Makefile.include,%,$(firstword $(wildcard $(foreach d,$(CONTIKI_CANDIDATOS),$(d)/Makefile.include))))
 
 # Los tres ejes del experimento, por linea de comandos:

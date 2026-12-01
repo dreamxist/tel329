@@ -12,6 +12,6 @@ obj_*/
 # worktrees que crean los agentes
 .claude/worktrees/
 
-# lotes de corridas en curso (fuera del repo)
+# colas de lote.sh y temporales de correr.sh
 /.corridas
-proyecto/.headless.*
+/.headless.*
