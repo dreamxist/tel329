@@ -171,84 +171,142 @@ Para el deck: `python3 proyecto/presentacion/generar-datos.py` después de
 
 ## Resultados
 
-Tres semillas (1, 2 y 3) por escenario, 12 corridas de 2110 s simulados,
-medidas en la ventana de 300 a 2100 s. Energía promedio por nodo sensor (13
-nodos, sin el sink) en esos 30 min. Detalle por nodo, por corrida y por alerta
-en [evidencia/resumen.md](evidencia/resumen.md) y en los CSV de
-`evidencia/`; lo que lee el deck, en
-[resultados/resumen.json](resultados/resumen.json).
+Tres semillas (1, 2 y 3) por punto, cada corrida de 2110 s simulados y medida
+en la ventana de 300 a 2100 s. Energía promedio por nodo sensor (13 nodos, sin
+el sink) en esos 30 min. Cada escenario tiene 42 alertas medidas (14 por
+semilla). Detalle por nodo, por corrida y por alerta en
+[evidencia/resumen.md](evidencia/resumen.md) y en los CSV de `evidencia/`; lo
+que lee el deck, en [resultados/resumen.json](resultados/resumen.json).
 
-| MAC | modo | E radio mJ | E total mJ | duty radio | generados | PDR | alerta mediana | p95 | máx |
+### Matriz base: canal ideal, horario por defecto
+
+| MAC | modo | E radio mJ | E total mJ | duty radio | generados | PDR | alertas perdidas | alerta mediana | p95 |
 |---|---|---|---|---|---|---|---|---|---|
-| CSMA | periódico | 101.513,2 | 111.233,2 | 100 % | 2287 | 100 % | 18,6 s | 28,0 s | 28,1 s |
-| CSMA | evento | 101.518,5 | 111.238,5 | 100 % | 318 | 100 % | 80 ms | 125 ms | 133 ms |
-| TSCH | periódico | 2.855,0 | 12.575,0 | 2,82 % | 2287 | 100 % | 19,0 s | 28,1 s | 28,8 s |
-| TSCH | evento | 2.801,3 | 12.521,3 | 2,76 % | 318 | 100 % | 433 ms | 602 ms | 692 ms |
+| CSMA | periódico | 101.513,2 | 111.233,2 | 100 % | 2287 | 100 % | 0 de 42 | 18,6 s | 28,0 s |
+| CSMA | evento | 101.518,5 | 111.238,5 | 100 % | 318 | 100 % | 0 de 42 | 76 ms | 111 ms |
+| TSCH | periódico | 2.861,0 | 12.581,0 | 2,82 % | 2287 | 100 % | 0 de 42 | 19,1 s | 28,1 s |
+| TSCH | evento | 2.801,1 | 12.521,1 | 2,76 % | 318 | 100 % | 0 de 42 | 434 ms | 603 ms |
 
-**Reducción de la energía de radio, evento frente a periódico: 0,0 % con CSMA
-y 1,9 % con TSCH** (0,0 % y 0,4 % sobre la energía total, que arrastra el piso
-constante del CPU). Cada escenario tiene 42 alertas medidas (14 por semilla) y
-ninguna se perdió.
+Reducción de la energía de radio, evento frente a periódico: **0,0 % con CSMA
+y 2,1 % con TSCH** (0,0 % y 0,5 % sobre la energía total, que arrastra el piso
+constante del CPU).
 
-Latencia mediana de la alerta en modo EVENTO por saltos reales (hop limit en
-el sink):
+Latencia mediana de la alerta en modo evento por saltos reales (hop limit en
+el sink). Con TSCH algunos nodos del fondo llegan por un camino de 5 saltos:
 
-| saltos | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| CSMA | 28 ms | 40 ms | 84 ms | 103 ms |
-| TSCH | 118 ms | 292 ms | 433 ms | 550 ms |
+| saltos | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| CSMA | 30 ms | 51 ms | 93 ms | 85 ms | |
+| TSCH | 118 ms | 292 ms | 433 ms | 561 ms | 599 ms |
+
+### Variantes: canal con pérdidas y horario TSCH
+
+El canal con pérdidas es UDGM con éxito de recepción de 85 o 70 % en el borde
+de los 30 m, que baja con la distancia. Los horarios son los slotframes
+unicast/común de Orchestra, con el timeout de CoAP ajustado a cada uno.
+
+| escenario | modo | E radio mJ | duty radio | PDR | alertas perdidas | alerta mediana | p95 |
+|---|---|---|---|---|---|---|---|
+| CSMA, canal 70 % | periódico | 101.509,0 | 100 % | 100 % | 0 de 42 | 18,6 s | 28,0 s |
+| CSMA, canal 70 % | evento | 101.517,9 | 100 % | 100 % | 0 de 42 | 97 ms | 175 ms |
+| TSCH, canal 85 % | periódico | 2.896,4 | 2,86 % | 100 % | 0 de 42 | 19,1 s | 28,3 s |
+| TSCH, canal 85 % | evento | 2.808,1 | 2,77 % | 100 % | 0 de 42 | 456 ms | 772 ms |
+| TSCH, canal 70 % | periódico | 15.007,8 | 14,79 % | 57,9 % | 17 de 42 | 21,6 s | 232,8 s |
+| TSCH, canal 70 % | evento | 2.811,9 | 2,77 % | 100 % | 0 de 42 | 517 ms | 1,27 s |
+| TSCH 47/97, CoAP 6 s | periódico | 3.877,1 | 3,83 % | 84,6 % | 7 de 42 | 21,9 s | 94,0 s |
+| TSCH 47/97, CoAP 6 s | evento | 1.048,9 | 1,04 % | 99,4 % | 1 de 42 | 1,27 s | 2,98 s |
+| TSCH 101/199, CoAP 10 s | periódico | 6.779,0 | 6,68 % | 32,4 % | 23 de 42 | 124,4 s | 933,5 s |
+| TSCH 101/199, CoAP 10 s | evento | 561,6 | 0,56 % | 99,0 % | 0 de 42 | 2,98 s | 16,0 s |
+
+Reducción de la energía de radio del evento frente al periódico de la misma
+fila: 0,0 % con CSMA y canal 70 %, 3,0 % con TSCH y canal 85 %, **81,3 % con
+TSCH y canal 70 %**, 73,0 % con 47/97 y 91,7 % con 101/199. Las corridas de una
+sola semilla (`u47`, `u101`, `u151`, `u151c15`) quedan en `evidencia/` como
+registro de cómo se llegó a los timeouts; no entran en las tablas.
 
 ### Qué dicen los números
 
-**La hipótesis se refuta.** Reportar por evento manda 7,2 veces menos
-mensajes (318 frente a 2287) y casi no cambia la energía:
+**Con un canal ideal la hipótesis de energía se refuta.** Reportar por evento
+manda 7,2 veces menos mensajes (318 frente a 2287) y la energía de radio baja
+2,1 % con TSCH y nada con CSMA. Con CSMA la radio nunca se apaga y transmitir
+es el 0,08 % de su energía (85 de 101.513 mJ): mandar menos deja la radio
+escuchando en vez de transmitir, y como en el CC2420 escuchar (18,8 mA) cuesta
+más que transmitir (17,4 mA), el evento gasta 5 mJ más por nodo. Con TSCH y
+Orchestra la radio baja a un duty de 2,8 %, 35 veces menos energía que CSMA,
+pero casi todo es la escucha de las celdas del horario (EB, celda común cada 31
+slots, unicast cada 17), que ocurre haya o no datos. Transmitir es el 2,1 % de
+la energía de radio en modo periódico. Sin pérdidas cada mensaje sale al primer
+intento y no hay nada que ahorrar.
 
-- **Con CSMA la radio nunca se apaga** (duty 100 %). Transmitir es el 0,08 %
-  de la energía de radio en modo periódico (85 de 101.513 mJ); el resto es
-  escucha. Mandar menos deja la radio escuchando en vez de transmitir, y como en
-  el CC2420 escuchar (18,8 mA) cuesta más que transmitir (17,4 mA), el modo
-  EVENTO gasta 5 mJ *más* por nodo. La diferencia es despreciable, pero muestra
-  que el tráfico no es la variable.
-- **Con TSCH y Orchestra la radio baja a un duty de 2,8 %**, 36 veces menos
-  energía de radio que CSMA. Pero de ese 2,8 % casi todo es la escucha de las
-  celdas del horario (EB, celda común cada 31 slots, celda unicast cada 17), que
-  ocurre haya o no datos. El tráfico de aplicación es el 1,9 % de la energía de
-  radio en promedio y llega a 5 o 6 % solo en los relevos más cargados (nodos
-  3 y 5, que reenvían lo de las cámaras de atrás); en las hojas de 4 saltos es
-  0,4 % (tabla por nodo en `evidencia/resumen.md`).
-- **El resto de la hipótesis sí se cumple.** La alerta llega en milisegundos
-  (80 ms con CSMA, 433 ms con TSCH), contra 19 s del periódico, que espera el
-  siguiente reporte. La PDR no empeora: 100 % en los cuatro escenarios, con 0
-  timeouts CoAP. Ojo: el medio UDGM no pierde tramas (`success_ratio` 1,0), así
-  que la PDR mide colas y ruteo, no un canal con pérdidas, y no discrimina
-  entre modos.
+**Con un canal real la hipótesis se cumple en los tres criterios.** Con 70 % de
+éxito en el borde y TSCH, el evento gasta 81,3 % menos energía de radio que el
+periódico (2.812 frente a 15.008 mJ, 5,3 veces menos), entrega el 100 % de sus
+mensajes contra 57,9 % del periódico y no pierde ninguna alerta, mientras el
+periódico pierde 17 de 42. La alerta más lenta del modo evento con el horario
+por defecto, con y sin pérdidas, tardó 2,6 s, bajo la meta de 5 s. Con 85 % de
+éxito los dos modos todavía entregan todo y la diferencia de energía es de
+3,0 %: el efecto aparece cuando el canal pierde lo bastante para saturar los
+relevos.
 
-**La palanca es el MAC, no la aplicación.** Una corrida de sensibilidad apunta
-en esa dirección, pero es una observación, no un resultado (TSCH, slotframes
-47/97 en vez de 17/31, una sola semilla). Con el horario más ralo, el modo
-EVENTO baja a 1.053,8 mJ de radio (duty 1,04 %, PDR 100 %, alerta mediana
-1,3 s), un 62 % menos que EVENTO con el horario por defecto: ese ahorro es del
-horario, no del modo. Entrega todo, pero al límite: 31 de sus 122 mensajes
-llegan duplicados al sink, porque la ida y vuelta supera el timeout de ACK de
-CoAP y el nodo reintenta.
+El 81,3 % es un promedio que hay que leer con cuidado. El periódico colapsó en
+2 de las 3 semillas (PDR 33,9 % y 40,4 %, con 20.282 y 21.815 mJ de radio) y en
+la semilla 2 aguantó: entregó 99,3 % gastando 2.927 mJ, casi lo mismo que el
+evento. El evento, en cambio, dio lo mismo en las tres (2.811 a 2.813 mJ,
+100 %). Con un canal así el periódico está al borde del colapso y cae o no
+según el orden en que se pierden las tramas; el evento queda lejos de ese borde.
 
-El modo PERIODICO con el mismo horario pierde el ruteo. Los nodos 8, 10, 11 y
-14 quedan fuera del DODAG desde antes de la ventana (hay `local repair (DAO max
-rtx)`, `TSCH leaving` y 156 `could not enqueue EB packet`). La aplicación
-descarta 354 mensajes porque el nodo no es alcanzable, CoAP agota sus
-reintentos 18 veces, la PDR cae a 53,4 % y se pierden 5 de las 14 alertas (la
-mediana de 23,8 s de `evidencia/resumen.md` se calcula solo sobre las que
-llegaron). La energía de esa corrida viene de un estado patológico y no se
-compara.
+**El mecanismo.** Cada trama perdida se reintenta en la capa MAC y, si no
+llega, CoAP la reintenta otra vez. Con un reporte cada 30 s por nodo, los
+reintentos llenan la cola TSCH de los relevos: en las semillas que colapsan hay
+191 y 356 líneas `add packet failed`, casi todas del nodo 3, el relevo de un
+salto por el que pasa lo de las cámaras de atrás. Los DAO no pasan, RPL hace `local repair
+(DAO max rtx)` y los nodos del fondo quedan sin padre (`no parent, scheduling
+periodic DIS`, 116 veces en la semilla 1). Un nodo TSCH que deja la red vuelve
+a escanear con la radio encendida para encontrar un EB, y eso es lo que sube la
+energía: con canal 70 % el duty del periódico llega a 39,3 % en el nodo 10 y
+a 28 o 30 % en los nodos 11, 12 y 14, los de la cámara 4 y el andén 2, contra
+2,8 % en todos los nodos del evento. Mientras tanto la cola de la aplicación se
+llena y descarta 855 mensajes en las tres semillas. El modo evento manda 7
+veces menos y sus reintentos caben en el horario.
 
-Repetido con la semilla 2 (`evidencia/tsch-lento-periodico-s2.log`), el
-periódico vuelve a caer: PDR 48,0 %, 26 timeouts CoAP, 384 descartes, los nodos
-10, 11 y 14 sin entregar nada en la ventana y otra vez 5 de las 14 alertas
-perdidas. La caída no es de una semilla. Lo que sigue sin poder separarse es si
-el periódico cae por capacidad o por un colapso de arranque: la aplicación empieza a enviar antes de que se forme la
-red (`nodo.c`, al inicio del proceso). Falta repetirlo con más semillas y con
-la aplicación esperando a estar en el DODAG, y correr el evento con más
-semillas.
+**Con un horario más ralo el evento ahorra más, pero la alerta se alarga.** Con
+slotframes 101/199 el evento baja a 561,6 mJ de radio (duty 0,56 %), 80,4 %
+menos que el periódico con el horario por defecto, y entrega 99,0 % sin perder
+alertas. El costo es la latencia: cada salto espera su ranura y la alerta tiene
+mediana 3,0 s y p95 de 16,0 s, sobre la meta de 5 s. El periódico no cabe en
+ese horario (PDR 32,4 %, 23 de 42 alertas perdidas). Con 47/97 el evento queda
+en 1.048,9 mJ con p95 de 3,0 s, pero pierde 1 de 42 alertas, y el periódico ya
+se cae en 2 de las 3 semillas (PDR 62,8 % y 90,9 %; la semilla 1 entregó todo).
+
+**El timeout de CoAP hubo que ajustarlo.** Contiki-NG usa 3 s de
+`COAP_RESPONSE_TIMEOUT`. Con ranuras ralas la ida y vuelta de varios saltos
+supera ese tiempo, el nodo reintenta un mensaje que ya iba a llegar y la red se
+llena de duplicados: con 101/199 y 3 s el evento entregó 67,9 % y el periódico
+39,9 % (una semilla). El RFC 7252 (§4.8.1) deja `ACK_TIMEOUT` como parámetro
+ajustable según la red, así que se subió a 6 s para 47/97 y a 10 s para
+101/199. `correr.sh` lo pasa como `COAP_CONF_RESPONSE_TIMEOUT`.
+
+**Los reportes parten al unirse al DODAG.** En la primera ronda los nodos
+generaban reportes desde el arranque y, al unirse, salían en ráfaga; con el
+horario ralo eso confundía un colapso de arranque con uno de capacidad. Ahora
+cada nodo empieza a reportar (y a mandar latidos) cuando se une por primera vez
+a la red (`UNION` en el log, `nodo.c`); los eventos se generan desde el
+arranque. Después se generan siempre, esté o no alcanzable, para que una caída
+de la red cuente como pérdida.
+
+### El caso de negocio
+
+Mantener la red de 13 nodos cuesta del orden de USD 200 al año en pilas y
+visitas en el peor caso, y lo que protege vale miles a cientos de miles: un
+pallet de vacunas con una excursión no se libera y puede valer hasta
+USD 500.000, así que evitar uno en 10 años paga la red 250 veces; perder el 1 %
+de un contenedor de cerezas (≈USD 81.000) paga 4 años de red, y recortar 1 %
+de la energía de refrigeración de una bodega de 100 × 50 × 8 m con el aviso de
+puerta son USD 2.000 a 2.600 al año. Ninguna norma pide alertas en segundos;
+el valor está en registrar cada apertura de puerta, disparar la acción del WMS
+(cuarentena del lote, bloqueo de la ubicación) al cruzar el umbral y reportar
+con historia completa frente a registradores que leen cada 5 a 60 minutos.
+Cifras, fuentes y cuentas en [caso-bodega.md](caso-bodega.md).
 
 ### Limitaciones
 
@@ -256,6 +314,52 @@ semillas.
   plataforma nunca pasa a LPM, así que Energest cuenta CPU el 100 % del tiempo.
   El término de CPU es un piso de 9.720 mJ por nodo igual en todo; por eso la
   reducción se calcula sobre la radio.
-- **Canal ideal:** UDGM con éxito 1,0. Con pérdidas, el periódico tendría más
-  retransmisiones y la diferencia de energía en TSCH crecería algo; no se corrió.
-- **Una sola semilla en la sensibilidad** y un solo par de slotframes.
+- **El canal es UDGM:** la pérdida crece con la distancia pero no hay paredes,
+  multitrayecto ni interferencia externa. El 70 % en el borde es un punto
+  elegido, no medido en una bodega real.
+- **Tres semillas por punto:** alcanzan para ver que el periódico con canal 70 %
+  o con horario 47/97 está al borde del colapso, no para estimar con qué
+  probabilidad cae. El promedio de energía del periódico con pérdidas mezcla
+  corridas que colapsan con una que no.
+- **Un solo par de slotframes por horario y un timeout CoAP por horario,**
+  elegidos a mano. No se buscó el horario que deje la alerta bajo 5 s con el
+  mayor ahorro.
+- **Sin hardware ni batería en días:** la energía está en mJ en 30 min; la
+  duración de las pilas en `caso-bodega.md` es una cuenta gruesa sobre el duty.
+
+## Presentación
+
+El deck está en `presentacion/` y no necesita compilar: es HTML, CSS y JS con
+Chart.js y Three.js desde CDN. Se abre con un servidor estático en esa
+carpeta, porque los módulos y `datos.js` no cargan desde `file://`:
+
+```bash
+python3 -m http.server 8767 --directory proyecto/presentacion
+```
+
+y después `http://localhost:8767/`. Se avanza con las flechas, espacio, Re Pág
+y Av Pág, la rueda o deslizando. Por defecto es un recorrido: la bodega en 3D
+queda fija detrás (`bodega3d.js`) y cada lámina es una toma de cámara. Otros
+modos por parámetro:
+
+- `?scroll`: el deck de siempre, una lámina bajo otra.
+- `?estatico`: sin movimiento, para exportar a PDF (una lámina por página al
+  imprimir).
+- `?guion`: solo los títulos, para ensayar.
+- `?grabar#bodega`: el recorrido por escenarios sin barra, el que graba
+  `assets/demo.mp4`.
+
+Las cifras salen todas de `datos.js`, que escribe
+`presentacion/generar-datos.py` desde `resultados/resumen.json`; cada
+`<span data-r="…">` lo llena `resultados.js` y, si falta el dato, dice
+«pendiente». Lo escrito a mano (los estados del veredicto, «7 veces», «35
+veces») hay que revisarlo si se vuelve a correr.
+
+La estructura sigue la pauta de 15 minutos de la Lección 0:
+
+| parte | láminas |
+|---|---|
+| Introducción, 3 a 5 min | portada, el problema, hipótesis y objetivos, arquitectura, la bodega en 3D, estado del arte, metodología, los dos modos |
+| Demo, 5 min | simulación en vivo sobre la bodega (en `?scroll` y `?estatico`, el video `assets/demo.mp4`) |
+| Conclusiones y preguntas, 7 min | energía, la radio, un canal real, con pérdidas, la alerta, la hipótesis, impacto, lo que se juega, lo que logramos, preguntas |
+| Anexos | A1 por qué gasta escuchar, A2 horario TSCH, A3 entrega en cada canal, A4 resultados completos |

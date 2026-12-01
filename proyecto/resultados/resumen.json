@@ -1,9 +1,10 @@
 {
-  "generado": "2026-11-30T23:34:18+00:00",
+  "generado": "2026-12-01T00:18:08+00:00",
   "duracion_sim_s": 1800,
   "semillas": [
     1,
-    2
+    2,
+    3
   ],
   "modelo_energia": "CC2420 + MSP430 a 3 V: TX 17,4 mA, RX/escucha 18,8 mA, CPU 1,8 mA, LPM 0,0545 mA, sobre los contadores Energest de la ventana de 30 min. En Cooja motes el CPU nunca pasa a LPM (Energest cuenta CPU todo el tiempo), asi que el CPU es un piso constante de 9,72 J por nodo igual en todos los escenarios; reduccion_pct se calcula sobre la energia de radio.",
   "nodos": [
@@ -108,97 +109,180 @@
   ],
   "escenarios": [
     {
-      "mac": "tsch",
+      "mac": "csma",
       "modo": "periodico",
-      "energia_total_mj_prom": 12576.9,
-      "energia_radio_mj_prom": 2856.9,
-      "energia_tx_mj_prom": 58.1,
-      "duty_cycle_radio_pct": 2.82,
-      "paquetes_enviados": 1525,
-      "paquetes_recibidos": 1525,
+      "energia_total_mj_prom": 111233.2,
+      "energia_radio_mj_prom": 101513.2,
+      "energia_tx_mj_prom": 85.0,
+      "duty_cycle_radio_pct": 100.0,
+      "paquetes_enviados": 2287,
+      "paquetes_recibidos": 2287,
       "pdr_pct": 100.0,
       "latencia_alerta_ms": {
-        "mediana": 19506.4,
-        "p95": 27369.0,
+        "mediana": 18571.7,
+        "p95": 27979.2,
+        "max": 28108.7,
+        "n": 42
+      }
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "energia_total_mj_prom": 111238.5,
+      "energia_radio_mj_prom": 101518.5,
+      "energia_tx_mj_prom": 18.4,
+      "duty_cycle_radio_pct": 100.0,
+      "paquetes_enviados": 318,
+      "paquetes_recibidos": 318,
+      "pdr_pct": 100.0,
+      "latencia_alerta_ms": {
+        "mediana": 75.6,
+        "p95": 110.6,
+        "max": 133.7,
+        "n": 42
+      }
+    },
+    {
+      "mac": "tsch",
+      "modo": "periodico",
+      "energia_total_mj_prom": 12581.0,
+      "energia_radio_mj_prom": 2861.0,
+      "energia_tx_mj_prom": 60.8,
+      "duty_cycle_radio_pct": 2.82,
+      "paquetes_enviados": 2287,
+      "paquetes_recibidos": 2287,
+      "pdr_pct": 100.0,
+      "latencia_alerta_ms": {
+        "mediana": 19061.9,
+        "p95": 28123.5,
         "max": 29187.4,
-        "n": 28
+        "n": 42
       }
     },
     {
       "mac": "tsch",
       "modo": "evento",
-      "energia_total_mj_prom": 12521.7,
-      "energia_radio_mj_prom": 2801.7,
-      "energia_tx_mj_prom": 18.3,
+      "energia_total_mj_prom": 12521.1,
+      "energia_radio_mj_prom": 2801.1,
+      "energia_tx_mj_prom": 18.1,
       "duty_cycle_radio_pct": 2.76,
-      "paquetes_enviados": 212,
-      "paquetes_recibidos": 212,
+      "paquetes_enviados": 318,
+      "paquetes_recibidos": 318,
       "pdr_pct": 100.0,
       "latencia_alerta_ms": {
-        "mediana": 433.8,
-        "p95": 600.2,
-        "max": 603.4,
-        "n": 28
+        "mediana": 434.3,
+        "p95": 603.3,
+        "max": 692.3,
+        "n": 42
       }
     }
   ],
   "reduccion_pct": {
-    "tsch": 1.9
+    "csma": 0.0,
+    "tsch": 2.1
   },
   "latencia_por_saltos": [
+    {
+      "mac": "csma",
+      "modo": "periodico",
+      "saltos": 1,
+      "mediana_ms": 14542.9
+    },
+    {
+      "mac": "csma",
+      "modo": "periodico",
+      "saltos": 2,
+      "mediana_ms": 25056.7
+    },
+    {
+      "mac": "csma",
+      "modo": "periodico",
+      "saltos": 3,
+      "mediana_ms": 11576.2
+    },
+    {
+      "mac": "csma",
+      "modo": "periodico",
+      "saltos": 4,
+      "mediana_ms": 18069.8
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "saltos": 1,
+      "mediana_ms": 30.4
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "saltos": 2,
+      "mediana_ms": 50.6
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "saltos": 3,
+      "mediana_ms": 92.7
+    },
+    {
+      "mac": "csma",
+      "modo": "evento",
+      "saltos": 4,
+      "mediana_ms": 84.7
+    },
     {
       "mac": "tsch",
       "modo": "periodico",
       "saltos": 1,
-      "mediana_ms": 9125.6
+      "mediana_ms": 14819.6
     },
     {
       "mac": "tsch",
       "modo": "periodico",
       "saltos": 2,
-      "mediana_ms": 23264.8
+      "mediana_ms": 25289.3
     },
     {
       "mac": "tsch",
       "modo": "periodico",
       "saltos": 3,
-      "mediana_ms": 9445.3
+      "mediana_ms": 9440.3
     },
     {
       "mac": "tsch",
       "modo": "periodico",
       "saltos": 4,
-      "mediana_ms": 19511.4
+      "mediana_ms": 19506.4
     },
     {
       "mac": "tsch",
       "modo": "periodico",
       "saltos": 5,
-      "mediana_ms": 20149.4
+      "mediana_ms": 18622.4
     },
     {
       "mac": "tsch",
       "modo": "evento",
       "saltos": 1,
-      "mediana_ms": 120.6
+      "mediana_ms": 117.6
     },
     {
       "mac": "tsch",
       "modo": "evento",
       "saltos": 2,
-      "mediana_ms": 293.3
+      "mediana_ms": 292.3
     },
     {
       "mac": "tsch",
       "modo": "evento",
       "saltos": 3,
-      "mediana_ms": 432.3
+      "mediana_ms": 433.4
     },
     {
       "mac": "tsch",
       "modo": "evento",
       "saltos": 4,
-      "mediana_ms": 556.3
+      "mediana_ms": 561.3
     },
     {
       "mac": "tsch",
@@ -207,8 +291,174 @@
       "mediana_ms": 599.3
     }
   ],
-  "conclusion_hipotesis": "se refuta: reportar por evento ahorra 1,9 % con TSCH de energia de radio, lejos del 80 %, porque la escucha del MAC (radio siempre encendida en CSMA, celdas de Orchestra en TSCH) domina sobre el trafico de datos; la alerta si llega antes (mediana 0,43 s frente a 19,5 s con TSCH) y la PDR no empeora (100 %)",
+  "conclusion_hipotesis": "se refuta: reportar por evento ahorra 0,0 % con CSMA y 2,1 % con TSCH de energia de radio, lejos del 80 %, porque la escucha del MAC (radio siempre encendida en CSMA, celdas de Orchestra en TSCH) domina sobre el trafico de datos; la alerta si llega antes (mediana 0,08 s frente a 18,6 s con CSMA; 0,43 s frente a 19,1 s con TSCH) y la PDR no empeora (100 %)",
   "variantes": [
+    {
+      "mac": "csma",
+      "variante": "",
+      "modo": "evento",
+      "unicast": null,
+      "comun": null,
+      "exito_rx": 1.0,
+      "coap_timeout_s": 3,
+      "semillas": [
+        1,
+        2,
+        3
+      ],
+      "energia_radio_mj_prom": 101518.5,
+      "duty_cycle_radio_pct": 100.0,
+      "paquetes_enviados": 318,
+      "paquetes_recibidos": 318,
+      "pdr_pct": 100.0,
+      "alertas": 42,
+      "alertas_perdidas": 0,
+      "latencia_alerta_ms": {
+        "mediana": 75.6,
+        "p95": 110.6,
+        "max": 133.7
+      },
+      "timeouts_coap": 0,
+      "duplicados": 0,
+      "descartes_cola": 0,
+      "nodos": {
+        "2": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "3": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "4": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "5": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "6": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "7": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "8": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "9": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "10": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "11": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "12": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "13": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "14": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        }
+      }
+    },
+    {
+      "mac": "csma",
+      "variante": "",
+      "modo": "periodico",
+      "unicast": null,
+      "comun": null,
+      "exito_rx": 1.0,
+      "coap_timeout_s": 3,
+      "semillas": [
+        1,
+        2,
+        3
+      ],
+      "energia_radio_mj_prom": 101513.2,
+      "duty_cycle_radio_pct": 100.0,
+      "paquetes_enviados": 2287,
+      "paquetes_recibidos": 2287,
+      "pdr_pct": 100.0,
+      "alertas": 42,
+      "alertas_perdidas": 0,
+      "latencia_alerta_ms": {
+        "mediana": 18571.7,
+        "p95": 27979.2,
+        "max": 28108.7
+      },
+      "timeouts_coap": 0,
+      "duplicados": 1,
+      "descartes_cola": 0,
+      "nodos": {
+        "2": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "3": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "4": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "5": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "6": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "7": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "8": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "9": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "10": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "11": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "12": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "13": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        },
+        "14": {
+          "duty_pct": 100.0,
+          "pdr_pct": 100.0
+        }
+      }
+    },
     {
       "mac": "csma",
       "variante": "p70",
@@ -218,19 +468,21 @@
       "exito_rx": 0.7,
       "coap_timeout_s": 3,
       "semillas": [
-        1
+        1,
+        2,
+        3
       ],
-      "energia_radio_mj_prom": 101517.8,
+      "energia_radio_mj_prom": 101517.9,
       "duty_cycle_radio_pct": 100.0,
-      "paquetes_enviados": 106,
-      "paquetes_recibidos": 106,
+      "paquetes_enviados": 318,
+      "paquetes_recibidos": 318,
       "pdr_pct": 100.0,
-      "alertas": 14,
+      "alertas": 42,
       "alertas_perdidas": 0,
       "latencia_alerta_ms": {
-        "mediana": 89.7,
-        "p95": 162.3,
-        "max": 187.7
+        "mediana": 97.2,
+        "p95": 175.4,
+        "max": 207.7
       },
       "timeouts_coap": 0,
       "duplicados": 0,
@@ -299,22 +551,24 @@
       "exito_rx": 0.7,
       "coap_timeout_s": 3,
       "semillas": [
-        1
+        1,
+        2,
+        3
       ],
-      "energia_radio_mj_prom": 101508.7,
+      "energia_radio_mj_prom": 101509.0,
       "duty_cycle_radio_pct": 100.0,
-      "paquetes_enviados": 764,
-      "paquetes_recibidos": 764,
+      "paquetes_enviados": 2287,
+      "paquetes_recibidos": 2287,
       "pdr_pct": 100.0,
-      "alertas": 14,
+      "alertas": 42,
       "alertas_perdidas": 0,
       "latencia_alerta_ms": {
-        "mediana": 16547.6,
-        "p95": 22187.8,
-        "max": 24258.8
+        "mediana": 18643.2,
+        "p95": 28004.8,
+        "max": 28183.7
       },
       "timeouts_coap": 0,
-      "duplicados": 0,
+      "duplicados": 5,
       "descartes_cola": 0,
       "nodos": {
         "2": {
@@ -381,19 +635,20 @@
       "coap_timeout_s": 3,
       "semillas": [
         1,
-        2
+        2,
+        3
       ],
-      "energia_radio_mj_prom": 2801.7,
+      "energia_radio_mj_prom": 2801.1,
       "duty_cycle_radio_pct": 2.761,
-      "paquetes_enviados": 212,
-      "paquetes_recibidos": 212,
+      "paquetes_enviados": 318,
+      "paquetes_recibidos": 318,
       "pdr_pct": 100.0,
-      "alertas": 28,
+      "alertas": 42,
       "alertas_perdidas": 0,
       "latencia_alerta_ms": {
-        "mediana": 433.8,
-        "p95": 600.2,
-        "max": 603.4
+        "mediana": 434.3,
+        "p95": 603.3,
+        "max": 692.3
       },
       "timeouts_coap": 0,
       "duplicados": 0,
@@ -412,7 +667,7 @@
           "pdr_pct": 100.0
         },
         "5": {
-          "duty_pct": 2.77,
+          "duty_pct": 2.78,
           "pdr_pct": 100.0
         },
         "6": {
@@ -428,7 +683,7 @@
           "pdr_pct": 100.0
         },
         "9": {
-          "duty_pct": 2.77,
+          "duty_pct": 2.76,
           "pdr_pct": 100.0
         },
         "10": {
@@ -463,18 +718,19 @@
       "coap_timeout_s": 3,
       "semillas": [
         1,
-        2
+        2,
+        3
       ],
-      "energia_radio_mj_prom": 2856.9,
-      "duty_cycle_radio_pct": 2.819,
-      "paquetes_enviados": 1525,
-      "paquetes_recibidos": 1525,
+      "energia_radio_mj_prom": 2861.0,
+      "duty_cycle_radio_pct": 2.823,
+      "paquetes_enviados": 2287,
+      "paquetes_recibidos": 2287,
       "pdr_pct": 100.0,
-      "alertas": 28,
+      "alertas": 42,
       "alertas_perdidas": 0,
       "latencia_alerta_ms": {
-        "mediana": 19506.4,
-        "p95": 27369.0,
+        "mediana": 19061.9,
+        "p95": 28123.5,
         "max": 29187.4
       },
       "timeouts_coap": 0,
@@ -482,19 +738,19 @@
       "descartes_cola": 0,
       "nodos": {
         "2": {
-          "duty_pct": 2.92,
+          "duty_pct": 2.87,
           "pdr_pct": 100.0
         },
         "3": {
-          "duty_pct": 2.9,
+          "duty_pct": 2.96,
           "pdr_pct": 100.0
         },
         "4": {
-          "duty_pct": 2.91,
+          "duty_pct": 2.86,
           "pdr_pct": 100.0
         },
         "5": {
-          "duty_pct": 2.85,
+          "duty_pct": 2.91,
           "pdr_pct": 100.0
         },
         "6": {
@@ -502,27 +758,27 @@
           "pdr_pct": 100.0
         },
         "7": {
-          "duty_pct": 2.86,
-          "pdr_pct": 100.0
-        },
-        "8": {
           "duty_pct": 2.83,
           "pdr_pct": 100.0
         },
+        "8": {
+          "duty_pct": 2.84,
+          "pdr_pct": 100.0
+        },
         "9": {
-          "duty_pct": 2.77,
+          "duty_pct": 2.8,
           "pdr_pct": 100.0
         },
         "10": {
-          "duty_pct": 2.76,
+          "duty_pct": 2.77,
           "pdr_pct": 100.0
         },
         "11": {
-          "duty_pct": 2.76,
+          "duty_pct": 2.77,
           "pdr_pct": 100.0
         },
         "12": {
-          "duty_pct": 2.78,
+          "duty_pct": 2.79,
           "pdr_pct": 100.0
         },
         "13": {
@@ -1038,30 +1294,32 @@
       "exito_rx": 1.0,
       "coap_timeout_s": 10,
       "semillas": [
-        1
+        1,
+        2,
+        3
       ],
-      "energia_radio_mj_prom": 564.7,
-      "duty_cycle_radio_pct": 0.559,
-      "paquetes_enviados": 106,
-      "paquetes_recibidos": 103,
-      "pdr_pct": 97.17,
-      "alertas": 14,
+      "energia_radio_mj_prom": 561.6,
+      "duty_cycle_radio_pct": 0.556,
+      "paquetes_enviados": 312,
+      "paquetes_recibidos": 309,
+      "pdr_pct": 99.04,
+      "alertas": 42,
       "alertas_perdidas": 0,
       "latencia_alerta_ms": {
-        "mediana": 3155.9,
-        "p95": 12279.8,
-        "max": 19176.3
+        "mediana": 2975.4,
+        "p95": 15992.0,
+        "max": 33023.3
       },
       "timeouts_coap": 0,
-      "duplicados": 45,
+      "duplicados": 120,
       "descartes_cola": 0,
       "nodos": {
         "2": {
-          "duty_pct": 0.56,
+          "duty_pct": 0.57,
           "pdr_pct": 100.0
         },
         "3": {
-          "duty_pct": 0.61,
+          "duty_pct": 0.6,
           "pdr_pct": 100.0
         },
         "4": {
@@ -1069,39 +1327,39 @@
           "pdr_pct": 100.0
         },
         "5": {
-          "duty_pct": 0.57,
-          "pdr_pct": 100.0
-        },
-        "6": {
           "duty_pct": 0.58,
           "pdr_pct": 100.0
         },
-        "7": {
-          "duty_pct": 0.55,
-          "pdr_pct": 100.0
-        },
-        "8": {
-          "duty_pct": 0.55,
-          "pdr_pct": 100.0
-        },
-        "9": {
+        "6": {
           "duty_pct": 0.57,
           "pdr_pct": 100.0
         },
-        "10": {
+        "7": {
           "duty_pct": 0.54,
-          "pdr_pct": 87.5
+          "pdr_pct": 100.0
+        },
+        "8": {
+          "duty_pct": 0.56,
+          "pdr_pct": 100.0
+        },
+        "9": {
+          "duty_pct": 0.56,
+          "pdr_pct": 100.0
+        },
+        "10": {
+          "duty_pct": 0.53,
+          "pdr_pct": 95.5
         },
         "11": {
           "duty_pct": 0.54,
-          "pdr_pct": 87.5
+          "pdr_pct": 95.7
         },
         "12": {
-          "duty_pct": 0.56,
-          "pdr_pct": 90.0
+          "duty_pct": 0.55,
+          "pdr_pct": 96.4
         },
         "13": {
-          "duty_pct": 0.55,
+          "duty_pct": 0.54,
           "pdr_pct": 100.0
         },
         "14": {
@@ -1119,74 +1377,76 @@
       "exito_rx": 1.0,
       "coap_timeout_s": 10,
       "semillas": [
-        1
+        1,
+        2,
+        3
       ],
-      "energia_radio_mj_prom": 3102.6,
-      "duty_cycle_radio_pct": 3.062,
-      "paquetes_enviados": 648,
-      "paquetes_recibidos": 287,
-      "pdr_pct": 44.29,
-      "alertas": 14,
-      "alertas_perdidas": 4,
+      "energia_radio_mj_prom": 6779.0,
+      "duty_cycle_radio_pct": 6.683,
+      "paquetes_enviados": 1786,
+      "paquetes_recibidos": 579,
+      "pdr_pct": 32.42,
+      "alertas": 42,
+      "alertas_perdidas": 23,
       "latencia_alerta_ms": {
-        "mediana": 142088.2,
-        "p95": 296472.1,
-        "max": 306950.3
+        "mediana": 124433.1,
+        "p95": 933533.0,
+        "max": 1067459.3
       },
-      "timeouts_coap": 7,
-      "duplicados": 247,
-      "descartes_cola": 332,
+      "timeouts_coap": 27,
+      "duplicados": 497,
+      "descartes_cola": 1121,
       "nodos": {
         "2": {
-          "duty_pct": 0.72,
-          "pdr_pct": 94.9
+          "duty_pct": 0.74,
+          "pdr_pct": 65.5
         },
         "3": {
-          "duty_pct": 1.51,
-          "pdr_pct": 79.7
+          "duty_pct": 1.05,
+          "pdr_pct": 76.7
         },
         "4": {
-          "duty_pct": 2.7,
-          "pdr_pct": 3.4
+          "duty_pct": 1.74,
+          "pdr_pct": 13.6
         },
         "5": {
-          "duty_pct": 0.73,
-          "pdr_pct": 67.2
+          "duty_pct": 1.53,
+          "pdr_pct": 34.5
         },
         "6": {
-          "duty_pct": 0.64,
-          "pdr_pct": 86.2
+          "duty_pct": 1.31,
+          "pdr_pct": 53.4
         },
         "7": {
-          "duty_pct": 1.68,
-          "pdr_pct": 0.0
+          "duty_pct": 5.99,
+          "pdr_pct": 1.1
         },
         "8": {
-          "duty_pct": 1.47,
-          "pdr_pct": 44.1
+          "duty_pct": 5.05,
+          "pdr_pct": 21.0
         },
         "9": {
-          "duty_pct": 2.1,
-          "pdr_pct": 74.6
+          "duty_pct": 2.29,
+          "pdr_pct": 34.4
         },
         "10": {
-          "duty_pct": 4.05,
+          "duty_pct": 22.42,
           "pdr_pct": 39.3
         },
         "11": {
-          "duty_pct": 18.17,
-          "pdr_pct": 43.3
+          "duty_pct": 19.31,
+          "pdr_pct": 14.6
         },
         "12": {
-          "duty_pct": 3.38,
-          "pdr_pct": 0.0
+          "duty_pct": 8.45,
+          "pdr_pct": 0.6
         },
         "13": {
-          "duty_pct": 2.11,
-          "pdr_pct": 0.0
+          "duty_pct": 7.81,
+          "pdr_pct": 23.9
         },
         "14": {
-          "duty_pct": 0.54,
+          "duty_pct": 9.2,
           "pdr_pct": 37.0
         }
       }
@@ -1686,22 +1946,24 @@
       "exito_rx": 1.0,
       "coap_timeout_s": 6,
       "semillas": [
-        1
+        1,
+        2,
+        3
       ],
-      "energia_radio_mj_prom": 1051.5,
-      "duty_cycle_radio_pct": 1.037,
-      "paquetes_enviados": 106,
-      "paquetes_recibidos": 104,
-      "pdr_pct": 98.11,
-      "alertas": 14,
+      "energia_radio_mj_prom": 1048.9,
+      "duty_cycle_radio_pct": 1.035,
+      "paquetes_enviados": 318,
+      "paquetes_recibidos": 316,
+      "pdr_pct": 99.37,
+      "alertas": 42,
       "alertas_perdidas": 1,
       "latencia_alerta_ms": {
-        "mediana": 1198.4,
-        "p95": 5389.6,
+        "mediana": 1268.4,
+        "p95": 2982.3,
         "max": 9486.3
       },
       "timeouts_coap": 0,
-      "duplicados": 6,
+      "duplicados": 18,
       "descartes_cola": 0,
       "nodos": {
         "2": {
@@ -1709,7 +1971,7 @@
           "pdr_pct": 100.0
         },
         "3": {
-          "duty_pct": 1.06,
+          "duty_pct": 1.05,
           "pdr_pct": 100.0
         },
         "4": {
@@ -1725,7 +1987,7 @@
           "pdr_pct": 100.0
         },
         "7": {
-          "duty_pct": 1.04,
+          "duty_pct": 1.03,
           "pdr_pct": 100.0
         },
         "8": {
@@ -1733,20 +1995,20 @@
           "pdr_pct": 100.0
         },
         "9": {
-          "duty_pct": 1.03,
+          "duty_pct": 1.04,
           "pdr_pct": 100.0
         },
         "10": {
-          "duty_pct": 1.03,
+          "duty_pct": 1.02,
           "pdr_pct": 100.0
         },
         "11": {
-          "duty_pct": 1.03,
+          "duty_pct": 1.02,
           "pdr_pct": 100.0
         },
         "12": {
           "duty_pct": 1.03,
-          "pdr_pct": 80.0
+          "pdr_pct": 93.3
         },
         "13": {
           "duty_pct": 1.02,
@@ -1767,75 +2029,77 @@
       "exito_rx": 1.0,
       "coap_timeout_s": 6,
       "semillas": [
-        1
+        1,
+        2,
+        3
       ],
-      "energia_radio_mj_prom": 1112.5,
-      "duty_cycle_radio_pct": 1.101,
-      "paquetes_enviados": 764,
-      "paquetes_recibidos": 764,
-      "pdr_pct": 100.0,
-      "alertas": 14,
-      "alertas_perdidas": 0,
+      "energia_radio_mj_prom": 3877.1,
+      "duty_cycle_radio_pct": 3.826,
+      "paquetes_enviados": 2287,
+      "paquetes_recibidos": 1935,
+      "pdr_pct": 84.61,
+      "alertas": 42,
+      "alertas_perdidas": 7,
       "latencia_alerta_ms": {
-        "mediana": 18358.7,
-        "p95": 25320.9,
-        "max": 25823.4
+        "mediana": 21901.1,
+        "p95": 93994.7,
+        "max": 180053.3
       },
-      "timeouts_coap": 0,
-      "duplicados": 39,
-      "descartes_cola": 0,
+      "timeouts_coap": 13,
+      "duplicados": 356,
+      "descartes_cola": 307,
       "nodos": {
         "2": {
-          "duty_pct": 1.21,
-          "pdr_pct": 100.0
-        },
-        "3": {
           "duty_pct": 1.24,
           "pdr_pct": 100.0
         },
-        "4": {
-          "duty_pct": 1.2,
+        "3": {
+          "duty_pct": 1.28,
           "pdr_pct": 100.0
         },
+        "4": {
+          "duty_pct": 1.21,
+          "pdr_pct": 90.3
+        },
         "5": {
-          "duty_pct": 1.18,
+          "duty_pct": 1.21,
           "pdr_pct": 100.0
         },
         "6": {
-          "duty_pct": 1.04,
+          "duty_pct": 1.14,
           "pdr_pct": 100.0
         },
         "7": {
-          "duty_pct": 1.12,
-          "pdr_pct": 100.0
+          "duty_pct": 2.95,
+          "pdr_pct": 74.4
         },
         "8": {
-          "duty_pct": 1.09,
-          "pdr_pct": 100.0
+          "duty_pct": 1.19,
+          "pdr_pct": 53.7
         },
         "9": {
-          "duty_pct": 1.04,
-          "pdr_pct": 100.0
+          "duty_pct": 1.33,
+          "pdr_pct": 83.1
         },
         "10": {
-          "duty_pct": 1.03,
-          "pdr_pct": 100.0
+          "duty_pct": 11.12,
+          "pdr_pct": 75.6
         },
         "11": {
-          "duty_pct": 1.04,
-          "pdr_pct": 100.0
+          "duty_pct": 12.16,
+          "pdr_pct": 74.4
         },
         "12": {
+          "duty_pct": 1.87,
+          "pdr_pct": 72.3
+        },
+        "13": {
           "duty_pct": 1.05,
           "pdr_pct": 100.0
         },
-        "13": {
-          "duty_pct": 1.06,
-          "pdr_pct": 100.0
-        },
         "14": {
-          "duty_pct": 1.03,
-          "pdr_pct": 100.0
+          "duty_pct": 12.0,
+          "pdr_pct": 76.1
         }
       }
     }

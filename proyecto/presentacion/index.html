@@ -240,7 +240,7 @@
       </ul>
       <figure class="grafico" style="margin:0">
         <h3>Energía de radio promedio por nodo, en mJ</h3>
-        <p>Cada capa MAC con su propia escala: CSMA gasta 36 veces más que TSCH</p>
+        <p>Cada capa MAC con su propia escala: CSMA gasta 35 veces más que TSCH</p>
         <div class="multiples">
           <div><h4>CSMA</h4><div class="grafico__lienzo"><canvas id="g-energia-csma" role="img" aria-label="Energía de radio por nodo con CSMA, periódico y por evento"></canvas></div></div>
           <div><h4>TSCH</h4><div class="grafico__lienzo"><canvas id="g-energia-tsch" role="img" aria-label="Energía de radio por nodo con TSCH, periódico y por evento"></canvas></div></div>
@@ -292,7 +292,7 @@
         <div><h4>Entrega de mensajes, TSCH</h4><div class="grafico__lienzo"><canvas id="g-canal-pdr" role="img" aria-label="Entrega de mensajes con TSCH según la calidad del canal, periódico y por evento"></canvas></div></div>
       </div>
     </figure>
-    <p class="fuente">UDGM con 85 o 70 % de éxito en el borde de los 30 m; la pérdida crece con la distancia. 3 semillas por punto. Con CSMA la radio ya estaba encendida siempre: con pérdidas entrega en los dos modos y no ahorra (anexo A3).</p>
+    <p class="fuente">UDGM con 85 o 70 % de éxito en el borde de los 30 m; la pérdida crece con la distancia. 3 semillas por punto: con 70 % el periódico colapsó en 2 y en la tercera entregó 99 % gastando casi lo mismo que el evento. Con CSMA la radio ya estaba encendida siempre: con pérdidas entrega en los dos modos y no ahorra (anexo A3).</p>
   </div>
 </section>
 
@@ -323,7 +323,7 @@
     <p class="kicker">Conclusiones · La hipótesis</p>
     <h2>Con un canal real la hipótesis se cumple en los tres criterios. Con un canal ideal, falla en energía.</h2>
     <div class="criterios pieza">
-      <div class="criterio"><span class="criterio__estado criterio__estado--si">Se cumple con pérdidas</span><span class="criterio__v" data-r="v.tsch.p70.reduccion" data-fmt="pct1" data-contar>–</span><b>Energía, meta &gt; 80 %</b><div class="medidor" data-medidor="energia"></div><p>TSCH con 70 % de éxito en el borde. Con canal ideal, <span data-r="reduccion.tsch" data-fmt="pct1">–</span>: sin reintentos, lo que gasta es escuchar.</p></div>
+      <div class="criterio"><span class="criterio__estado criterio__estado--si">Se cumple con pérdidas</span><span class="criterio__v" data-r="v.tsch.p70.reduccion" data-fmt="pct1" data-contar>–</span><b>Energía, meta &gt; 80 %</b><div class="medidor" data-medidor="energia"></div><p>TSCH con 70 % de éxito en el borde, promedio de 3 semillas. Con canal ideal, <span data-r="reduccion.tsch" data-fmt="pct1">–</span>: sin reintentos, lo que gasta es escuchar.</p></div>
       <div class="criterio"><span class="criterio__estado criterio__estado--si">Se cumple</span><span class="criterio__v" data-r="lat.peor.todas" data-fmt="ms" data-contar>–</span><b>Alerta, meta &lt; 5 s</b><div class="medidor" data-medidor="latencia"></div><p>La más lenta de <span data-r="lat.n.todas" data-fmt="num0">–</span> alertas en modo evento, con y sin pérdidas, horario por defecto.</p></div>
       <div class="criterio"><span class="criterio__estado criterio__estado--si">Se cumple con pérdidas</span><span class="criterio__v" data-r="v.tsch.p70.evento.pdr" data-fmt="pct0" data-contar>–</span><b>Entrega, meta PDR ≥ periódico</b><div class="medidor" data-medidor="entrega"></div><p>El periódico entregó <span data-r="v.tsch.p70.periodico.pdr" data-fmt="pct0">–</span> y perdió <span data-r="v.tsch.p70.periodico.perdidas" data-fmt="num0">–</span> de <span data-r="v.tsch.p70.periodico.alertas" data-fmt="num0">–</span> alertas. Con canal ideal, los dos entregan todo.</p></div>
     </div>
@@ -381,7 +381,7 @@
       <div class="cifra"><span class="cifra__v"><span data-r="corridas.total" data-fmt="num0" data-contar>–</span></span><span class="cifra__l"><b>Corridas reproducibles,</b> con firmware en C, escenario y análisis en el repositorio.</span></div>
     </div>
     <ul class="cortos cortos--fila pieza">
-      <li class="foco"><b>La batería la decide el MAC</b><span>Elegir TSCH pesa 36 veces más que cuánto reporta cada nodo. El modo de reporte pesa cuando el canal pierde.</span></li>
+      <li class="foco"><b>La batería la decide el MAC</b><span>Elegir TSCH pesa 35 veces más que cuánto reporta cada nodo. El modo de reporte pesa cuando el canal pierde.</span></li>
       <li><b>El evento compra la alerta</b><span>De 19 s a menos de un segundo, con 7 veces menos tráfico, y es lo que sostiene la red cuando hay pérdidas.</span></li>
       <li><b>Lo que queda abierto</b><span>Un horario más ralo ahorra más, pero la alerta pasa los 5 s (anexo A2). Falta hardware real y la batería en días.</span></li>
     </ul>

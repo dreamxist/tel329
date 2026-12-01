@@ -461,7 +461,7 @@ function iniciar() {
   const ESC = [
     {
       chip: 'La bodega', dur: 14000,
-      titulo: 'Bajo Cero en la bodega: ' + cuenta('camara') + ' cámaras de frío, ' + cuenta('puerta') + ' puertas y el andén.',
+      titulo: 'Bajo Cero en la bodega: 4 cámaras de frío con ' + cuenta('camara') + ' sondas, ' + cuenta('puerta') + ' puertas y el andén.',
       texto: 'Trece sensores a batería y un sink en la oficina. Las paredes metálicas cortan la señal, así que cada aviso salta de nodo en nodo por el árbol RPL hasta el sink.',
       cam: (u) => { const a = -1.05 + 1.5 * u; return { pos: v3(Math.sin(a) * 128, 104 - 12 * u, Math.cos(a) * 128 + 8), mira: v3(2, 0, 4) }; },
       metricas: () => [['Sensores', String(sensores.length)], ['Saltos máximos con CSMA', f('num0', V['red.saltos'])], ['Alcance de radio', '30 m']],
