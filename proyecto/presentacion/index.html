@@ -5,7 +5,7 @@
   Presentación final del proyecto TEL329 · Bajo Cero (máximo 15 minutos, según la rúbrica de la Lección 0):
     Introducción, 3 a 5 min ........ láminas 1 a 7
     Video demostrativo, 5 min ...... lámina 8 (assets/demo.mp4 si existe; si no, un marcador)
-    Conclusiones y preguntas, 7 min  láminas 9 a 18, y los anexos A1 a A4 para responder
+    Conclusiones y preguntas, 7 min  láminas 9 a 18
   Por defecto el deck es un recorrido: la bodega en 3D va fija detrás (#escenario) y cada lámina es una toma de
   cámara. data-capa dice cómo va el contenido encima: «lado» (texto a la izquierda, bodega a la derecha), «franja»
   (título arriba, datos abajo, bodega al medio) o «pizarra» (la cámara vuela hasta un objeto de la bodega, como el
@@ -292,7 +292,7 @@
         <div><h4>Entrega de mensajes, TSCH</h4><div class="grafico__lienzo"><canvas id="g-canal-pdr" role="img" aria-label="Entrega de mensajes con TSCH según la calidad del canal, periódico y por evento"></canvas></div></div>
       </div>
     </figure>
-    <p class="fuente">UDGM con 85 o 70 % de éxito en el borde de los 30 m; la pérdida crece con la distancia. 3 semillas por punto: con 70 % el periódico colapsó en 2 y en la tercera entregó 99 % gastando casi lo mismo que el evento. Con CSMA la radio ya estaba encendida siempre: con pérdidas entrega en los dos modos y no ahorra (anexo A3).</p>
+    <p class="fuente">UDGM con 85 o 70 % de éxito en el borde de los 30 m; la pérdida crece con la distancia. 3 semillas por punto: con 70 % el periódico colapsó en 2 y en la tercera entregó 99 % gastando casi lo mismo que el evento. Con CSMA la radio ya estaba encendida siempre: con pérdidas entrega en los dos modos y no ahorra.</p>
   </div>
 </section>
 
@@ -383,7 +383,7 @@
     <ul class="cortos cortos--fila pieza">
       <li class="foco"><b>La batería la decide el MAC</b><span>Elegir TSCH pesa 35 veces más que cuánto reporta cada nodo. El modo de reporte pesa cuando el canal pierde.</span></li>
       <li><b>El evento compra la alerta</b><span>De 19 s a menos de un segundo, con 7 veces menos tráfico, y es lo que sostiene la red cuando hay pérdidas.</span></li>
-      <li><b>Lo que queda abierto</b><span>Un horario más ralo ahorra más, pero la alerta pasa los 5 s (anexo A2). Falta hardware real y la batería en días.</span></li>
+      <li><b>Lo que queda abierto</b><span>Un horario más ralo ahorra más, pero la alerta pasa los 5 s. Falta hardware real y la batería en días.</span></li>
     </ul>
     <p class="fuente">Límites: Cooja motes no modelan el sueño del CPU, UDGM pierde tramas por distancia pero no tiene paredes, y cada punto lleva 3 semillas.</p>
   </div>
@@ -400,79 +400,6 @@
 
 
 
-
-<!-- A1 · Por qué: escucha y MAC -->
-<section class="lamina lamina--gris" id="mac" data-capa="pizarra" data-titulo="A1 · Por qué">
-  <div class="wrap">
-    <p class="kicker">Anexo A1 · Por qué</p>
-    <h2>La radio gasta escuchando, no transmitiendo: lo que mueve la energía es la capa MAC, no el modo de reporte.</h2>
-    <div class="par pieza">
-      <div class="panel">
-        <p class="panel__cifra"><span data-r="escucha.tsch.periodico" data-fmt="num0" data-contar>–</span><small>% del gasto es escuchar</small></p>
-        <h3>De la energía de radio, cuánto es transmitir</h3>
-        <div class="grafico__lienzo grafico__lienzo--bajo"><canvas id="g-escucha" role="img" aria-label="Parte de la energía de radio que va a transmitir y a escuchar, por escenario"></canvas></div>
-      </div>
-      <div class="panel">
-        <p class="panel__cifra"><span data-r="ratio.mac" data-fmt="num0" data-contar>–</span><small>× menos radio con TSCH</small></p>
-        <h3>Radio encendida en modo periódico: cada cuadro es una milésima del tiempo</h3>
-        <div class="waffles" id="waffle" role="img" aria-label="Fracción del tiempo con la radio encendida: CSMA el 100 %, TSCH cerca del 3 %"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- A2 · Horario TSCH -->
-<section class="lamina lamina--gris" id="ralo" data-capa="pizarra" data-titulo="A2 · Horario">
-  <div class="wrap">
-    <p class="kicker">Anexo A2 · Horario TSCH</p>
-    <h2>Con un horario más ralo el evento gasta <span data-r="horario.vsBase" data-fmt="pct0">pendiente</span> menos que el periódico de base, pero la alerta tarda más: p95 de <span data-r="v.tsch.u101c10.evento.p95" data-fmt="ms">pendiente</span>.</h2>
-    <div class="split split--ancho pieza">
-      <ul class="cortos escalonar">
-        <li><b>El periódico no cabe en 101/199</b><span>Entregó <span data-r="v.tsch.u101c10.periodico.pdr" data-fmt="pct0">pendiente</span>: la cola del relevo no alcanza a vaciarse.</span></li>
-        <li class="foco"><b>El evento sí, al costo de la alerta</b><span>Entregó <span data-r="v.tsch.u101c10.evento.pdr" data-fmt="pct0">pendiente</span> con la radio encendida el <span data-r="v.tsch.u101c10.evento.duty" data-fmt="pct1">pendiente</span> del tiempo. Cada salto espera más su ranura.</span></li>
-        <li><b>CoAP tuvo que esperar más</b><span>Con ranuras ralas, los 3 s por defecto vencían antes del ACK y duplicaban mensajes. Lo subimos a 6 y 10 s (RFC 7252, 4.8.1).</span></li>
-      </ul>
-      <figure class="grafico" style="margin:0">
-        <h3>Energía de radio por nodo según el horario de Orchestra</h3>
-        <p>Canal ideal. Sobre cada barra, la entrega; en gris, los casos bajo 95 %</p>
-        <div class="grafico__lienzo grafico__lienzo--bajo"><canvas id="g-horario" role="img" aria-label="Energía de radio por nodo con TSCH según el slotframe de Orchestra, periódico y por evento, con su entrega"></canvas></div>
-      </figure>
-    </div>
-    <p class="fuente">Slotframes unicast/común de Orchestra; por defecto 17/31. 3 semillas por punto.</p>
-  </div>
-</section>
-
-<!-- A3 · Entrega en cada canal -->
-<section class="lamina" id="entrega" data-capa="pizarra" data-titulo="A3 · Entrega">
-  <div class="wrap">
-    <p class="kicker">Anexo A3 · Entrega en cada canal</p>
-    <h2>Sin pérdidas todos entregan. Con pérdidas, solo TSCH periódico se cae.</h2>
-    <div class="par pieza">
-      <div class="panel">
-        <h3>Entrega de mensajes por escenario y canal</h3>
-        <div class="comparar comparar--denso" id="comparar-pdr"></div>
-      </div>
-      <ul class="cortos escalonar">
-        <li><b>Cómo pierde el canal</b><span>UDGM con éxito de recepción decreciente con la distancia: 85 o 70 % en el borde de los 30 m.</span></li>
-        <li><b>CSMA aguanta</b><span>Su radio siempre encendida reintenta sin esperar ranura. No ahorra, pero entrega.</span></li>
-        <li class="foco"><b>TSCH periódico colapsa</b><span>Reintentos, cola llena en el relevo, nodos sin padre que escanean con la radio encendida.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- A4 · Resultados completos -->
-<section class="lamina lamina--gris" id="tabla" data-capa="pizarra" data-titulo="A4 · Resultados">
-  <div class="wrap">
-    <p class="kicker">Anexo A4 · Resultados completos</p>
-    <h2>Todos los escenarios, promedio de 13 nodos sensores y 3 semillas.</h2>
-    <table class="tabla pieza" id="tabla-escenarios">
-      <thead><tr><th>Escenario</th><th>Energía de radio</th><th>Radio encendida</th><th>Entrega</th><th>Alertas perdidas</th><th>Alerta, mediana</th><th>Alerta, p95</th></tr></thead>
-      <tbody></tbody>
-    </table>
-    <p class="fuente" data-r="modelo">Modelo de energía pendiente.</p>
-  </div>
-</section>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
 <script src="marca-charts.js"></script>

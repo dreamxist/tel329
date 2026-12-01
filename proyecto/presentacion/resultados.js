@@ -183,7 +183,7 @@
   });
   marcarPendientes();
 
-  // Barras horizontales simples (anexo de entrega).
+  // Barras horizontales simples (bloque de entrega).
   function comparar(id, filas, fmt) {
     var cont = document.getElementById(id);
     if (!cont) return;
@@ -223,7 +223,7 @@
     alVer(el, function () { el.classList.add('medidor--vivo'); });
   });
 
-  // Tabla del anexo A3.
+  // Tabla de resultados completos (si la lámina existe).
   var tb = document.querySelector('#tabla-escenarios tbody');
   var NOMBRE_V = { '': 'canal ideal', p85: 'canal 85 %', p70: 'canal 70 %', u47c6: 'horario 47/97', u101c10: 'horario 101/199' };
   if (tb) {
